@@ -41,7 +41,7 @@ Use the toolbar **+** or **New K-Plex tab** to open an adjacent canvas. Its cent
 
 Drag a file or folder's **gate** onto a folder to move it there. With a folder in the center, you can also drag its gate onto a file or attachment to bring that item into the folder.
 
-Review the source and destination in the confirmation. Holding **Alt** on Windows or **Option** on macOS bypasses that confirmation, not collision or folder-ancestry checks. Obsidian updates links according to its file settings.
+Review the source and destination in the confirmation. Holding **Alt** on Windows or **Option** on macOS skips it for that move. Use the dialog's preference to skip future drag-and-drop move confirmations. Collision and folder-ancestry checks still apply. Obsidian updates links according to its file settings.
 
 For a deliberate move without a drag, right-click a real file or folder node and choose **Move…**, then select the destination. A folder's Child gate dragged into empty space instead offers **Create note** and **Create subfolder** inside that folder. Folder membership is physical location: it does not offer an Unlink or Hidden action that would pretend to remove the relationship without moving the file.
 
@@ -63,7 +63,7 @@ Review the import in one dialog:
 2. For a Markdown target, review the direction and ontology. Dropping at a Child gate supplies a default, but you can change it; the same choice applies to the batch.
 3. Review filenames and **After saving**, then **Import**. A single file uses this dialog directly, without a separate configuration step.
 
-Folder imports copy their contents recursively, including empty subfolders, within the limits reported by the dialog. The original files stay outside the vault, and an existing destination is not silently overwritten. Progress shows folder creation, copying and linking. If a copy succeeds but linking fails, use recovery for that copied file rather than importing a duplicate.
+Folder imports copy their nested files and empty subfolders within the limits reported by the dialog. K-Plex skips Finder's `.DS_Store` files and keeps the original files outside the vault. Progress shows folder creation, copying and linking. If a copy or link fails partway through, use the dialog's retry or recovery action to continue from the work already saved.
 
 ## Choose a lateral relationship while dragging
 

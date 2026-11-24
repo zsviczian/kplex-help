@@ -23,13 +23,25 @@ sessionSize: "short"
 
 Does a connection look surprising? Open Connection details to see which note, property or link supports it before making an edit.
 
-![[Screenshot - Connection Details Context Menu.png|291]]
+![[Screenshot - Connection ontology context menu.png]]
 
-The explanation view shows the resolved relationship, active ontology, and the source evidence supporting it. Repeated evidence pointing to the same physical source location is deduplicated, and **Go to source** can navigate to the exact Markdown occurrence.
+*Desktop. A connection with editable ontology offers Change ontology directly in its menu.*
 
-![[Screenshot - Connection Details.png]]
+The details show the resolved relationship, active ontology and source occurrences together. **Go to source** opens the exact occurrence when available. Repeated evidence from the same location appears once.
 
-Use the ontology action to add an explicit document property. For a connection that already has ontology, this adds another declaration rather than editing the existing one. Choose the owning note and field, review the resulting statement, then save. To change a configured field's meaning or description, use its pencil/**Edit** action. To edit an authored occurrence in Markdown, use **Go to source**.
+![[Screenshot - Connection details toolbar.png]]
+
+*Desktop. The toolbar holds the add, replace, visibility and appearance actions. The Guide property and the Markdown link each appear in the source list.*
+
+## Define or change a relationship
+
+- For an inferred connection, choose **Define relationship** in the connector menu or use the **+** button in details. Choose any of the six directions, then select a field and where to save it. The original link stays in place.
+- For a single editable YAML declaration or a matching reciprocal pair, choose **Change ontology** in the menu or use the **Replace** button in details. The editor starts in the current direction. Choose another direction or field and review the change before saving. A Markdown note can define an eligible connection to an attachment or URL.
+- The **+** button on a defined connection adds another declaration. If several declarations conflict, details explains the conflict and shows the sources you can review or remove before replacing the ontology.
+
+K-Plex can replace ontology in YAML frontmatter. If a relationship property is written in the Markdown body, details shows a hint and **Go to source** opens the text for editing. The pencil beside a field edits its configured name or description.
+
+The visibility and style buttons sit with the other connection actions. **Hide connection** opens the form where you choose the owning note and Hidden property. The form can set up the first Hidden property when you save.
 
 This is especially important when one edge is supported by several links or fields. A graph edge is a resolved view; evidence tells you what you would actually be editing.
 

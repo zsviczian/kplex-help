@@ -541,7 +541,6 @@
     }
   },
   "navigationHistory": [
-    "00 Start Here/Choose a topic.md",
     "04 Filter and focus/Expand a note into sections.md",
     "10 Discover by topic/06 Reduce clutter and reveal detail.md",
     "11 Release notes/Release notes.md",
@@ -580,6 +579,7 @@
     "11 Release notes/Releases 0.4.md",
     "Assets/Screenshot - Background indexing effort.png",
     "11 Release notes/Release 0.4.5.md",
+    "11 Release notes/Release 0.4.6.md",
     "Start Here.md"
   ],
   "allowOntologySuggester": true,
@@ -594,6 +594,7 @@
   "boldFields": false,
   "allowAutozoom": false,
   "trackpadNavigation": false,
+  "trackpadPinchSensitivity": 5,
   "singleClickExternalNavigation": false,
   "connectionSourceModifier": "none",
   "allowAutofocuOnSearch": true,
@@ -621,6 +622,13 @@
   "childMaxHeight": 548,
   "noteTypeField": "Note type",
   "noteTypeProperties": {},
+  "commonNodeProperties": [
+    {
+      "field": "aliases",
+      "visible": false,
+      "creationVisible": true
+    }
+  ],
   "kplexInitialized": true,
   "startInPopout": false,
   "lastActivePath": "Start Here.md",
@@ -1220,6 +1228,7 @@
     "previous": "Previous",
     "next": "Next"
   },
+  "genericRelationshipSelection": null,
   "lateralCreationRoles": {
     "left": "left",
     "right": "right"
@@ -1286,6 +1295,7 @@
   "nodeImageProperty": "node-image",
   "attachmentImageDisplay": "thumbnail-label",
   "allowRemoteNodeImages": false,
+  "generateLocalVideoThumbnails": true,
   "editNewNodeAfterCreate": false,
   "newNodeAfterSaving": "return",
   "periodicNoteAfterSaving": "sidecar",
@@ -1299,7 +1309,10 @@
   "startupIndexInfoBubbleSeen": true,
   "deletePromptInitialized": false,
   "confirmFileDelete": true,
+  "confirmFolderDelete": true,
+  "confirmCanvasFolderMove": true,
   "removeOntologyLinksOnDelete": true,
+  "showRemainingReferencesOnDelete": true,
   "appearanceThemes": {
     "version": 2,
     "migrationComplete": true,

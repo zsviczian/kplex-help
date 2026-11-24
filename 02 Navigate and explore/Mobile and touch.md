@@ -23,6 +23,8 @@ Explore your notes on a phone or tablet. Use touch gestures to move around, open
 
 Phones naturally fit the side-panel experience, while tablets can use a normal K-Plex tab or side panel. Desktop, tablet, mobile, sidepanel and pop-out surfaces can keep separate density and column profiles.
 
+Set **Pinch zoom sensitivity** under **Canvas behavior → Navigation & interaction** to adjust the response of trackpad and touchscreen pinches. The default is **5**. Use **1** for the earlier response. Trackpad pinching uses this setting in either desktop navigation mode.
+
 If a desktop instruction says **right-click**, use **long-press** on touch. The directions and relationship actions work the same way on each device.
 
 Existing files also offer a **K-Plex** submenu in supported Obsidian file, tab and resolved-link context menus. Phones offer **Open in side panel**. Tablets additionally offer **Open**, **Open in new tab** and **Open to the right**; new pop-out windows are desktop-only. See [[Navigating the Plex|Navigating the canvas]] for the destination choices.

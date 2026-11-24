@@ -13,9 +13,9 @@ Friend:
 
 Capture a workshop plan without rebuilding the same headings each time. This vault includes two plain Markdown templates in its Templates folder; they need no Templater commands.
 
-![[Screenshot - Creation type tabs.png]]
+![[Screenshot - Relationship creation properties.png]]
 
-*Desktop: the supplied Workshop plan template is selected. This is the dialog before saving; creating it adds a real note and the reviewed connection.*
+*Desktop. The supplied Workshop plan template is selected. The example shows a Workshop stage property and Return as the next action.*
 
 ## Try it
 

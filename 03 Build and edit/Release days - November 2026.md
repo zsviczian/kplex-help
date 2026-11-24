@@ -11,6 +11,7 @@ Child:
 - '[[2026-11-09]]'
 - '[[2026-11-15]]'
 - '[[2026-11-20]]'
+- '[[2026-11-24]]'
 ---
 # Release days — November 2026
 
@@ -22,3 +23,4 @@ Choose a date, then follow its earlier/later connections or open the release not
 - [[2026-11-09]] — K-Plex 0.4.3
 - [[2026-11-15]] — K-Plex 0.4.4
 - [[2026-11-20]] — K-Plex 0.4.5
+- [[2026-11-24]] — K-Plex 0.4.6

@@ -24,6 +24,8 @@ Is the graph still wrong after checking the affected note? Capture diagnostics f
 
 **Report a bug** copies a diagnostic report and opens a dialog where you can review it. It is also available from the graph's background context menu in K-Plex. A report complements your description; it does not capture everything that happened on screen or replace a short recording of an intermittent issue.
 
+The report includes recent graph builds and source checks, their phases and outcomes, and whether a cache save was scheduled or actively writing. These records use counts and timings without note names, folder paths or note content. Include the actions immediately before the problem, such as a folder move or a new link while the graph was loading.
+
 ## more useful passive activity information
 
 Both report routes include a short activity summary from this K-Plex session, plus current work/readiness information. No debug-console setup is needed. Copying the report does not upload it, reset the capture or start a new indexing job.

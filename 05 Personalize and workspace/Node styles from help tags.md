@@ -44,4 +44,6 @@ Use a Markdown node's **Set note type** action to choose a valid tag/type. K-Ple
 
 In the shared style editor, define up to **16 ordered document properties** to show below the name. Enable the useful rows and inspect the preview for your selected note. Property text has its own global font size. These definitions describe what to display; they do not silently add data to existing notes.
 
+Use **Show property label** to display a field name or a custom label beside its value. An icon or emoji can make the field easier to scan. When width is tight, labels shorten first to leave more room for values. **Common properties** lets you choose which fields to offer while creating a related note independently of their visibility on the canvas.
+
 **Add missing properties** previews a single eligible note's absent fields before writing them. **Review note types** finds invalid types, missing matching tags and missing configured properties for explicit review. Existing values, including empty, false or null values, are kept. A Markdown node can also open Obsidian's native **File properties** sidebar.

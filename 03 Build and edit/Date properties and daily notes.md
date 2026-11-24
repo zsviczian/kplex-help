@@ -10,6 +10,7 @@ Related:
 - '[[Relationship sources and inference]]'
 - '[[Meeting notes and daily notes]]'
 - '[[Connection details and evidence]]'
+- https://www.youtube.com/watch?v=H57KlM7wq1w
 Friend:
 - '[[Release days]]'
 ---
@@ -68,6 +69,8 @@ When you create **today's** Daily Note and yesterday is missing, the creation di
 ![[Screenshot - Daily note calendar.png]]
 
 *Desktop: dots mark existing November daily notes, including the release dates. The Date field selects a day; Go navigates or asks before creation.*
+
+![My Daily Notes Workflow in Obsidian with K-Plex](https://www.youtube.com/watch?v=H57KlM7wq1w)
 
 ## Follow the release-day demonstration
 

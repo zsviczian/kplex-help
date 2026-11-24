@@ -8,6 +8,8 @@ Guide:
 - '[[Releases 0.4]]'
 Previous:
 - '[[Release 0.4.4]]'
+Next:
+- '[[Release 0.4.6]]'
 Explains:
 - '[[On demand vs Eager]]'
 - '[[Understanding index status]]'

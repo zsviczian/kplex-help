@@ -34,7 +34,7 @@ A placeholder can retain its intended path and a link display alias, for example
 
 **Control-click** on Windows or **Command-click** on macOS opens a placeholder's creation dialog without moving the originating canvas center. Double-click also provides the normal materialization route.
 
-The **Action** control, above the creation tabs, chooses what happens after saving:
+The **Action** control, below the file type and template controls in **Add relationship**, chooses what happens after saving:
 
 | Choice | Result |
 | --- | --- |
@@ -53,15 +53,23 @@ Folder-child creation produces a real Markdown note or Excalidraw drawing, not a
 
 ## Choose Markdown, Excalidraw or Placeholder
 
-The creation type is a tab, separate from the **Action** above it. Choose **Markdown** for a written note, **Excalidraw** for a drawing, or **Placeholder** to keep an unwritten idea. Unavailable tabs are hidden: Excalidraw needs its enabled integration, and folder-child creation offers physical files rather than placeholders. K-Plex opens the tab you used last time.
+Choose **Markdown** for a written note, **Excalidraw** for a drawing, or **Placeholder** to keep an unwritten idea. In **Add relationship**, use **Action** below the file type controls to choose where you go next. Excalidraw needs its enabled integration, and folder-child creation offers physical files. K-Plex opens the tab you used last time when that type is available.
 
 Under **Settings → K-Plex → Ontology → Relationship behavior**, set **Markdown template folder**. Start typing to find and complete an existing folder. The Markdown tab lists templates from that folder; **No K-Plex template** leaves ordinary creation automation in control. An explicit K-Plex selection replaces automatic creation templates for that note. Templates requiring Templater need its supported, enabled parser.
 
-Each type has its own Template list. Escape dismisses an open list first; a second Escape can close the dialog. Name, Alias, Folder and Action fit beside their controls, adapting to smaller screens.
+Each type has its own Template list. Escape dismisses an open list first. A second Escape can close the dialog. Name, Alias, Folder and Action adapt to smaller screens.
 
-![[Screenshot - Creation type tabs.png]]
+![[Screenshot - Relationship creation properties.png]]
 
-*Desktop: Action stays above the type tabs. The Markdown tab has selected the supplied Workshop plan template; its create button names the file type.*
+*Desktop: the Markdown tab has selected the supplied Workshop plan template. Action is below the type controls.*
+
+## Fill in properties as you create a related note
+
+1. In **Add relationship**, choose a physical note type tab and fill in the filename.
+2. Use the **Note type** picker to select a configured type. The composer shows the common and type-specific properties available for that new note.
+3. Fill in the properties you want to set. For example, choose a workshop type and enter an audience or date before saving. A display-name property can differ from the filename. Template properties you leave untouched keep their values.
+
+Open **Settings → K-Plex → Visual styling → Node styling → Common properties** and turn on **Show during creation** for the fields you want in the composer. This is separate from **Show on node**. The property fields apply to new writable notes.
 
 ## Start a drawing from a template
 
@@ -71,9 +79,9 @@ K-Plex remembers the last selection after a drawing is successfully created. The
 
 For example, configure planning and sketch templates in Excalidraw. Create a related drawing using the planning template, then open a folder-child drawing dialog: the planning choice is ready to reuse. Choose Blank drawing when the next idea needs a fresh page.
 
-![[Screenshot - Excalidraw creation tab.png]]
+![[Screenshot - Excalidraw creation options.png]]
 
-*Desktop: Excalidraw has its own tab and Template field. Blank drawing starts without a drawing template.*
+*Desktop. The Excalidraw tab has its own Template field and puts Action below it. Blank drawing starts with an empty canvas.*
 
 ## When creation or refresh is still pending
 
@@ -83,7 +91,7 @@ Newly created notes and drawings can become searchable while wider indexing cont
 
 ## Let templates finish before linking
 
-If Templater applies a folder or file-creation template, K-Plex waits for that processing before adding aliases, display names or relationship properties to the new note. This also matters when the new note will own a reversed relationship. The dialog can show **Waiting for the note template to finish…** while template commands run.
+If Templater applies a folder or file-creation template, K-Plex waits for that processing before adding aliases, display names or relationship properties to the new note. This also matters when the new note will own a reversed relationship. The dialog can show **Waiting for the note template to finish…** while template commands run. Obsidian and the note's template control its initial view, including workflows that choose between Markdown and Excalidraw.
 
 Use the normal creation recovery flow if template processing fails; check the actual saved file before trying again. A template command that depends on whichever editor currently has focus can target a different pane when a note opens in Sidecar. Such automation should target the created file or its specific view.
 

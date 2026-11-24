@@ -7,6 +7,7 @@ tags:
 Related:
 - '[[Navigating the Plex]]'
 - '[[Create a relationship]]'
+- https://www.youtube.com/watch?v=O-7JHDj5d7Y
 Next:
 - '[[How to use this help vault]]'
 ---
@@ -35,7 +36,7 @@ Understand the map before changing your own notes. Take a short walk through thi
 
 Open [[Choose a topic|Choose a topic]], select **First steps with K-Plex**, then follow its child notes. You can also go straight to [[Relationship roles|Relationship roles]].
 
-[Watch a K-Plex introduction](https://youtu.be/O-7JHDj5d7Y)
+![K-Plex for Dummies: The Beginner's Guide to Obsidian Visual Linking](https://www.youtube.com/watch?v=O-7JHDj5d7Y)
 
 > [!warning] Editing is real
 > Creating, moving or unlinking explicit graph relationships can change source note properties. Use disposable notes for your first editing exercise; keep your normal vault backups.

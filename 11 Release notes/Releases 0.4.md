@@ -6,6 +6,7 @@ Guide:
 - '[[Release notes]]'
 
 Child:
+- '[[Release 0.4.6]]'
 - '[[Release 0.4.5]]'
 - '[[Release 0.4.4]]'
 - '[[Release 0.4.3]]'
@@ -15,8 +16,9 @@ Child:
 ---
 # K-Plex 0.4 releases
 
-Follow the improvements from exporting and scripting your map to creating and organizing notes directly in it.
+Follow the improvements from exporting and scripting your map to creating, connecting and organizing notes directly in it.
 
+- [[Release 0.4.6|0.4.6 — Shape notes and connections as you work]]: creation properties, direct ontology editing, video thumbnails and steadier folder changes.
 - [[Release 0.4.5|0.4.5 — Keep working while your map catches up]]: adjustable background effort, steadier connections, saved-graph recovery, appearance sources and web-link improvements.
 - [[Release 0.4.4|0.4.4 — Create in context and keep your place]]: separate creation tabs and templates, richer note types, saved-list previews, mobile layout and faster plugin initialization.
 - [[Release 0.4.3|0.4.3 — Daily notes and a steadier map]]: calendar navigation, journal gap links, compact pins and indexing reliability.

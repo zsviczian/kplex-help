@@ -52,4 +52,6 @@ When a compatible saved graph is available, K-Plex can display it while validati
 
 After Eager preparation finishes, file changes update affected relationships instead of routinely turning the whole graph into unprepared neighborhoods. Canvas edits and the area you are actively using take priority over unrelated work. Source recovery also reuses valid information to reduce repeated cache reads.
 
+When a folder is moved, deleted or imported while the saved graph is loading, K-Plex records the changes and processes the pending work after loading. Renaming a folder can trigger a burst of file events. K-Plex uses the affected paths to reconcile those changes while giving visible edits priority.
+
 Timing still depends on vault size, changed files, disk access and Sync activity. If preparation repeatedly restarts or a gate stays at **…**, capture diagnostics with the active note and recent actions before rebuilding or purging.

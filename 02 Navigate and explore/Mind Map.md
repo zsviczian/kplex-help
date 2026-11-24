@@ -9,6 +9,7 @@ Related:
 - "[[Example - Workshop plan]]"
 - "[[Compass]]"
 - "[[Facets]]"
+- https://www.youtube.com/watch?v=oRUXDwe-x3Q
 Friend:
 - "[[Expand a note into sections]]"
 ---
@@ -48,3 +49,7 @@ Choose **Export → Canvas to MindMap Markdown** in the canvas context menu to c
 ## Use the view that suits the task
 
 Return to [[Compass|Compass]] when you want the selected note's immediate neighborhood. Try [[Facets|Facets]] when the useful question is which category each connected note belongs to.
+
+This video shows how Mind Map, Facets and drag-and-drop linking work together in K-Plex 0.3.0.
+
+![K-Plex 0.3.0 for Obsidian: Infinite Mindmap, Facets, Drag & Drop Linking + More](https://www.youtube.com/watch?v=oRUXDwe-x3Q)

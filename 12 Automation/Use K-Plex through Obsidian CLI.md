@@ -10,7 +10,7 @@ Guide:
 Friend:
 - '[[K-Plex API examples]]'
 Related:
-- '[[skill]]'
+- https://github.com/zsviczian/kplex/blob/main/skills/kplex-obsidian-cli/SKILL.md
 - https://help.obsidian.md/cli
 - https://github.com/zsviczian/kplex/blob/main/docs/CLI.md
 ---
@@ -20,13 +20,19 @@ Let a terminal script or local assistant inspect your map without a separate ser
 
 ## Give an assistant the skill
 
-Point Codex, Claude or another local assistant to [[skill]] available at https://github.com/zsviczian/kplex-help/blob/main/skill.md.
+Install the skill for Codex, Claude or another supported assistant with the skills CLI:
+
+```sh
+npx skills add zsviczian/kplex --skill kplex-obsidian-cli
+```
+
+Use `npx skills update kplex-obsidian-cli` to pick up changes. You can also give your assistant the [current skill file](https://github.com/zsviczian/kplex/blob/main/skills/kplex-obsidian-cli/SKILL.md).
 
 For example:
 
-> Read the K-Plex skill at `https://github.com/zsviczian/kplex-help/blob/main/skill.md`. In vault `<my-vault>`, find my workshop plan and explain its direct Child relationships. Report any incomplete coverage. Do not change my notes.
+> Use the K-Plex Obsidian CLI skill. In vault `<my-vault>`, find my workshop plan and explain its direct Child relationships. Report any incomplete coverage. Keep my notes read-only.
 
-The file is also available [directly on GitHub](https://raw.githubusercontent.com/zsviczian/kplex-help/main/skill.md). If your tool installs skills by folder, copy it into a `kplex-obsidian-cli` folder as `SKILL.md` using that tool's installation convention.
+For a manual installation, copy the [skill file](https://raw.githubusercontent.com/zsviczian/kplex/main/skills/kplex-obsidian-cli/SKILL.md) into a `kplex-obsidian-cli` folder as `SKILL.md` using your assistant's installation convention.
 
 CLI eval has the privileges of your Obsidian session. Run local code you trust. The skill guides access; it does not grant an assistant permission to edit notes, import settings, install plugins or send content elsewhere.
 

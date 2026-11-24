@@ -11,6 +11,7 @@ Child:
 Related:
 - '[[Use cases]]'
 - '[[Choose a topic]]'
+- https://www.youtube.com/watch?v=pQbv5jSaW9Q
 ---
 # Get started
 
@@ -22,3 +23,5 @@ New to K-Plex, or opening this demo vault for the first time? Start with a short
 - **Open the demo safely:** [[README|Check setup and version information]].
 
 After your first walk, choose [[Use cases|something useful to accomplish]] or [[Choose a topic|a technique to practice]].
+
+![Meet K-Plex: The New Obsidian Graph View Plugin (ExcaliBrain 2.0)](https://www.youtube.com/watch?v=pQbv5jSaW9Q)

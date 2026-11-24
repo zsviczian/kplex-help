@@ -19,7 +19,7 @@ Watch out:
 
 Remove one reason for a connection while keeping the others. Open Connection details and remove the specific editable property entry you no longer need.
 
-![[Screenshot - Connection Details.png]]
+![[Screenshot - Connection details toolbar.png]]
 
 *Inspect each source before removing an eligible property entry; another source may still support the connection.*
 

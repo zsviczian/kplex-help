@@ -7,6 +7,8 @@ tags:
 - kplex/navigation
 Friend:
 - '[[The spatial relationship model]]'
+Related:
+- https://www.youtube.com/watch?v=XIq8uf8OaNI
 Next:
 - '[[Vault Search vs Find in this Plex]]'
 ---
@@ -79,3 +81,7 @@ K-Plex's **Page Preview** preference applies across normal tabs, sidebars and po
 ## Rename while preserving a useful display name
 
 A node's Rename action follows native file renaming and link maintenance. When the note already has a configured display-name property such as aliases or title, the dialog offers **Update** for that property. Choose whether it should follow the new filename. Other aliases remain intact; K-Plex does not add an unrelated display field merely because you rename.
+
+For a guided tour of the graph and its navigation, watch the full walkthrough.
+
+![Obsidian Graph View Reimagined: Full K-Plex Walkthrough & Demo](https://www.youtube.com/watch?v=XIq8uf8OaNI)

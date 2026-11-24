@@ -22,9 +22,9 @@ sessionSize: "short"
 
 Show how two ideas belong together. Add a relationship from a gate and choose an existing note, a new note or an idea to write later.
 
-![[Screenshot - Creation type tabs.png]]
+![[Screenshot - Relationship creation properties.png]]
 
-*Direction and relationship field sit together. Choose an existing note or create a new one, then decide what should happen after saving.*
+*Desktop. Direction and field sit together at the top. The Note type picker and optional properties come before the file type tabs and Action.*
 
 ## Connect two ideas
 
@@ -33,11 +33,17 @@ Show how two ideas belong together. Add a relationship from a gate and choose an
 3. Check the direction beside the relationship-field selector. The starting gate supplies the default; dropping onto another node's gate does not replace it. **All** lets you browse fields from every direction.
 4. Find an existing note, then select **Link**. Alternatively, type a new name and create a note or placeholder.
 
+You can search for an image, PDF, Canvas file or other indexed attachment when the Markdown origin will store the property. Use an eligible Markdown target if it needs to own the property or receive a reciprocal declaration.
+
+Paste a full Markdown link such as `[Workshop reference](https://example.com)` or a wikilink such as `[[Workshop plan|Agenda]]` into the name field to keep its display label. Review the target and field before choosing **Link**.
+
 For example, center a project and add a source as a Parent, an example as a Child or a risk as a Challenger. Choose a property name that fits your work; [[Ontology and relationship fields|ontology settings]] decide where it appears.
 
 ## Keep your flow
 
-**After saving** shows the next action, including Return, Create another, Follow node and the available editing/opening destinations. Use Return to keep collecting connections around the same center. Creating a note and linking an existing note or web link remember separate choices. See [[Create notes and placeholders|creation destinations]] for the full list.
+**Action**, below the file type and template controls, chooses what happens after saving. Use Return to keep collecting connections around the same center. Creating a note and linking an existing note or web link remember separate choices. See [[Create notes and placeholders|creation destinations]] for the full list.
+
+If the current canvas's filters or lenses hide the newly linked node, K-Plex tells you that the link was saved. Review [[Quick Filter]] or [[Graph Lenses]] to see it.
 
 A relationship is saved in the supported source note, not just drawn on screen. When several sources support a connection, [[Connection details and evidence|inspect its details]] before changing it.
 
@@ -53,4 +59,4 @@ For eligible Markdown endpoints, **Flip owner** changes which note will store th
 
 One explicit property normally describes the relationship from both endpoints. If you also need its inverse physically written in the other note, enable **Also write inverse ontology** in Relationship behavior settings. It starts off and needs a configured inverse pair and two eligible Markdown notes. Review the owning note and field before saving. The writes are separate; if one succeeds and the other fails, use the offered recovery for the missing write rather than creating the connection again.
 
-**Add relationship** opens the composer in All mode; **Add previous** and **Add next** select those sequence directions. Find them in Obsidian's Command Palette or configure them in Actions and shortcuts.
+**Add relationship** remembers the direction and field you last saved with that command. **Add previous** and **Add next** select their sequence directions. Find them in Obsidian's Command Palette or configure them in Actions and shortcuts. When you invoke the command from a K-Plex canvas, the dialog names that canvas's source note and keeps it if focus changes.

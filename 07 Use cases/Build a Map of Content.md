@@ -13,6 +13,8 @@ Friend:
 - '[[Past nodes and pins]]'
 - '[[Create a relationship]]'
 - '[[Research and learning]]'
+Related:
+- https://www.youtube.com/watch?v=ii15UwpsvtU
 ---
 # Build a Map of Content
 
@@ -40,4 +42,6 @@ The graph is built from relationships in your notes. It does not automatically w
 
 Keep the MoC centered in a second canvas while dragging notes from another view, or use the pin-and-gate workflow above. See [[Drag drop and reclassify]].
 
-Watch [Build a Map of Content with K-Plex](https://youtu.be/ii15UwpsvtU), or continue with [[Research and learning|Turn research into an article]].
+![How to build your Map of Content with K-Plex](https://www.youtube.com/watch?v=ii15UwpsvtU)
+
+Continue with [[Research and learning|Turn research into an article]].
