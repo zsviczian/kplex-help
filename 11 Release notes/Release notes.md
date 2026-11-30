@@ -24,6 +24,7 @@ Related:
   - "[[Recently added features]]"
   - "[[README]]"
 Friend:
+- '[[Release 0.5.0]]'
 - '[[Release 0.4.5]]'
 - '[[Release 0.4.4]]'
 - '[[Release 0.4.3]]'
@@ -32,6 +33,10 @@ Friend:
 # K-Plex release notes
 
 Wondering whether an update helps your workflow? Browse what changed, then follow a feature link to learn how to use it.
+
+## Upcoming draft
+
+[[Release 0.5.0]] covers sharing an explorable collection of notes through K-Plex Publish.
 
 ## K-Plex 0.4.5 — Keep working while your map catches up
 

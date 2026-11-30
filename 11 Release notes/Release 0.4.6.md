@@ -8,6 +8,8 @@ Guide:
 - '[[Releases 0.4]]'
 Previous:
 - '[[Release 0.4.5]]'
+Next:
+- '[[Release 0.5.0]]'
 Explains:
 - '[[Create a relationship]]'
 - '[[Create notes and placeholders]]'

@@ -59,3 +59,7 @@ Paste the result into a Markdown note, or use Excalidraw's **MindMap Builder** t
 ## Keep a record of your exploration
 
 Choose **Export → Breadcrumbs to Markdown** after exploring. It copies this canvas's visit trail, including returns to the same note, rather than a deduplicated reading list. See [[Footprints and breadcrumbs|Footprints and breadcrumbs]].
+
+## Share an explorable publication
+
+Use [[Publish a collection of notes]] to give readers a browser view of selected notes, drawings, and their connections.
