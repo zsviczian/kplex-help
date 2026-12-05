@@ -22,7 +22,11 @@ Turn an Obsidian collection into a map anyone with a browser can explore. Reader
 
 ## Choose the part you want to share
 
-On desktop, right-click the K-Plex canvas and choose **Export → Publish static site**. Pick an entry note and include all vault notes or build a selection with note, folder, tag, and property rules. Exclusions take priority. **Preview publication** lets you review the selected notes and their connections, choose attachments, and check references that need attention. Use **Back** to revisit your selection.
+On desktop, right-click an empty part of the K-Plex canvas and choose **Export → Publish static site**, or run **K-Plex: Publish static site** from Obsidian’s command palette. Pick an entry note and include all vault notes or build a selection with note, folder, tag, and property rules. Exclusions take priority. **Preview publication** lets you review the selected notes and their connections, choose attachments, and check references that need attention. Use **Back** to revisit your selection.
+
+![[Screenshot - Publish canvas menu.png]]
+
+*Desktop. Publish is in the canvas Export submenu. See [[Publish a collection of notes#Open Publish|how to find Publish in the command palette]].*
 
 **Use configured display names** follows the same priority order as K-Plex in Obsidian, so a title or alias can replace the filename. **Public properties** adds the selected property values to the exported data and makes them searchable. Visible relationship labels are included separately.
 
@@ -39,6 +43,10 @@ Turn on **Include web link nodes** to publish website nodes and their graph conn
 Share Excalidraw drawings as SVG with embedded fonts or as PNG at a chosen resolution. Export light drawings, dark drawings, or both independently of the reader theme. When both image variants are included, the reader switches between them with the theme.
 
 `excalidraw-open-md` determines which side opens on the drawing’s own page. You can also approve Markdown backs for drawings that open on the canvas. `excalidraw-embed-md` controls ordinary embeds in other notes. Explicit image references can show the drawing, a frame, or an area, while references to a Markdown heading or block show that excerpt. Open the [[Repair cafe field guide]] to compare all four combinations and see the same drawing used in different ways.
+
+## Open the same node again from a link
+
+Right-click a node and choose **Copy path → As K-Plex URL** to copy a link that centers it in K-Plex. A note with a unique `kplex-id` keeps its link when renamed or moved. Other files and folders use their vault-relative paths, and tags use their full names. The submenu also offers the standard Obsidian URL for files, available paths for files and folders, and the original **Copy node link** action.
 
 ## Sources
 

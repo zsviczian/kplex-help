@@ -15,14 +15,26 @@ kplex-id: 77b6b367-6cce-4b1a-b3c3-d4f0491f07bb
 ---
 # Publish a collection of notes
 
-Share the route through your notes as well as the notes themselves. A K-Plex publication gives readers a Compass graph, a Sidecar for reading, and optional full-text search in a browser.
+Share the route through your notes as well as the notes themselves. A K-Plex publication gives readers a graph they can explore in Compass or Mind Map, a Sidecar for reading, and optional full-text search in a browser.
+
+## Open Publish
+
+**From K-Plex on desktop.** Right-click an empty part of the canvas and choose **Export → Publish static site**.
+
+![[Screenshot - Publish canvas menu.png]]
+
+**From Obsidian’s command palette.** Press **Ctrl+P** on Windows or Linux, or **Cmd+P** on macOS. Search for **K-Plex: Publish static site** and press **Enter**.
+
+![[Screenshot - Publish command palette.png]]
+
+Both routes open the same setup, where you choose an entry note and what to share.
 
 ## Try it with the repair café
 
-1. Run **K-Plex: Publish static site** on desktop. Set [[Repair cafe field guide]] as the entry note and add a folder include rule for **Publish demo**.
-2. Add a note exclusion for [[Repair cafe organizer notes]]. Turn on **Review linked attachments**. To see a public document property in the example, add **Workshop role** to **Public properties**.
+1. Set [[Repair cafe field guide]] as the entry note and add a folder include rule for **Publish demo**.
+2. Add a note exclusion for [[Repair cafe organizer notes]]. Turn on **Review linked attachments**. To make the example’s **Workshop role** values searchable, add that field to **Public properties**.
 3. Choose **Preview publication**. Check that the organizer note is outside the selection. Approve **Icon - Stopwatch.svg** to include it in the arrival excerpt. Leave **Include Markdown backs of drawings** unchecked for the first export.
-4. Choose **Download web runtime** when the matching version is available, or import its runtime pack. Export in one of the formats below.
+4. Choose an export format. **Export site** can use the web player from jsDelivr. For an offline copy, choose **Download web runtime** or select a local runtime pack before you export.
 5. Compare the repair café’s four drawing pages with the live embeds in its field guide. For a second export, approve the Markdown back of [[Repair cafe arrival map]] and compare its own page again.
 
 ## Choose an output
