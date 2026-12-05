@@ -20,21 +20,47 @@ Turn an Obsidian collection into a map anyone with a browser can explore. Reader
 
 > [!note] Draft for 0.5.0
 
-## Choose the part you want to share
+## Publish a collection in five steps
 
-On desktop, right-click an empty part of the K-Plex canvas and choose **Export → Publish static site**, or run **K-Plex: Publish static site** from Obsidian’s command palette. Pick an entry note and include all vault notes or build a selection with note, folder, tag, and property rules. Exclusions take priority. **Preview publication** lets you review the selected notes and their connections, choose attachments, and check references that need attention. Use **Back** to revisit your selection.
+On desktop, right-click an empty part of the K-Plex canvas and choose **Export → Publish static site**, or run **K-Plex: Publish static site** from Obsidian’s command palette. The screenshots use the [[Repair cafe field guide]] example. Use **Back** to revisit a step. Changing what you share calls for a fresh review. See [[Publish a collection of notes#Open Publish|how to open Publish]].
 
-![[Screenshot - Publish canvas menu.png]]
+### 1. Choose what to publish
 
-*Desktop. Publish is in the canvas Export submenu. See [[Publish a collection of notes#Open Publish|how to find Publish in the command palette]].*
+Name the publication and pick the entry note. Include all vault notes or choose notes through folder, tag, note, and property rules. Exclusions take priority.
 
-**Use configured display names** follows the same priority order as K-Plex in Obsidian, so a title or alias can replace the filename. **Public properties** adds the selected property values to the exported data and makes them searchable. Visible relationship labels are included separately.
+![[Screenshot - Publish step 1 - Select notes.png|620]]
 
-## Give readers a site or a copy they can open locally
+### 2. Choose what readers can see
 
-Use **Export site** for GitHub Pages or another static host. The site can load the web player from jsDelivr. **Export offline folder** keeps notes and assets in separate files, while **Export offline HTML** packages the publication in one file. Both offline formats open directly in a browser.
+Decide which properties, attachments, and web link nodes can be shared. **Use configured display names** follows the priority order from K-Plex in Obsidian. **Public properties** makes selected values searchable and readable in the export data. Visible relationship labels are included separately.
 
-Readers can switch between Compass and Mind Map, resize the Sidecar or dock it on either side or below the graph, and revisit notes in their session history. Pins are optional, and both pins and history use the graph’s note-type colors and icons. Light and dark themes are included by default. From the canvas menu, readers can control siblings, crosslinks, and relationship labels. A copied note address carries these choices along with the view, Sidecar, and theme settings.
+![[Screenshot - Publish step 2 - Choose shared content.png|620]]
+
+### 3. Review the publication
+
+Select **Preview publication** to check the notes, connections, and references. Approve the attachments and drawing backs you want to share, and review any proposed note IDs before applying them.
+
+![[Screenshot - Publish step 3 - Review publication.png|620]]
+
+### 4. Set up the reader
+
+Choose the initial view, Sidecar position and visibility, theme, siblings, crosslinks, and relationship labels. Include pins if you want readers to have starting points at the top. Light and dark themes are available by default. A copied note address can specify different reader settings.
+
+![[Screenshot - Publish step 4 - Set up the reader.png|620]]
+
+### 5. Export publication
+
+Choose **Create a subfolder** to let K-Plex name the export. For an exact name, choose **Use selected folder** and create or select that folder in the picker. If the folder already contains a file or subfolder needed by the export, K-Plex asks you to choose another destination.
+
+![[Screenshot - Publish step 5 - Export publication.png|620]]
+
+**Export site** creates a folder for a static host such as GitHub Pages and can use the web reader from jsDelivr. **Open site in browser** starts a local preview at an address beginning with `http://127.0.0.1:`. K-Plex serves the exported files from desktop Obsidian to a browser on the same computer. The preview ends when K-Plex unloads or you open another site preview. Upload the export folder to share the site with others. **Show export folder** reveals `index.html` in Explorer or Finder.
+
+**Export offline folder** keeps notes and assets in separate files. **Export offline HTML** packages the publication in one file. Both open directly in a browser.
+
+## Explore the published graph
+
+Readers can switch between Compass and Mind Map, resize the Sidecar, and revisit notes from their session history. Pins and history use the graph’s note-type colors and icons.
 
 Turn on **Include web link nodes** to publish website nodes and their graph connections, including site nodes that group related links. The Sidecar previews pages that allow embedding and offers an original-page link. Supported public GitHub links show a summary in the Sidecar.
 

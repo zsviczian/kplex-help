@@ -35,7 +35,7 @@ Both routes open the same setup, where you choose an entry note and what to shar
 2. **Choose what readers can see.** Turn on **Review linked attachments**. To make **Workshop role** values searchable, add that field to **Public properties**. Then choose **Preview publication**.
 3. **Publication review.** Check that the organizer note is outside the selection. Approve **Icon - Stopwatch.svg** to include it in the arrival excerpt. Leave **Include Markdown backs of drawings** unchecked for the first export.
 4. **Set up the reader.** In **Reader defaults**, choose how the graph and Sidecar open. If you export both color modes, you can start in light, dark, or the reader’s system theme. Settings in a shared link take priority.
-5. **Export publication.** Choose **Export site** to use the web player from jsDelivr. For an offline copy, choose **Download web runtime** or select a local runtime pack before you export.
+5. **Export publication.** Under **Save files in**, choose **Create a subfolder** or **Use selected folder**. To set the exact folder name, create or select that folder in the picker and use it directly. Choose **Export site** for static hosting. For an offline copy, choose **Download web runtime** or select a runtime pack before exporting.
 
 Use **Back** and **Continue** to revisit your choices. Changing the selection or shared content calls for a fresh review. After exporting, compare the repair café’s four drawing pages with the live embeds in the field guide. For a second export, approve the Markdown back of [[Repair cafe arrival map]] and compare its own page again.
 
@@ -46,6 +46,8 @@ Use **Back** and **Continue** to revisit your choices. Changing the selection or
 | **Export site** | Serve the whole folder over HTTP, or upload its contents to a static host such as GitHub Pages. |
 | **Export offline folder** | Open the folder’s index.html directly in a browser. Keep the accompanying files together. |
 | **Export offline HTML** | Open the exported HTML file directly in a browser. The publication travels in one file. |
+
+After a site export, **Open site in browser** starts a preview at an address beginning with `http://127.0.0.1:`. K-Plex serves the exported files from desktop Obsidian for your own computer. To share the site, upload the exported folder to a static host. **Show export folder** reveals `index.html` in Explorer or Finder.
 
 ## Review what becomes public
 
