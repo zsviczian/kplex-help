@@ -34,8 +34,9 @@ Both routes open the same setup, where you choose an entry note and what to shar
 1. Set [[Repair cafe field guide]] as the entry note and add a folder include rule for **Publish demo**.
 2. Add a note exclusion for [[Repair cafe organizer notes]]. Turn on **Review linked attachments**. To make the example’s **Workshop role** values searchable, add that field to **Public properties**.
 3. Choose **Preview publication**. Check that the organizer note is outside the selection. Approve **Icon - Stopwatch.svg** to include it in the arrival excerpt. Leave **Include Markdown backs of drawings** unchecked for the first export.
-4. Choose an export format. **Export site** can use the web player from jsDelivr. For an offline copy, choose **Download web runtime** or select a local runtime pack before you export.
-5. Compare the repair café’s four drawing pages with the live embeds in its field guide. For a second export, approve the Markdown back of [[Repair cafe arrival map]] and compare its own page again.
+4. In **Reader defaults**, choose how the publication opens. Set the graph view, Sidecar position and visibility, siblings, crosslinks, and relationship labels. If you export both color modes, you can start in light, dark, or the reader’s system theme. Settings in a shared link take priority.
+5. Choose an export format. **Export site** can use the web player from jsDelivr. For an offline copy, choose **Download web runtime** or select a local runtime pack before you export.
+6. Compare the repair café’s four drawing pages with the live embeds in its field guide. For a second export, approve the Markdown back of [[Repair cafe arrival map]] and compare its own page again.
 
 ## Choose an output
 
