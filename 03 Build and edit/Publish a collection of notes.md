@@ -31,12 +31,13 @@ Both routes open the same setup, where you choose an entry note and what to shar
 
 ## Try it with the repair café
 
-1. Set [[Repair cafe field guide]] as the entry note and add a folder include rule for **Publish demo**.
-2. Add a note exclusion for [[Repair cafe organizer notes]]. Turn on **Review linked attachments**. To make the example’s **Workshop role** values searchable, add that field to **Public properties**.
-3. Choose **Preview publication**. Check that the organizer note is outside the selection. Approve **Icon - Stopwatch.svg** to include it in the arrival excerpt. Leave **Include Markdown backs of drawings** unchecked for the first export.
-4. In **Reader defaults**, choose how the publication opens. Set the graph view, Sidecar position and visibility, siblings, crosslinks, and relationship labels. If you export both color modes, you can start in light, dark, or the reader’s system theme. Settings in a shared link take priority.
-5. Choose an export format. **Export site** can use the web player from jsDelivr. For an offline copy, choose **Download web runtime** or select a local runtime pack before you export.
-6. Compare the repair café’s four drawing pages with the live embeds in its field guide. For a second export, approve the Markdown back of [[Repair cafe arrival map]] and compare its own page again.
+1. **Choose what to publish.** Set [[Repair cafe field guide]] as the entry note, include the **Publish demo** folder, and exclude [[Repair cafe organizer notes]].
+2. **Choose what readers can see.** Turn on **Review linked attachments**. To make **Workshop role** values searchable, add that field to **Public properties**. Then choose **Preview publication**.
+3. **Publication review.** Check that the organizer note is outside the selection. Approve **Icon - Stopwatch.svg** to include it in the arrival excerpt. Leave **Include Markdown backs of drawings** unchecked for the first export.
+4. **Set up the reader.** In **Reader defaults**, choose how the graph and Sidecar open. If you export both color modes, you can start in light, dark, or the reader’s system theme. Settings in a shared link take priority.
+5. **Export publication.** Choose **Export site** to use the web player from jsDelivr. For an offline copy, choose **Download web runtime** or select a local runtime pack before you export.
+
+Use **Back** and **Continue** to revisit your choices. Changing the selection or shared content calls for a fresh review. After exporting, compare the repair café’s four drawing pages with the live embeds in the field guide. For a second export, approve the Markdown back of [[Repair cafe arrival map]] and compare its own page again.
 
 ## Choose an output
 
