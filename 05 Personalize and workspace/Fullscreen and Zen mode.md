@@ -10,6 +10,7 @@ Related:
 - '[[Sidecar]]'
 - '[[Layout density and typography]]'
 - '[[Actions and shortcuts]]'
+  - https://www.youtube.com/watch?v=XIq8uf8OaNI
 ---
 # Fullscreen and Zen mode
 

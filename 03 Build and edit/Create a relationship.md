@@ -7,6 +7,7 @@ tags:
 Related:
 - '[[Ontology and relationship fields]]'
 - '[[Relationship roles]]'
+  - https://www.youtube.com/watch?v=ii15UwpsvtU
 Next:
 - '[[Create notes and placeholders]]'
 Friend:

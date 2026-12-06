@@ -8,6 +8,7 @@ tags:
 Related:
   - "[[Relationship sources and inference]]"
   - "[[Connection details and evidence]]"
+  - https://www.youtube.com/watch?v=O-7JHDj5d7Y
 Previous:
   - "[[The spatial relationship model]]"
 Next:

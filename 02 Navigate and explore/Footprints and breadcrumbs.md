@@ -15,6 +15,8 @@ Friend:
 - '[[Rediscover and remember your notes]]'
 Watch out:
 - '[[Past nodes and pins]]'
+Related:
+  - https://www.youtube.com/watch?v=oRUXDwe-x3Q
 ---
 # Footprints and breadcrumbs
 

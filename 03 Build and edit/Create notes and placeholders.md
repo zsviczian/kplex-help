@@ -11,6 +11,8 @@ Previous:
 - '[[Create a relationship]]'
 Next:
 - '[[Drag drop and reclassify]]'
+Related:
+  - https://www.youtube.com/watch?v=O-7JHDj5d7Y
 ---
 # Create notes and placeholders
 

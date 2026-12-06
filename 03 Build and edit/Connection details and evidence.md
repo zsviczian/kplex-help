@@ -16,6 +16,7 @@ Next:
 - '[[Unlink and delete]]'
 Related:
 - "[[Remove one relationship source]]"
+  - https://www.youtube.com/watch?v=H57KlM7wq1w
 learningMode: "read"
 sessionSize: "short"
 ---

@@ -11,6 +11,8 @@ Previous:
   - "[[Layout density and typography]]"
 Next:
   - "[[Images in nodes]]"
+Related:
+  - https://www.youtube.com/watch?v=H57KlM7wq1w
 ---
 # Node styles from help tags
 

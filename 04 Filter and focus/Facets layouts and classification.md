@@ -10,6 +10,7 @@ Related:
 - "[[Example - Read by topic]]"
 - "[[Example - Workbench questions]]"
 - "[[Graph Lenses]]"
+  - https://www.youtube.com/watch?v=oRUXDwe-x3Q
 ---
 # Choose layouts and read classification
 

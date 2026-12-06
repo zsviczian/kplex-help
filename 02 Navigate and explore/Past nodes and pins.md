@@ -11,6 +11,8 @@ Previous:
 - '[[Vault Search vs Find in this Plex]]'
 Next:
 - '[[Editor node and web pages]]'
+Related:
+  - https://www.youtube.com/watch?v=ii15UwpsvtU
 ---
 # Past nodes and pins
 

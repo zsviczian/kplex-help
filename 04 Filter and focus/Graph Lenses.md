@@ -13,6 +13,8 @@ Previous:
   - "[[Quick Filter]]"
 Next:
   - "[[Graph Lenses are local]]"
+Related:
+  - https://www.youtube.com/watch?v=XIq8uf8OaNI
 ---
 # Graph Lenses
 

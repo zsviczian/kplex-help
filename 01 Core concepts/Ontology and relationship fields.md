@@ -12,6 +12,9 @@ Previous:
 - '[[Relationship roles]]'
 Next:
 - '[[Relationship sources and inference]]'
+Related:
+  - https://www.youtube.com/watch?v=XIq8uf8OaNI
+  - https://www.youtube.com/watch?v=pQbv5jSaW9Q
 ---
 # Ontology and relationship fields
 

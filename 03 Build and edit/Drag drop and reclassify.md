@@ -14,6 +14,9 @@ Previous:
 - '[[Create notes and placeholders]]'
 Next:
 - '[[Connection details and evidence]]'
+Related:
+  - https://www.youtube.com/watch?v=oRUXDwe-x3Q
+  - https://www.youtube.com/watch?v=O-7JHDj5d7Y
 ---
 # Drag drop and reclassify
 

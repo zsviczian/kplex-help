@@ -11,6 +11,8 @@ Previous:
   - "[[ExcaliBrain origins]]"
 Next:
   - "[[Support K-Plex]]"
+Related:
+  - https://www.youtube.com/watch?v=pQbv5jSaW9Q
 ---
 # From ExcaliBrain to K-Plex
 

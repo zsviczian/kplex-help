@@ -6,6 +6,8 @@ tags:
 - kplex/navigation
 Guide:
 - '[[Navigate and explore]]'
+Related:
+  - https://www.youtube.com/watch?v=pQbv5jSaW9Q
 ---
 # Browse by tag or folder
 
