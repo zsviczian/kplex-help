@@ -50,13 +50,13 @@ Choose the initial view, Sidecar position and visibility, theme, siblings, cross
 
 ### 5. Export publication
 
-Choose **Create a subfolder** to let K-Plex name the export. For an exact name, choose **Use selected folder** and create or select that folder in the picker. If the folder already contains a file or subfolder needed by the export, K-Plex asks you to choose another destination.
+For site and offline folder exports, choose **Create a subfolder** to let K-Plex name the export. For an exact name, choose **Use selected folder** and create or select that folder in the picker. If the folder has contents, you can keep unrelated files, confirm replacement of the folder's contents, or choose a different folder.
 
 ![[Screenshot - Publish step 5 - Export publication.png|620]]
 
 **Export site** creates a folder for a static host such as GitHub Pages and can use the web reader from jsDelivr. **Open site in browser** starts a local preview at an address beginning with `http://127.0.0.1:`. K-Plex serves the exported files from desktop Obsidian to a browser on the same computer. The preview ends when K-Plex unloads or you open another site preview. Upload the export folder to share the site with others. **Show export folder** reveals `index.html` in Explorer or Finder.
 
-**Export offline folder** keeps notes and assets in separate files. **Export offline HTML** packages the publication in one file. Both open directly in a browser.
+**Export offline folder** keeps notes and assets in separate files. **Export offline HTML** opens Save As for one self-contained HTML file and asks for confirmation if that file already exists. Both formats open directly in a browser. Use the buttons below the export controls to open the result or reveal its folder.
 
 ## Explore the published graph
 
@@ -77,3 +77,4 @@ Right-click a node and choose **Copy path → As K-Plex URL** to copy a link tha
 ## Sources
 
 - [K-Plex Publish implementation](https://github.com/zsviczian/kplex/pull/337)
+- [Sidecar, navigation, and Offline HTML improvements](https://github.com/zsviczian/kplex/pull/345)
