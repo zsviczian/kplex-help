@@ -1479,6 +1479,9 @@
                 "borderColor": "#d8b4feff",
                 "strokeWidth": 1
               },
+              "#kplex-help/video-playlist": {
+                "icon": "play"
+              },
               "#excalidraw": {
                 "icon": "lucide-palette",
                 "backgroundColor": "#ece6a2ff",
@@ -1496,6 +1499,7 @@
               "#kplex-help/caution",
               "#kplex-help/example",
               "#kplex-help/about",
+              "#kplex-help/video-playlist",
               "#excalidraw"
             ],
             "hierarchyLinkStyles": {
@@ -1715,6 +1719,9 @@
                 "borderColor": "#d8b4feff",
                 "strokeWidth": 1
               },
+              "#kplex-help/video-playlist": {
+                "icon": "play"
+              },
               "#excalidraw": {
                 "icon": "lucide-palette",
                 "backgroundColor": "#ece6a2ff",
@@ -1754,6 +1761,7 @@
               "#kplex-help/caution",
               "#kplex-help/example",
               "#kplex-help/about",
+              "#kplex-help/video-playlist",
               "#excalidraw",
               "#kplex-help/release-notes",
               "#ReleaseNotes"
