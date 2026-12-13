@@ -1,16 +1,17 @@
 ---
 aliases:
-- Editor node and web pages
+  - Editor node and web pages
 tags:
-- kplex-help/how-to
-- kplex/navigation
-- kplex/web
+  - kplex-help/how-to
+  - kplex/navigation
+  - kplex/web
 Friend:
-- '[[Sidecar]]'
+  - "[[Sidecar]]"
 Previous:
-- '[[Past nodes and pins]]'
+  - "[[Past nodes and pins]]"
 Next:
-- '[[Mobile and touch]]'
+  - "[[Mobile and touch]]"
+kplex-id: a90e8828-8416-4175-bfb5-5752c8f1dc6d
 ---
 # Editor node and web pages
 

@@ -1,16 +1,17 @@
 ---
 aliases:
-- Wander through connected notes
+  - Wander through connected notes
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Parent:
-- '[[Navigate and explore]]'
+  - "[[Navigate and explore]]"
 Friend:
-- '[[Rediscover and remember your notes]]'
-- '[[Fullscreen and Zen mode]]'
-- '[[Graph Lenses]]'
-- '[[Footprints and breadcrumbs]]'
+  - "[[Rediscover and remember your notes]]"
+  - "[[Fullscreen and Zen mode]]"
+  - "[[Graph Lenses]]"
+  - "[[Footprints and breadcrumbs]]"
+kplex-id: 967ce9f5-aa1a-4596-8ac8-d85825150426
 ---
 # Wander
 

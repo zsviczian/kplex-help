@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "Node styles from help tags"
+  - Node styles from help tags
 tags:
-  - "kplex-help/reference"
-  - "kplex/styling"
-  - "kplex/tags"
+  - kplex-help/reference
+  - kplex/styling
+  - kplex/tags
 Friend:
   - "[[How to use this help vault]]"
 Previous:
@@ -13,6 +13,7 @@ Next:
   - "[[Images in nodes]]"
 Related:
   - https://www.youtube.com/watch?v=H57KlM7wq1w
+kplex-id: 7f1081d1-f805-47cf-b6ac-8c55d496beb7
 ---
 # Node styles from help tags
 

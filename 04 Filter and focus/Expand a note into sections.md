@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "Expand a note into sections"
+  - Expand a note into sections
 tags:
-  - "kplex-help/how-to"
-  - "kplex/filtering"
-  - "kplex/markdown"
+  - kplex-help/how-to
+  - kplex/filtering
+  - kplex/markdown
 Related:
   - "[[Connection details and evidence]]"
   - https://www.youtube.com/watch?v=XIq8uf8OaNI
@@ -13,9 +13,10 @@ Previous:
 Next:
   - "[[Expanded relationship view]]"
 Friend:
-- '[[Example - A note with sections]]'
+  - "[[Example - A note with sections]]"
 Watch out:
-- '[[Expanded relationship view]]'
+  - "[[Expanded relationship view]]"
+kplex-id: da4d852d-1be8-40e1-afd2-bdbcc845f4bf
 ---
 # Expand a note into sections
 

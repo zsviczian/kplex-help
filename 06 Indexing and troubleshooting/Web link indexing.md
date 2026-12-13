@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "Web link indexing"
+  - Web link indexing
 tags:
-  - "kplex-help/reference"
-  - "kplex/indexing"
-  - "kplex/web"
+  - kplex-help/reference
+  - kplex/indexing
+  - kplex/web
 Friend:
   - "[[Editor node and web pages]]"
   - "[[Community GitHub and contributing]]"
@@ -12,6 +12,7 @@ Previous:
   - "[[On demand vs Eager]]"
 Next:
   - "[[Large vault behavior]]"
+kplex-id: 3c8d8f37-e43b-41a2-87fc-37853b178dfb
 ---
 # Web link indexing
 

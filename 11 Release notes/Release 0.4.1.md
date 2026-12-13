@@ -1,21 +1,22 @@
 ---
 aliases:
-- K-Plex 0.4.1 release notes
+  - K-Plex 0.4.1 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.4.0]]'
+  - "[[Release 0.4.0]]"
 Next:
-- '[[Release 0.4.2]]'
+  - "[[Release 0.4.2]]"
 Explains:
-- '[[How indexing works]]'
-- '[[Unlink and delete]]'
-- '[[Understanding index status]]'
+  - "[[How indexing works]]"
+  - "[[Unlink and delete]]"
+  - "[[Understanding index status]]"
 Related:
-- https://github.com/zsviczian/kplex/releases/tag/0.4.1
+  - https://github.com/zsviczian/kplex/releases/tag/0.4.1
+kplex-id: ba859da4-29c9-4afb-89fc-031c4e5af2d6
 ---
 # K-Plex 0.4.1 — Keep exploring as notes change
 

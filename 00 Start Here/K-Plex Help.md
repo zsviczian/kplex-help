@@ -27,6 +27,9 @@ Related:
   - "[[Release 0.2.2]]"
   - "[[How to use this help vault]]"
   - "[[README]]"
+kplex-id: e50f5be3-6cc0-48d6-8870-ff48fed892c9
+Learn more:
+  - https://github.com/zsviczian/kplex-help
 ---
 # K-Plex Help
 

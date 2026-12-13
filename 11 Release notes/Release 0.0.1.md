@@ -11,6 +11,7 @@ Related:
   - https://github.com/zsviczian/kplex/commits/0.0.1
   - https://github.com/zsviczian/kplex/releases/tag/0.0.1
 Note type: ReleaseNotes
+kplex-id: 6f928e23-5c8e-4671-b486-224a49bf38ae
 ---
 # K-Plex 0.0.1 — release notes
 

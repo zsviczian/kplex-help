@@ -1,20 +1,21 @@
 ---
 aliases:
-- Sketch Your Mind
-- Sketch Your Mind book
+  - Sketch Your Mind
+  - Sketch Your Mind book
 tags:
-- kplex-help/about
-- kplex/about
-- kplex/book
+  - kplex-help/about
+  - kplex/about
+  - kplex/book
 Guide:
-- "[[About K-Plex]]"
+  - "[[About K-Plex]]"
 Related:
-- "[[ExcaliBrain origins]]"
-- "[[Support K-Plex]]"
-- "[[Research and learning]]"
+  - "[[ExcaliBrain origins]]"
+  - "[[Support K-Plex]]"
+  - "[[Research and learning]]"
 Friend:
-- "https://community.sketch-your-mind.com/sym"
-- "https://github.com/zsviczian/sketch-your-mind/blob/main/images/cover.jpg"
+  - https://community.sketch-your-mind.com/sym
+  - https://github.com/zsviczian/sketch-your-mind/blob/main/images/cover.jpg
+kplex-id: 146e8d58-8c9f-40d8-a3e9-f4683633b84d
 ---
 # Sketch Your Mind book
 

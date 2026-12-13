@@ -1,24 +1,25 @@
 ---
 aliases:
-- Indexing and problem solving
+  - Indexing and problem solving
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/indexing
-- kplex/troubleshooting
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/indexing
+  - kplex/troubleshooting
 Explains:
-- '[[How indexing works]]'
-- '[[On demand vs Eager]]'
-- '[[Large vault behavior]]'
-- '[[Web link indexing]]'
-- '[[Troubleshooting checklist]]'
-- '[[Rebuild purge and diagnostics]]'
-- '[[Understanding index status]]'
+  - "[[How indexing works]]"
+  - "[[On demand vs Eager]]"
+  - "[[Large vault behavior]]"
+  - "[[Web link indexing]]"
+  - "[[Troubleshooting checklist]]"
+  - "[[Rebuild purge and diagnostics]]"
+  - "[[Understanding index status]]"
 Related:
-- '[[09 Work with web sources]]'
-- '[[12 Connect dates and daily notes]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[09 Work with web sources]]"
+  - "[[12 Connect dates and daily notes]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 32c894cf-dfb4-4005-8119-c8ccdf37a82d
 ---
 # Indexing and problem solving
 

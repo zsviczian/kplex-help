@@ -1,14 +1,15 @@
 ---
 tags:
-- kplex-help/how-to
-- kplex/navigation
-- kplex/search
-- kplex/keyboard
+  - kplex-help/how-to
+  - kplex/navigation
+  - kplex/search
+  - kplex/keyboard
 Guide:
-- '[[Keyboard navigation]]'
+  - "[[Keyboard navigation]]"
 Related:
-- '[[Vault Search vs Find in this Plex]]'
-- '[[K-Plex command palette]]'
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[K-Plex command palette]]"
+kplex-id: d00b102d-2f94-4773-b9da-5228068f39f6
 ---
 # Type to select visible nodes
 

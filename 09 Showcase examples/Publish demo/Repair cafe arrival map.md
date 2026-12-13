@@ -1,4 +1,6 @@
 ---
+excalidraw-anchors:
+  - "Welcome station"
 tags:
   - "kplex-help/example"
   - "kplex/publish-demo"
@@ -18,30 +20,55 @@ The door opens beside the welcome station. Start there for a name label. The rep
 # Excalidraw Data
 
 ## Text Elements
+WELCOME STATION ^meKGfHzu
 
-WELCOME STATION ^welcomeLabel
+Sign in here ^8SzQImAP
 
-Sign in here ^mapSignIn01
+Waiting chairs below ^v6f1YC9K
 
-Waiting chairs below ^mapChairs01
+REPAIR BENCHES ^7PEychtb
 
-REPAIR BENCHES ^benchLabel01
-
-Exit ^mapExit01
+Exit ^eYSJIEFa
 
 %%
 ## Drawing
-```json
-{"type":"excalidraw","version":2,"source":"https://excalidraw.com","elements":[{"id":"welcomeBg001","type":"rectangle","x":10,"y":10,"width":310,"height":202,"angle":0,"strokeColor":"#26334a","backgroundColor":"#eef5ff","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":"welcomeFrame","roundness":null,"seed":1062,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"index":"a0"},{"id":"welcomeLabel","type":"text","x":28,"y":31,"width":210,"height":29,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":"welcomeFrame","roundness":null,"seed":1228,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":23,"fontFamily":1,"text":"WELCOME STATION","originalText":"WELCOME STATION","rawText":"WELCOME STATION","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a1"},{"id":"signInCard01","type":"rectangle","x":30,"y":78,"width":255,"height":60,"angle":0,"strokeColor":"#26334a","backgroundColor":"#bbdefb","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":"welcomeFrame","roundness":null,"seed":1091,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"index":"a2"},{"id":"mapSignIn01","type":"text","x":48,"y":94,"width":146,"height":25,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":"welcomeFrame","roundness":null,"seed":999,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":20,"fontFamily":1,"text":"Sign in here","originalText":"Sign in here","rawText":"Sign in here","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a3"},{"id":"mapChairs01","type":"text","x":34,"y":153,"width":232,"height":24,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":"welcomeFrame","roundness":null,"seed":1017,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":19,"fontFamily":1,"text":"Waiting chairs below","originalText":"Waiting chairs below","rawText":"Waiting chairs below","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a4"},{"id":"welcomeFrame","type":"frame","x":0,"y":0,"width":330,"height":225,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1239,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"name":"Welcome station","index":"a5"},{"id":"benchCard01","type":"rectangle","x":377,"y":84,"width":242,"height":74,"angle":0,"strokeColor":"#26334a","backgroundColor":"#ffe7a7","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":["benchGroup01"],"frameId":null,"roundness":null,"seed":987,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"index":"a6"},{"id":"benchLabel01","type":"text","x":398,"y":107,"width":188,"height":28,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":["benchGroup01"],"frameId":null,"roundness":null,"seed":1089,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":22,"fontFamily":1,"text":"REPAIR BENCHES","originalText":"REPAIR BENCHES","rawText":"REPAIR BENCHES","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a7"},{"id":"mapExit01","type":"text","x":390,"y":194,"width":49,"height":25,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":825,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":20,"fontFamily":1,"text":"Exit","originalText":"Exit","rawText":"Exit","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a8"}],"appState":{"theme":"light","viewBackgroundColor":"#ffffff","gridSize":null},"files":{}}
+```compressed-json
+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
 ```
 %%
-
-## Quiet arrival
-
-If you would like a quieter start, come in the first half-hour. The waiting chairs are by the welcome table, where a volunteer can explain the next step.
-
-![[Icon - Stopwatch.svg|48]]
-
-## Simple directions
-
-Check in at the welcome table and wait for your name before walking to a repair bench. ^arrival-line

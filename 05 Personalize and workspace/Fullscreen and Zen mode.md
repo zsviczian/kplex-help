@@ -1,16 +1,17 @@
 ---
 tags:
-- kplex-help/how-to
-- kplex/workspace
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/workspace
+  - kplex/navigation
 Guide:
-- '[[Personalize and workspace]]'
+  - "[[Personalize and workspace]]"
 Related:
-- '[[Navigating the Plex]]'
-- '[[Sidecar]]'
-- '[[Layout density and typography]]'
-- '[[Actions and shortcuts]]'
+  - "[[Navigating the Plex]]"
+  - "[[Sidecar]]"
+  - "[[Layout density and typography]]"
+  - "[[Actions and shortcuts]]"
   - https://www.youtube.com/watch?v=XIq8uf8OaNI
+kplex-id: ed8d00f2-bddc-41b4-8891-72b843685c87
 ---
 # Fullscreen and Zen mode
 

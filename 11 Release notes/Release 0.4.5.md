@@ -1,27 +1,28 @@
 ---
 aliases:
-- K-Plex 0.4.5 release notes
+  - K-Plex 0.4.5 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.4.4]]'
+  - "[[Release 0.4.4]]"
 Next:
-- '[[Release 0.4.6]]'
+  - "[[Release 0.4.6]]"
 Explains:
-- '[[On demand vs Eager]]'
-- '[[Understanding index status]]'
-- '[[How indexing works]]'
-- '[[Colors and themes]]'
-- '[[Web link indexing]]'
-- '[[Navigating the Plex]]'
-- '[[Fullscreen and Zen mode]]'
+  - "[[On demand vs Eager]]"
+  - "[[Understanding index status]]"
+  - "[[How indexing works]]"
+  - "[[Colors and themes]]"
+  - "[[Web link indexing]]"
+  - "[[Navigating the Plex]]"
+  - "[[Fullscreen and Zen mode]]"
 Related:
-- '[[Screenshot - Background indexing effort.png]]'
-- https://github.com/zsviczian/kplex/releases
-- https://github.com/zsviczian/kplex/pull/314
+  - "[[Screenshot - Background indexing effort.png]]"
+  - https://github.com/zsviczian/kplex/releases
+  - https://github.com/zsviczian/kplex/pull/314
+kplex-id: 81b41f17-47b3-46e0-a488-06185147c4a9
 ---
 # K-Plex 0.4.5 — Keep working while your map catches up
 

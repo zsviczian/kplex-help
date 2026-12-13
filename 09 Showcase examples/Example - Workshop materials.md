@@ -1,18 +1,19 @@
 ---
 aliases:
-- Gather workshop material
+  - Gather workshop material
 tags:
-- kplex-help/example
-- kplex/projects
+  - kplex-help/example
+  - kplex/projects
 Parent:
-- '[[Example - Workshop plan]]'
+  - "[[Example - Workshop plan]]"
 Child:
-- '[[Example - A visual note]]'
-- '[[Example - Research question]]'
+  - "[[Example - A visual note]]"
+  - "[[Example - Research question]]"
 Next:
-- '[[Example - Workshop review]]'
-Workshop stage: "Collect"
+  - "[[Example - Workshop review]]"
+Workshop stage: Collect
 status: 🟤
+kplex-id: 934ec060-06f1-40b9-8b2d-28a45a37384a
 ---
 # Gather workshop material
 

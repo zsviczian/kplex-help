@@ -1,24 +1,25 @@
 ---
 aliases:
-- Find and navigate knowledge
+  - Find and navigate knowledge
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/navigation
-- kplex/search
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/navigation
+  - kplex/search
 Explains:
-- '[[Vault Search vs Find in this Plex]]'
-- '[[Navigating the Plex]]'
-- '[[Past nodes and pins]]'
-- '[[Sidecar]]'
-- '[[Note-tab synchronization]]'
-- '[[Keyboard navigation]]'
-- '[[Type to select visible nodes]]'
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[Navigating the Plex]]"
+  - "[[Past nodes and pins]]"
+  - "[[Sidecar]]"
+  - "[[Note-tab synchronization]]"
+  - "[[Keyboard navigation]]"
+  - "[[Type to select visible nodes]]"
 Related:
-- '[[06 Reduce clutter and reveal detail]]'
-- '[[11 Work without the mouse]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[06 Reduce clutter and reveal detail]]"
+  - "[[11 Work without the mouse]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 5cbdaa96-7a93-4606-9bb1-47199cb8b40b
 ---
 # Find and navigate knowledge
 

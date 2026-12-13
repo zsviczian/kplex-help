@@ -1,21 +1,22 @@
 ---
 tags:
-- "kplex-help/example"
-- "kplex/facets"
+  - kplex-help/example
+  - kplex/facets
 Guide:
-- "[[Facets demonstrations]]"
+  - "[[Facets demonstrations]]"
 Child:
-- "[[Navigating the Plex]]"
-- "[[Graph Lenses]]"
-- "[[Quick Filter]]"
-- "[[Colors and themes]]"
-- "[[Layout density and typography]]"
-- "[[Sidecar]]"
+  - "[[Navigating the Plex]]"
+  - "[[Graph Lenses]]"
+  - "[[Quick Filter]]"
+  - "[[Colors and themes]]"
+  - "[[Layout density and typography]]"
+  - "[[Sidecar]]"
 Friend:
-- "[[Facets]]"
-Note type: "Guide"
+  - "[[Facets]]"
+Note type: Guide
 Related:
-- "[[Screenshot - Facets read by topic.png]]"
+  - "[[Screenshot - Facets read by topic.png]]"
+kplex-id: 9d30a61c-07b3-4c1b-8a4f-7d1d82fcdb56
 ---
 # Find help by topic
 

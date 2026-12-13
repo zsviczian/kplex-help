@@ -1,18 +1,19 @@
 ---
 aliases:
-- How to use this help vault
+  - How to use this help vault
 tags:
-- kplex-help/reference
-- kplex/getting-started
-- kplex/ontology
+  - kplex-help/reference
+  - kplex/getting-started
+  - kplex/ontology
 Guide:
-- '[[Get started]]'
+  - "[[Get started]]"
 Friend:
-- '[[Node styles from help tags]]'
+  - "[[Node styles from help tags]]"
 Next:
-- '[[Core concepts]]'
+  - "[[Core concepts]]"
 Related:
-- "[[Facets demonstrations]]"
+  - "[[Facets demonstrations]]"
+kplex-id: c469aa18-e0ce-4986-b2cc-56da17b82246
 ---
 # How to use this help vault
 

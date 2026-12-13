@@ -1,18 +1,19 @@
 ---
 aliases:
-- Export PNG
-- Export MindMap Markdown
-- Copy a map outline
+  - Export PNG
+  - Export MindMap Markdown
+  - Copy a map outline
 tags:
-- kplex-help/how-to
-- kplex/export
+  - kplex-help/how-to
+  - kplex/export
 Guide:
-- '[[Build and edit]]'
+  - "[[Build and edit]]"
 Friend:
-- '[[Mind Map]]'
-- '[[Footprints and breadcrumbs]]'
-- '[[Automation and scripting]]'
-- '[[Bring a connected outline into your writing]]'
+  - "[[Mind Map]]"
+  - "[[Footprints and breadcrumbs]]"
+  - "[[Automation and scripting]]"
+  - "[[Bring a connected outline into your writing]]"
+kplex-id: c0ef7960-2eab-4cf3-acfe-882f8fd55cc1
 ---
 # Export and share a canvas
 

@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "Large vault behavior"
+  - Large vault behavior
 tags:
-  - "kplex-help/concept"
-  - "kplex/indexing"
-  - "kplex/performance"
+  - kplex-help/concept
+  - kplex/indexing
+  - kplex/performance
 Friend:
   - "[[On demand vs Eager]]"
   - "[[Troubleshooting checklist]]"
@@ -12,6 +12,7 @@ Previous:
   - "[[Web link indexing]]"
 Next:
   - "[[Rebuild purge and diagnostics]]"
+kplex-id: 8d1ea68e-b121-4f80-91ac-3c8a9883d52d
 ---
 # Large vault behavior
 

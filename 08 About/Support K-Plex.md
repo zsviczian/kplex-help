@@ -1,19 +1,20 @@
 ---
 aliases:
-  - "Support K-Plex"
+  - Support K-Plex
 tags:
-  - "kplex-help/about"
-  - "kplex/about"
-  - "kplex/community"
+  - kplex-help/about
+  - kplex/about
+  - kplex/community
 Friend:
-  - "https://ko-fi.com/zsolt"
-  - "https://community.sketch-your-mind.com"
+  - https://ko-fi.com/zsolt
+  - https://community.sketch-your-mind.com
 Previous:
   - "[[From ExcaliBrain to K-Plex]]"
 Next:
   - "[[Community GitHub and contributing]]"
 Related:
-- "[[Sketch Your Mind book]]"
+  - "[[Sketch Your Mind book]]"
+kplex-id: 5bf192d4-a1f2-4ab9-919c-6c9ed5824c20
 ---
 # Support K-Plex
 

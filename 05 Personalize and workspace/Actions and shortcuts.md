@@ -10,6 +10,7 @@ Related:
   - "[[K-Plex command palette]]"
   - "[[Keyboard navigation]]"
   - "[[Fullscreen and Zen mode]]"
+kplex-id: 96146797-4340-4da5-a7ad-ebc363812172
 ---
 # Actions and shortcuts
 

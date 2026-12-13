@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "From ExcaliBrain to K-Plex"
+  - From ExcaliBrain to K-Plex
 tags:
-  - "kplex-help/about"
-  - "kplex/about"
-  - "kplex/excalibrain"
+  - kplex-help/about
+  - kplex/about
+  - kplex/excalibrain
 Friend:
   - "[[Excalidraw integration]]"
 Previous:
@@ -13,6 +13,7 @@ Next:
   - "[[Support K-Plex]]"
 Related:
   - https://www.youtube.com/watch?v=pQbv5jSaW9Q
+kplex-id: dcbd22b2-0a31-4649-bfa6-fb952c839d9c
 ---
 # From ExcaliBrain to K-Plex
 

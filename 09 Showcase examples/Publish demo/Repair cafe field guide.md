@@ -1,7 +1,7 @@
 ---
 tags:
-  - "kplex-help/example"
-  - "kplex/publish-demo"
+  - kplex-help/example
+  - kplex/publish-demo
 Guide:
   - "[[Publish a collection of notes]]"
 Child:
@@ -32,7 +32,8 @@ A **frame** shows the welcome station, a **clipped frame** keeps the frame bound
 
 ![[Repair cafe arrival map#^clippedframe=welcomeFrame,padding=12|360]]
 
-![[Repair cafe arrival map#^area=signInCard01|300]]
+![[Repair cafe arrival map#^area=signInCard01,padding=69|300]]
+
 
 ![[Repair cafe arrival map#^group=benchCard01|300]]
 

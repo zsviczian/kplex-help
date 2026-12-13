@@ -1,25 +1,26 @@
 ---
 aliases:
-- First steps with K-Plex
+  - First steps with K-Plex
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/getting-started
-- kplex/navigation
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/getting-started
+  - kplex/navigation
 Explains:
-- '[[First 5 minutes]]'
-- '[[What K-Plex is]]'
-- '[[Relationship roles]]'
-- '[[Navigating the Plex]]'
-- '[[Vault Search vs Find in this Plex]]'
-- '[[K-Plex command palette]]'
-- '[[Fullscreen and Zen mode]]'
+  - "[[First 5 minutes]]"
+  - "[[What K-Plex is]]"
+  - "[[Relationship roles]]"
+  - "[[Navigating the Plex]]"
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[K-Plex command palette]]"
+  - "[[Fullscreen and Zen mode]]"
 Related:
-- '[[02 Find and navigate knowledge]]'
-- '[[11 Work without the mouse]]'
-- "[[Sketch Your Mind book]]"
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[02 Find and navigate knowledge]]"
+  - "[[11 Work without the mouse]]"
+  - "[[Sketch Your Mind book]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 3218b7fd-2a57-40af-b704-712ebaf378fd
 ---
 # First steps with K-Plex
 

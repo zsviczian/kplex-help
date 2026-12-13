@@ -1,22 +1,23 @@
 ---
 aliases:
-- Choose a topic
-- Discovery paths
-- Find your learning path
+  - Choose a topic
+  - Discovery paths
+  - Find your learning path
 tags:
-- kplex-help/section
-- kplex/discovery
-- kplex/getting-started
+  - kplex-help/section
+  - kplex/discovery
+  - kplex/getting-started
 Child:
-- '[[Find and revisit knowledge]]'
-- '[[Connect and develop ideas]]'
-- '[[Make the workspace work for you]]'
+  - "[[Find and revisit knowledge]]"
+  - "[[Connect and develop ideas]]"
+  - "[[Make the workspace work for you]]"
 Friend:
-- '[[How to use this help vault]]'
-- '[[Glossary]]'
-- '[[Recently added features]]'
-- '[[Use cases]]'
+  - "[[How to use this help vault]]"
+  - "[[Glossary]]"
+  - "[[Recently added features]]"
+  - "[[Use cases]]"
 map-role: hub
+kplex-id: a755989b-f869-42f1-b125-c5a491105208
 ---
 # Choose a topic
 

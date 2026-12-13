@@ -15,6 +15,7 @@ Previous:
 Next:
   - "[[Release 0.3.1]]"
 Note type: ReleaseNotes
+kplex-id: cc76f6d0-b419-4cf7-8fa5-21d30ac70493
 ---
 # Canvas views and reusable workflows
 

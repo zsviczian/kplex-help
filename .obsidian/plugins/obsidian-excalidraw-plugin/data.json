@@ -1,5 +1,6 @@
 {
   "addDummyTextElement": false,
+  "additionalFonts": [],
   "aiDefaultImageGenerationModel": "gpt-image-1",
   "aiDefaultMaxOutgoingTokens": 0,
   "aiDefaultMaxResponseTokens": 0,
@@ -658,6 +659,12 @@
   "folder": "Excalidraw",
   "fontAssetsPath": "Excalidraw/CJK Fonts",
   "forceWrap": false,
+  "frameworkCatalog": [],
+  "frameworkCatalogCheckedAt": 1796588495699,
+  "frameworkFolder": "",
+  "frameworkInstalls": {},
+  "frameworksOnBlank": true,
+  "frameworksSnoozedUntil": 0,
   "gridSettings": {
     "COLOR": "#000000",
     "DYNAMIC_COLOR": true,
@@ -681,6 +688,7 @@
   },
   "latexBoilerplate": "e=mc^2",
   "latexPreambleLocation": "preamble.sty",
+  "legacyVaultFontPath": null,
   "library": "deprecated",
   "library2": {
     "libraryItems": [],
@@ -1076,7 +1084,7 @@
   "pngExportScale": 1,
   "previewImageType": "SVG",
   "previewMatchObsidianTheme": false,
-  "previousRelease": "2.29.4",
+  "previousRelease": "2.30.1",
   "rank": "Bronze",
   "removeTransclusionQuoteSigns": true,
   "renderImageInHoverPreviewForMDNotes": false,
@@ -1085,6 +1093,7 @@
   "renderingConcurrency": 3,
   "scriptEngineSettings": {},
   "scriptFolderPath": "Excalidraw/Scripts",
+  "showDrawingEmbedToolbar": true,
   "showLinkBrackets": false,
   "showNewDrawingInEmptyTab": true,
   "showNewVersionNotification": true,
@@ -1112,6 +1121,1107 @@
   "urlPrefix": "",
   "useDeclarativeSettings": true,
   "useExcalidrawExtension": false,
+  "userFonts": {
+    "favorites": [],
+    "folder": "",
+    "migrationVersion": 0,
+    "network": "manual",
+    "offered": [
+      "google:Nova Mono",
+      "com.sketch-your-mind.excalidraw.vault:WilliamSlashRegular@4e6055398e3b87d27e00325fa5de5436521a724303eb4e5e44543bf38a587b37"
+    ],
+    "registry": [
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "b79d6614aac600d3bf950ae2d6924f72725366d9b5cfb8e9ff88dbc5152044c0",
+            "path": "Excalidraw/Fonts/Google Fonts/Kalam/b79d6614aac600d3bf950ae2d6924f72725366d9b5cfb8e9ff88dbc5152044c0.woff2",
+            "remote": "https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMthQOCfzsw.woff2",
+            "size": 109320,
+            "unicodeRange": "U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A"
+          },
+          {
+            "fingerprint": "1099e56781c48f97dc66c8df2039a640ded07742acd4c6f2c9dc6350c3e3f324",
+            "path": "Excalidraw/Fonts/Google Fonts/Kalam/1099e56781c48f97dc66c8df2039a640ded07742acd4c6f2c9dc6350c3e3f324.woff2",
+            "remote": "https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMthfOCfzsw.woff2",
+            "size": 12140,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "954410601a823f37e219f7930b7446f86afa15621326a7078d56fb9c910135cb",
+            "path": "Excalidraw/Fonts/Google Fonts/Kalam/954410601a823f37e219f7930b7446f86afa15621326a7078d56fb9c910135cb.woff2",
+            "remote": "https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMthROCc.woff2",
+            "size": 22336,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Kalam",
+        "label": "Kalam",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)",
+          "embeddingFlags": 0,
+          "family": "Kalam",
+          "fingerprint": "b79d6614aac600d3bf950ae2d6924f72725366d9b5cfb8e9ff88dbc5152044c0",
+          "format": "woff2",
+          "fullName": "Kalam",
+          "italic": false,
+          "licenseUrl": "http://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 1063,
+            "descender": -531,
+            "lineHeight": 1.594,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "Kalam-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 1063,
+            "descender": -531,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+0",
+            "U+D",
+            "U+20",
+            "U+A0",
+            "U+2BC",
+            "U+901-903",
+            "U+905-90D",
+            "U+90F-911",
+            "U+913-928",
+            "U+92A-933",
+            "U+935-939",
+            "U+93C-945",
+            "U+947-949",
+            "U+94B-94D",
+            "U+950",
+            "U+958-95E",
+            "U+960-970",
+            "U+972",
+            "U+200B-200D",
+            "U+2044",
+            "U+20A8",
+            "U+20B9",
+            "U+25CC",
+            "U+F0001-F0002"
+          ],
+          "version": "Version 2.001;PS 1.0;hotconv 1.0.79;makeotf.lib2.5.61930; ttfautohint (v1.3)",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "7813e19e2d80efee8ace1de69517c99a0eb3059917336c4c8fccddbd8c838a9e",
+            "path": "Excalidraw/Fonts/Google Fonts/Patrick Hand/7813e19e2d80efee8ace1de69517c99a0eb3059917336c4c8fccddbd8c838a9e.woff2",
+            "remote": "https://fonts.gstatic.com/s/patrickhand/v25/LDI1apSQOAYtSuYWp8ZhfYe8UcLLq7s.woff2",
+            "size": 11572,
+            "unicodeRange": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+          },
+          {
+            "fingerprint": "c16846bad9501534b8402172c18f87e927146c4e63af2942f1fa8ad8ba7e6e70",
+            "path": "Excalidraw/Fonts/Google Fonts/Patrick Hand/c16846bad9501534b8402172c18f87e927146c4e63af2942f1fa8ad8ba7e6e70.woff2",
+            "remote": "https://fonts.gstatic.com/s/patrickhand/v25/LDI1apSQOAYtSuYWp8ZhfYe8UMLLq7s.woff2",
+            "size": 20112,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "ac5bc9033b2572bf84d39f7150c1634e37ed16e8dbee632d6d0bceac0bbf0199",
+            "path": "Excalidraw/Fonts/Google Fonts/Patrick Hand/ac5bc9033b2572bf84d39f7150c1634e37ed16e8dbee632d6d0bceac0bbf0199.woff2",
+            "remote": "https://fonts.gstatic.com/s/patrickhand/v25/LDI1apSQOAYtSuYWp8ZhfYe8XsLL.woff2",
+            "size": 23944,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Patrick Hand",
+        "label": "Patrick Hand",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright (c) 2012 Patrick Wagesreiter (mail@patrickwagesreiter.at)",
+          "embeddingFlags": 0,
+          "family": "Patrick Hand",
+          "fingerprint": "7813e19e2d80efee8ace1de69517c99a0eb3059917336c4c8fccddbd8c838a9e",
+          "format": "woff2",
+          "fullName": "Patrick Hand",
+          "italic": false,
+          "licenseUrl": "http://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 1042,
+            "descender": -312,
+            "lineHeight": 1.354,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "PatrickHand-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 1024,
+            "descender": -312,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+0",
+            "U+D",
+            "U+20",
+            "U+A0",
+            "U+102-103",
+            "U+110-111",
+            "U+128-129",
+            "U+168-169",
+            "U+1A0-1A1",
+            "U+1AF-1B0",
+            "U+300-301",
+            "U+303",
+            "U+309",
+            "U+323",
+            "U+1EA0-1EF9",
+            "U+20AB"
+          ],
+          "version": "Version 1.003;PS 001.003;hotconv 1.0.70;makeotf.lib2.5.58329; ttfautohint (v0.94.20-1c74) -l 8 -r 50 -G 200 -x 14 -w \"gGD\" -c -f",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "566fd7603618daf7f459e309910de11bb292ef73a775142358c55bfcde43358a",
+            "path": "Excalidraw/Fonts/Google Fonts/Pacifico/566fd7603618daf7f459e309910de11bb292ef73a775142358c55bfcde43358a.woff2",
+            "remote": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6K6MmTpA.woff2",
+            "size": 28828,
+            "unicodeRange": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+          },
+          {
+            "fingerprint": "22689c7581814d097871b0aa7548c33bbde2fcbeccbf6b6709c6ce408c2fd500",
+            "path": "Excalidraw/Fonts/Google Fonts/Pacifico/22689c7581814d097871b0aa7548c33bbde2fcbeccbf6b6709c6ce408c2fd500.woff2",
+            "remote": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6D6MmTpA.woff2",
+            "size": 22892,
+            "unicodeRange": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+          },
+          {
+            "fingerprint": "c05ff40a5d70ce95d67985911a5d551d41ea9394082ab8682a0bac7881533b85",
+            "path": "Excalidraw/Fonts/Google Fonts/Pacifico/c05ff40a5d70ce95d67985911a5d551d41ea9394082ab8682a0bac7881533b85.woff2",
+            "remote": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6I6MmTpA.woff2",
+            "size": 11332,
+            "unicodeRange": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+          },
+          {
+            "fingerprint": "0e2fe23a0a87bf572e6463b29ea7782e1898d87d6399698ad9fb40b676e13758",
+            "path": "Excalidraw/Fonts/Google Fonts/Pacifico/0e2fe23a0a87bf572e6463b29ea7782e1898d87d6399698ad9fb40b676e13758.woff2",
+            "remote": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6J6MmTpA.woff2",
+            "size": 31080,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "99ec044ad9040a708e38f90ebd5984ca03fc46afeee26d5c77c4769c66ed89e2",
+            "path": "Excalidraw/Fonts/Google Fonts/Pacifico/99ec044ad9040a708e38f90ebd5984ca03fc46afeee26d5c77c4769c66ed89e2.woff2",
+            "remote": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6Mk.woff2",
+            "size": 32280,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Pacifico",
+        "label": "Pacifico",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright 2018 The Pacifico Project Authors (https://github.com/googlefonts/Pacifico)",
+          "embeddingFlags": 0,
+          "family": "Pacifico",
+          "fingerprint": "566fd7603618daf7f459e309910de11bb292ef73a775142358c55bfcde43358a",
+          "format": "woff2",
+          "fullName": "Pacifico Regular",
+          "italic": false,
+          "licenseUrl": "http://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 1303,
+            "descender": -453,
+            "lineHeight": 1.756,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "Pacifico-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 1303,
+            "descender": -453,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+0",
+            "U+D",
+            "U+20",
+            "U+A0",
+            "U+462-463",
+            "U+46A-46B",
+            "U+472-475",
+            "U+48A-48F",
+            "U+492-4A5",
+            "U+4A8-4AF",
+            "U+4B2-4FF",
+            "U+510-513",
+            "U+51A-51D",
+            "U+524-529",
+            "U+52E-52F",
+            "U+20B4"
+          ],
+          "version": "Version 3.001",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "d18e67d924951d195e8687eff9260216064559f973924228741117811dec185f",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/d18e67d924951d195e8687eff9260216064559f973924228741117811dec185f.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4taVIGxA.woff2",
+            "size": 18032,
+            "unicodeRange": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+          },
+          {
+            "fingerprint": "dbb0be746ac930892a1f0303d33f4cca4520120d2699ecadf34efeb6dd52a7f4",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/dbb0be746ac930892a1f0303d33f4cca4520120d2699ecadf34efeb6dd52a7f4.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4kaVIGxA.woff2",
+            "size": 11108,
+            "unicodeRange": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+          },
+          {
+            "fingerprint": "944d5844f65414cc5b896678ccf898a41f1cfb5f5f942d41fcf669b52e266d25",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/944d5844f65414cc5b896678ccf898a41f1cfb5f5f942d41fcf669b52e266d25.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4saVIGxA.woff2",
+            "size": 3756,
+            "unicodeRange": "U+1F00-1FFF"
+          },
+          {
+            "fingerprint": "8e22e3852c3c18cd2a96393c07d072af4f9db1432825c5c19101ef7adb3dfcc9",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/8e22e3852c3c18cd2a96393c07d072af4f9db1432825c5c19101ef7adb3dfcc9.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4jaVIGxA.woff2",
+            "size": 9336,
+            "unicodeRange": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+          },
+          {
+            "fingerprint": "953b3b71db3d794626aee2d0b6d5b22d130ac650de0f0b1aea2fcbc8fa7f989b",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/953b3b71db3d794626aee2d0b6d5b22d130ac650de0f0b1aea2fcbc8fa7f989b.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4iaVIGxA.woff2",
+            "size": 7960,
+            "unicodeRange": "U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F"
+          },
+          {
+            "fingerprint": "3604db99ff4f144a968229d8b168ba4c58b6ff34f791f9ea38750931d4934eef",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/3604db99ff4f144a968229d8b168ba4c58b6ff34f791f9ea38750931d4934eef.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B5caVIGxA.woff2",
+            "size": 19700,
+            "unicodeRange": "U+0302-0303, U+0305, U+0307-0308, U+0310, U+0312, U+0315, U+031A, U+0326-0327, U+032C, U+032F-0330, U+0332-0333, U+0338, U+033A, U+0346, U+034D, U+0391-03A1, U+03A3-03A9, U+03B1-03C9, U+03D1, U+03D5-03D6, U+03F0-03F1, U+03F4-03F5, U+2016-2017, U+2034-2038, U+203C, U+2040, U+2043, U+2047, U+2050, U+2057, U+205F, U+2070-2071, U+2074-209F, U+20D0-20DC, U+20E1, U+20E5-20EF, U+2100-2112, U+2114-2115, U+2117-2121, U+2123-214F, U+2190, U+2192, U+2194-21AE, U+21B0-21E5, U+21F1-21F2, U+21F4-2211, U+2213-2214, U+2216-22FF, U+2308-230B, U+2310, U+2319, U+231C-2321, U+2336-237A, U+237C, U+2395, U+239B-23B7, U+23D0, U+23DC-23E1, U+2474-2475, U+25AF, U+25B3, U+25B7, U+25BD, U+25C1, U+25CA, U+25CC, U+25FB, U+266D-266F, U+27C0-27FF, U+2900-2AFF, U+2B0E-2B11, U+2B30-2B4C, U+2BFE, U+3030, U+FF5B, U+FF5D, U+1D400-1D7FF, U+1EE00-1EEFF"
+          },
+          {
+            "fingerprint": "c6c1ab23bf9b597a33167d2dccb714a5ca66f1dd7b9ba0d789b0319da16482ee",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/c6c1ab23bf9b597a33167d2dccb714a5ca66f1dd7b9ba0d789b0319da16482ee.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B5OaVIGxA.woff2",
+            "size": 10628,
+            "unicodeRange": "U+0001-000C, U+000E-001F, U+007F-009F, U+20DD-20E0, U+20E2-20E4, U+2150-218F, U+2190, U+2192, U+2194-2199, U+21AF, U+21E6-21F0, U+21F3, U+2218-2219, U+2299, U+22C4-22C6, U+2300-243F, U+2440-244A, U+2460-24FF, U+25A0-27BF, U+2800-28FF, U+2921-2922, U+2981, U+29BF, U+29EB, U+2B00-2BFF, U+4DC0-4DFF, U+FFF9-FFFB, U+10140-1018E, U+10190-1019C, U+101A0, U+101D0-101FD, U+102E0-102FB, U+10E60-10E7E, U+1D2C0-1D2D3, U+1D2E0-1D37F, U+1F000-1F0FF, U+1F100-1F1AE, U+1F1E6-1F1FF, U+1F30D-1F30F, U+1F315, U+1F31C, U+1F31E, U+1F320-1F32C, U+1F336, U+1F378, U+1F37D, U+1F382, U+1F393-1F39F, U+1F3A7-1F3A8, U+1F3AC-1F3AF, U+1F3C2, U+1F3C4-1F3C6, U+1F3CA-1F3CE, U+1F3D4-1F3E0, U+1F3ED, U+1F3F1-1F3F3, U+1F3F5-1F3F7, U+1F408, U+1F415, U+1F41F, U+1F426, U+1F43F, U+1F441-1F442, U+1F444, U+1F446-1F449, U+1F44C-1F44E, U+1F453, U+1F46A, U+1F47D, U+1F4A3, U+1F4B0, U+1F4B3, U+1F4B9, U+1F4BB, U+1F4BF, U+1F4C8-1F4CB, U+1F4D6, U+1F4DA, U+1F4DF, U+1F4E3-1F4E6, U+1F4EA-1F4ED, U+1F4F7, U+1F4F9-1F4FB, U+1F4FD-1F4FE, U+1F503, U+1F507-1F50B, U+1F50D, U+1F512-1F513, U+1F53E-1F54A, U+1F54F-1F5FA, U+1F610, U+1F650-1F67F, U+1F687, U+1F68D, U+1F691, U+1F694, U+1F698, U+1F6AD, U+1F6B2, U+1F6B9-1F6BA, U+1F6BC, U+1F6C6-1F6CF, U+1F6D3-1F6D7, U+1F6E0-1F6EA, U+1F6F0-1F6F3, U+1F6F7-1F6FC, U+1F700-1F80B, U+1F810-1F847, U+1F850-1F859, U+1F860-1F887, U+1F890-1F8AD, U+1F8B0-1F8BB, U+1F8C0-1F8C1, U+1F8D0-1F8D8, U+1F900-1F90B, U+1F93B, U+1F946, U+1F984, U+1F996, U+1F9E9, U+1FA00-1FA6F, U+1FA70-1FA7C, U+1FA80-1FAC6, U+1FAC8, U+1FACC-1FADD, U+1FADF-1FAEB, U+1FAEF-1FAFA, U+1FB00-1FBFF"
+          },
+          {
+            "fingerprint": "e65e991fc802db5131f7744e688ec3a07825827e708ee6b9319aece650bf61c0",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/e65e991fc802db5131f7744e688ec3a07825827e708ee6b9319aece650bf61c0.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4vaVIGxA.woff2",
+            "size": 8612,
+            "unicodeRange": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+          },
+          {
+            "fingerprint": "c260ffc9d1acb022e1037cb8ffc8baa8fe8c44c2ae74429d3231c7ce6d2b7f21",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/c260ffc9d1acb022e1037cb8ffc8baa8fe8c44c2ae74429d3231c7ce6d2b7f21.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVIGxA.woff2",
+            "size": 15380,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a",
+            "path": "Excalidraw/Fonts/Google Fonts/Open Sans/0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a.woff2",
+            "remote": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2",
+            "size": 18640,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Open Sans",
+        "label": "Open Sans",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans)",
+          "embeddingFlags": 0,
+          "family": "Open Sans",
+          "fingerprint": "d18e67d924951d195e8687eff9260216064559f973924228741117811dec185f",
+          "format": "woff2",
+          "fullName": "Open Sans Regular",
+          "italic": false,
+          "licenseUrl": "http://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 2189,
+            "descender": -600,
+            "lineHeight": 1.36181640625,
+            "unitsPerEm": 2048
+          },
+          "namedInstances": [],
+          "postScriptName": "OpenSans-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 2189,
+            "descender": -600,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+0",
+            "U+D",
+            "U+20",
+            "U+A0",
+            "U+460-482",
+            "U+483-486",
+            "U+488-48F",
+            "U+492-4AF",
+            "U+4B2-513"
+          ],
+          "version": "Version 3.003",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "0ef2d13c7c6ab91431435107873e76f218c891236db8496b2155acbbc62d565a",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/0ef2d13c7c6ab91431435107873e76f218c891236db8496b2155acbbc62d565a.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_zWTFCW.woff2",
+            "size": 3856,
+            "unicodeRange": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+          },
+          {
+            "fingerprint": "39bb5c343c21e6a4b29fef83c0b909d2c80fd9084d46c981b742b1dac54663d0",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/39bb5c343c21e6a4b29fef83c0b909d2c80fd9084d46c981b742b1dac54663d0.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_XWTFCW.woff2",
+            "size": 10988,
+            "unicodeRange": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+          },
+          {
+            "fingerprint": "aa744d12eb7d04194a1e84d89f0b04a794cd258449eb34cb70904a48bd674317",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/aa744d12eb7d04194a1e84d89f0b04a794cd258449eb34cb70904a48bd674317.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_3WTFCW.woff2",
+            "size": 5980,
+            "unicodeRange": "U+1F00-1FFF"
+          },
+          {
+            "fingerprint": "92be2873d814d7fcdbceab3414987fe01aff7413da376e227be3d423e9cf60b7",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/92be2873d814d7fcdbceab3414987fe01aff7413da376e227be3d423e9cf60b7.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_LWTFCW.woff2",
+            "size": 8128,
+            "unicodeRange": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+          },
+          {
+            "fingerprint": "32652cb1b7d1a7ce8a0a952da1c78f1ad74c89fe6994f4a1860d910a3eabc2d0",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/32652cb1b7d1a7ce8a0a952da1c78f1ad74c89fe6994f4a1860d910a3eabc2d0.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_7WTFCW.woff2",
+            "size": 5184,
+            "unicodeRange": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+          },
+          {
+            "fingerprint": "726e1239ef9ece4c26f06475f1d35419932e8b0ce0084451110a739dd36c7a14",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/726e1239ef9ece4c26f06475f1d35419932e8b0ce0084451110a739dd36c7a14.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J__WTFCW.woff2",
+            "size": 17616,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "a60c193b55766b68b922e2327e15c2d8c145532f283a27c3411b9c47a8583d18",
+            "path": "Excalidraw/Fonts/Google Fonts/Literata/a60c193b55766b68b922e2327e15c2d8c145532f283a27c3411b9c47a8583d18.woff2",
+            "remote": "https://fonts.gstatic.com/s/literata/v40/or3PQ6P12-iJxAIgLa78DkrbXsDgk0oVDaDPYLanFLHpPf2TbBG_J_HWTA.woff2",
+            "size": 20420,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Literata",
+        "label": "Literata",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)",
+          "embeddingFlags": 0,
+          "family": "Literata",
+          "fingerprint": "0ef2d13c7c6ab91431435107873e76f218c891236db8496b2155acbbc62d565a",
+          "format": "woff2",
+          "fullName": "Literata Regular",
+          "italic": false,
+          "licenseUrl": "https://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 1177,
+            "descender": -308,
+            "lineHeight": 1.485,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "Literata-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 1177,
+            "descender": -308,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+20",
+            "U+41",
+            "U+A0",
+            "U+C1",
+            "U+102",
+            "U+462-463",
+            "U+46A-46B",
+            "U+492-493",
+            "U+496-497",
+            "U+49A-49B",
+            "U+4A2-4A3",
+            "U+4AE-4AF",
+            "U+4BA-4BB",
+            "U+4D8-4D9",
+            "U+4E8-4E9",
+            "U+20B4"
+          ],
+          "version": "Version 3.103;gftools[0.9.29]",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "cdf69a435b9a3b5c51195c7fdc417642eb34f0ff0ed3c1b12e0daab2bae81820",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/cdf69a435b9a3b5c51195c7fdc417642eb34f0ff0ed3c1b12e0daab2bae81820.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgK_7SodY.woff2",
+            "size": 15784,
+            "unicodeRange": "U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F"
+          },
+          {
+            "fingerprint": "60c8fe3e28d2d96d3a8f7581885f8f58bceb7982dd4d34d3b28df36d96aab5ff",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/60c8fe3e28d2d96d3a8f7581885f8f58bceb7982dd4d34d3b28df36d96aab5ff.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgIv7SodY.woff2",
+            "size": 9324,
+            "unicodeRange": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+          },
+          {
+            "fingerprint": "5de3ffa00430960c62cdb2394149f16f9ef31cc2d61bf3504ba413dc2aa76cee",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/5de3ffa00430960c62cdb2394149f16f9ef31cc2d61bf3504ba413dc2aa76cee.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgKv7SodY.woff2",
+            "size": 7556,
+            "unicodeRange": "U+1F00-1FFF"
+          },
+          {
+            "fingerprint": "61be7a00c34581d4c25b78f7a5106abb2c803ff93e625e2d16f87859a3320566",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/61be7a00c34581d4c25b78f7a5106abb2c803ff93e625e2d16f87859a3320566.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgJf7SodY.woff2",
+            "size": 10528,
+            "unicodeRange": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+          },
+          {
+            "fingerprint": "8dca2c29279e8dc064d2b241dc6cff75738f618456fe21c5829d3bb51020765c",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/8dca2c29279e8dc064d2b241dc6cff75738f618456fe21c5829d3bb51020765c.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgnN_3nO_Q.woff2",
+            "size": 5032,
+            "unicodeRange": "U+2000-2001, U+2004-2008, U+200A, U+23B8-23BD, U+2500-259F"
+          },
+          {
+            "fingerprint": "2302dbfa497c556e4fb09fd59ec174f2615602db1c278fc72861479d2bedf2c9",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/2302dbfa497c556e4fb09fd59ec174f2615602db1c278fc72861479d2bedf2c9.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgKP7SodY.woff2",
+            "size": 11932,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "8d1e753569ea7964a3beacda126450f8469b70c14c161ae8062cf4c12835e947",
+            "path": "Excalidraw/Fonts/Google Fonts/Fira Mono/8d1e753569ea7964a3beacda126450f8469b70c14c161ae8062cf4c12835e947.woff2",
+            "remote": "https://fonts.gstatic.com/s/firamono/v16/N0bX2SlFPv1weGeLZDtgJv7S.woff2",
+            "size": 16640,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Fira Mono",
+        "label": "Fira Mono",
+        "metadata": {
+          "axes": [],
+          "copyright": "Digitized data copyright © 2012-2015, The Mozilla Foundation and Telefonica S.A.",
+          "embeddingFlags": 0,
+          "family": "Fira Mono",
+          "fingerprint": "cdf69a435b9a3b5c51195c7fdc417642eb34f0ff0ed3c1b12e0daab2bae81820",
+          "format": "woff2",
+          "fullName": "Fira Mono Regular",
+          "italic": false,
+          "licenseUrl": "http://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 935,
+            "descender": -265,
+            "lineHeight": 1.2,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "FiraMono-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 935,
+            "descender": -265,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+D",
+            "U+20",
+            "U+A0",
+            "U+460-479",
+            "U+48A-48F",
+            "U+492-4AF",
+            "U+4B2-52F"
+          ],
+          "version": "Version 3.206",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "c3ceee753c4556b4b244f8eb4947225f42b7bb96815e66587aa3b04b5126b047",
+            "path": "Excalidraw/Fonts/Google Fonts/Bevan/c3ceee753c4556b4b244f8eb4947225f42b7bb96815e66587aa3b04b5126b047.woff2",
+            "remote": "https://fonts.gstatic.com/s/bevan/v26/4iCj6KZ0a9NXjG8SWCvLtg.woff2",
+            "size": 8192,
+            "unicodeRange": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+          },
+          {
+            "fingerprint": "60c69405d277e90905f68e3de9a189b0d7d6efd0bd79bbc00c48347ab2e19167",
+            "path": "Excalidraw/Fonts/Google Fonts/Bevan/60c69405d277e90905f68e3de9a189b0d7d6efd0bd79bbc00c48347ab2e19167.woff2",
+            "remote": "https://fonts.gstatic.com/s/bevan/v26/4iCj6KZ0a9NXjG8TWCvLtg.woff2",
+            "size": 18088,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "b2f840ba287ab2e6d74139b9646d6decd2548a24da7cf8519e828d31f5a6ca84",
+            "path": "Excalidraw/Fonts/Google Fonts/Bevan/b2f840ba287ab2e6d74139b9646d6decd2548a24da7cf8519e828d31f5a6ca84.woff2",
+            "remote": "https://fonts.gstatic.com/s/bevan/v26/4iCj6KZ0a9NXjG8dWCs.woff2",
+            "size": 21008,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Bevan",
+        "label": "Bevan",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright 2016 The Bevan Project Authors (https://github.com/googlefonts/BevanFont)",
+          "embeddingFlags": 0,
+          "family": "Bevan",
+          "fingerprint": "c3ceee753c4556b4b244f8eb4947225f42b7bb96815e66587aa3b04b5126b047",
+          "format": "woff2",
+          "fullName": "Bevan Regular",
+          "italic": false,
+          "licenseUrl": "https://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 2366,
+            "descender": -925,
+            "lineHeight": 1.60693359375,
+            "unitsPerEm": 2048
+          },
+          "namedInstances": [],
+          "postScriptName": "Bevan-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 2366,
+            "descender": -925,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+D",
+            "U+20",
+            "U+41",
+            "U+A0",
+            "U+C1",
+            "U+102-103",
+            "U+110-111",
+            "U+128-129",
+            "U+168-169",
+            "U+1A0-1A1",
+            "U+1AF-1B0",
+            "U+300-301",
+            "U+303-304",
+            "U+308-309",
+            "U+323",
+            "U+1EA0-1EF9",
+            "U+20AB"
+          ],
+          "version": "Version 2.100; ttfautohint (v1.8.3)",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "89d8b5356229f4e4146256768622b5be22acde21f912c2a8fb3d68ee8e859438",
+            "path": "Excalidraw/Fonts/Google Fonts/Zen Maru Gothic/89d8b5356229f4e4146256768622b5be22acde21f912c2a8fb3d68ee8e859438.woff2",
+            "remote": "https://fonts.gstatic.com/s/zenmarugothic/v20/o-0SIpIxzW5b-RxT-6A8jWAtCp-U7khnBLE.woff2",
+            "size": 5340,
+            "unicodeRange": "U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116"
+          },
+          {
+            "fingerprint": "c4218400b299b4b7da5887b70c3235c61be1b8bf54a9b28ba0191adba16a2c1a",
+            "path": "Excalidraw/Fonts/Google Fonts/Zen Maru Gothic/c4218400b299b4b7da5887b70c3235c61be1b8bf54a9b28ba0191adba16a2c1a.woff2",
+            "remote": "https://fonts.gstatic.com/s/zenmarugothic/v20/o-0SIpIxzW5b-RxT-6A8jWAtCp-U6UhnBLE.woff2",
+            "size": 5212,
+            "unicodeRange": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+          },
+          {
+            "fingerprint": "5ec5d40dbbe0fa6af29fd94181d223a87bcf8401a87c86b8164c748214a41a44",
+            "path": "Excalidraw/Fonts/Google Fonts/Zen Maru Gothic/5ec5d40dbbe0fa6af29fd94181d223a87bcf8401a87c86b8164c748214a41a44.woff2",
+            "remote": "https://fonts.gstatic.com/s/zenmarugothic/v20/o-0SIpIxzW5b-RxT-6A8jWAtCp-U5EhnBLE.woff2",
+            "size": 2076,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "d652b5eddc2b877784592d1bb40e1713f97623ec7638801021519c1ea88b0b43",
+            "path": "Excalidraw/Fonts/Google Fonts/Zen Maru Gothic/d652b5eddc2b877784592d1bb40e1713f97623ec7638801021519c1ea88b0b43.woff2",
+            "remote": "https://fonts.gstatic.com/s/zenmarugothic/v20/o-0SIpIxzW5b-RxT-6A8jWAtCp-U6khn.woff2",
+            "size": 11552,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Zen Maru Gothic",
+        "label": "Zen Maru Gothic",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright 2021 The Zen Maru Gothic Authors (https://github.com/googlefonts/zen-marugothic)",
+          "embeddingFlags": 0,
+          "family": "Zen Maru Gothic",
+          "fingerprint": "89d8b5356229f4e4146256768622b5be22acde21f912c2a8fb3d68ee8e859438",
+          "format": "woff2",
+          "fullName": "Zen Maru Gothic Regular",
+          "italic": false,
+          "licenseUrl": "https://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 1160,
+            "descender": -288,
+            "lineHeight": 1.448,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "ZenMaruGothic-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 880,
+            "descender": -120,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+20",
+            "U+41",
+            "U+A0",
+            "U+C1-C2",
+            "U+301",
+            "U+401",
+            "U+410-415",
+            "U+416-425",
+            "U+426-42C",
+            "U+42D-435",
+            "U+436-445",
+            "U+446-44F",
+            "U+451",
+            "U+2116"
+          ],
+          "version": "Version 1.002",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "fea8fb6ade18832d8ca97160c5e7fce78b1f2a13462f36913990844a5943a835",
+            "path": "Excalidraw/Fonts/Google Fonts/Gowun Dodum/fea8fb6ade18832d8ca97160c5e7fce78b1f2a13462f36913990844a5943a835.woff2",
+            "remote": "https://fonts.gstatic.com/s/gowundodum/v12/3Jn5SD_00GqwlBnWc1TUJG0NduV70Q.woff2",
+            "size": 5072,
+            "unicodeRange": "U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB"
+          },
+          {
+            "fingerprint": "597d7b7818fb64d6a1fc94dd1416b7b803d611505473824fbc9e0d1899287737",
+            "path": "Excalidraw/Fonts/Google Fonts/Gowun Dodum/597d7b7818fb64d6a1fc94dd1416b7b803d611505473824fbc9e0d1899287737.woff2",
+            "remote": "https://fonts.gstatic.com/s/gowundodum/v12/3Jn5SD_00GqwlBnWc1TUJG0MduV70Q.woff2",
+            "size": 12268,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "7c677f41fbbb9be189e6f1081c1a8a236cb41a87fb7c48b16743d8e1d2e67562",
+            "path": "Excalidraw/Fonts/Google Fonts/Gowun Dodum/7c677f41fbbb9be189e6f1081c1a8a236cb41a87fb7c48b16743d8e1d2e67562.woff2",
+            "remote": "https://fonts.gstatic.com/s/gowundodum/v12/3Jn5SD_00GqwlBnWc1TUJG0CduU.woff2",
+            "size": 13788,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Gowun Dodum",
+        "label": "Gowun Dodum",
+        "metadata": {
+          "axes": [],
+          "copyright": "Copyright 2021 The Gowun Dodum Project Authors (https://github.com/yangheeryu/Gowun-Dodum)",
+          "embeddingFlags": 0,
+          "family": "Gowun Dodum",
+          "fingerprint": "fea8fb6ade18832d8ca97160c5e7fce78b1f2a13462f36913990844a5943a835",
+          "format": "woff2",
+          "fullName": "Gowun Dodum Regular",
+          "italic": false,
+          "licenseUrl": "https://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 1160,
+            "descender": -288,
+            "lineHeight": 1.448,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "GowunDodum-Regular",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 880,
+            "descender": -120,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+D",
+            "U+20",
+            "U+41",
+            "U+A0",
+            "U+C1",
+            "U+102-103",
+            "U+110-111",
+            "U+128-129",
+            "U+168-169",
+            "U+1A0-1A1",
+            "U+1AF-1B0",
+            "U+300-301",
+            "U+303-304",
+            "U+308-309",
+            "U+323",
+            "U+1EA0-1EF9",
+            "U+20AB"
+          ],
+          "version": "Version 2.000",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [],
+        "assets": [
+          {
+            "fingerprint": "3bf07819f87b63a883909aca7fc368b4e6b4aa8e1202a0325977a21844a9a6d3",
+            "path": "Excalidraw/Fonts/Google Fonts/Nova Mono/3bf07819f87b63a883909aca7fc368b4e6b4aa8e1202a0325977a21844a9a6d3.woff2",
+            "remote": "https://fonts.gstatic.com/s/novamono/v23/Cn-0JtiGWQ5Ajb--MRKvZGZZndM.woff2",
+            "size": 13484,
+            "unicodeRange": "U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF"
+          },
+          {
+            "fingerprint": "61f2fa0dfcda64463caadfa0b95f5967e5fae4c69f7f42c36b46e95d21502850",
+            "path": "Excalidraw/Fonts/Google Fonts/Nova Mono/61f2fa0dfcda64463caadfa0b95f5967e5fae4c69f7f42c36b46e95d21502850.woff2",
+            "remote": "https://fonts.gstatic.com/s/novamono/v23/Cn-0JtiGWQ5Ajb--MRKvaWZZndM.woff2",
+            "size": 20792,
+            "unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF"
+          },
+          {
+            "fingerprint": "062481de36d84836d2aaf450896e7e6f443536101bdb842eca3ae8ca0ad73dd7",
+            "path": "Excalidraw/Fonts/Google Fonts/Nova Mono/062481de36d84836d2aaf450896e7e6f443536101bdb842eca3ae8ca0ad73dd7.woff2",
+            "remote": "https://fonts.gstatic.com/s/novamono/v23/Cn-0JtiGWQ5Ajb--MRKvZ2ZZ.woff2",
+            "size": 17724,
+            "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+          }
+        ],
+        "id": "google:Nova Mono",
+        "label": "Nova Mono",
+        "metadata": {
+          "axes": [],
+          "copyright": "wmk69 SIL - Open Font License v.1.1",
+          "embeddingFlags": 8,
+          "family": "NovaMono",
+          "fingerprint": "3bf07819f87b63a883909aca7fc368b4e6b4aa8e1202a0325977a21844a9a6d3",
+          "format": "woff2",
+          "fullName": "NovaMono",
+          "italic": false,
+          "licenseUrl": "http://scripts.sil.org/OFL",
+          "lineGap": 0,
+          "metrics": {
+            "ascender": 2215,
+            "descender": -639,
+            "lineHeight": 1.3935546875,
+            "unitsPerEm": 2048
+          },
+          "namedInstances": [],
+          "postScriptName": "NovaMono",
+          "subfamily": "Regular",
+          "typographicMetrics": {
+            "ascender": 2215,
+            "descender": -639,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+20",
+            "U+A0",
+            "U+370-377",
+            "U+37A-37E",
+            "U+384-38A",
+            "U+38C",
+            "U+38E-3A1",
+            "U+3A3-3FF"
+          ],
+          "version": "Version 1.2",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "google"
+      },
+      {
+        "aliases": [
+          "Excalidraw/Fonts/WilliamSlash-Gjlg.otf"
+        ],
+        "assets": [
+          {
+            "fingerprint": "4e6055398e3b87d27e00325fa5de5436521a724303eb4e5e44543bf38a587b37",
+            "path": "Excalidraw/Fonts/WilliamSlash-Gjlg.otf",
+            "size": 150560
+          }
+        ],
+        "id": "com.sketch-your-mind.excalidraw.vault:WilliamSlashRegular@4e6055398e3b87d27e00325fa5de5436521a724303eb4e5e44543bf38a587b37",
+        "label": "William Slash",
+        "metadata": {
+          "axes": [],
+          "copyright": "Attypestudio",
+          "designer": "Attypestudio",
+          "embeddingFlags": 0,
+          "family": "William Slash",
+          "fingerprint": "4e6055398e3b87d27e00325fa5de5436521a724303eb4e5e44543bf38a587b37",
+          "format": "otf",
+          "fullName": "William Slash",
+          "italic": false,
+          "lineGap": 0,
+          "manufacturer": "Attypestudio",
+          "metrics": {
+            "ascender": 767,
+            "descender": -295,
+            "lineHeight": 1.062,
+            "unitsPerEm": 1000
+          },
+          "namedInstances": [],
+          "postScriptName": "WilliamSlashRegular",
+          "subfamily": "Regular",
+          "typographicFamily": "William Slash",
+          "typographicMetrics": {
+            "ascender": 767,
+            "descender": -295,
+            "lineGap": 0
+          },
+          "unicodeRanges": [
+            "U+0",
+            "U+A",
+            "U+D",
+            "U+20",
+            "U+22",
+            "U+23",
+            "U+24",
+            "U+25",
+            "U+27",
+            "U+2A",
+            "U+2B",
+            "U+2C",
+            "U+2D",
+            "U+2F",
+            "U+33",
+            "U+34",
+            "U+35",
+            "U+36",
+            "U+37",
+            "U+38",
+            "U+39",
+            "U+3B",
+            "U+3C",
+            "U+3D",
+            "U+3E",
+            "U+3F",
+            "U+41",
+            "U+42",
+            "U+43",
+            "U+44",
+            "U+45",
+            "U+46",
+            "U+47",
+            "U+48",
+            "U+49",
+            "U+4A",
+            "U+4B",
+            "U+4C",
+            "U+4D",
+            "U+4E",
+            "U+4F",
+            "U+50",
+            "U+51",
+            "U+52",
+            "U+53",
+            "U+54",
+            "U+55",
+            "U+56",
+            "U+57",
+            "U+58",
+            "U+59",
+            "U+5A",
+            "U+5B",
+            "U+5C",
+            "U+5D",
+            "U+5E",
+            "U+5F",
+            "U+60",
+            "U+61",
+            "U+62",
+            "U+63",
+            "U+64",
+            "U+65",
+            "U+66",
+            "U+67",
+            "U+68",
+            "U+69",
+            "U+6A",
+            "U+6B",
+            "U+6C",
+            "U+6D",
+            "U+6E",
+            "U+6F",
+            "U+70",
+            "U+71",
+            "U+72",
+            "U+73",
+            "U+74",
+            "U+75",
+            "U+76",
+            "U+77",
+            "U+78",
+            "U+79",
+            "U+7A",
+            "U+7B",
+            "U+7C",
+            "U+7D",
+            "U+7E",
+            "U+A0",
+            "U+A1",
+            "U+A2",
+            "U+A3",
+            "U+A5",
+            "U+A9",
+            "U+AB",
+            "U+AD",
+            "U+AE",
+            "U+BB",
+            "U+BF",
+            "U+C0",
+            "U+C1",
+            "U+C2",
+            "U+C3",
+            "U+C4",
+            "U+C5",
+            "U+C7",
+            "U+C8",
+            "U+C9",
+            "U+CA",
+            "U+CB",
+            "U+CC",
+            "U+CD",
+            "U+CE",
+            "U+CF",
+            "U+D1",
+            "U+D2",
+            "U+D3",
+            "U+D4",
+            "U+D5",
+            "U+D6",
+            "U+D7",
+            "U+D8",
+            "U+D9",
+            "U+DA",
+            "U+DB",
+            "U+DC",
+            "U+DD",
+            "U+DF",
+            "U+E0",
+            "U+E1",
+            "U+E2",
+            "U+E3",
+            "U+E4",
+            "U+E5",
+            "U+E7",
+            "U+E8",
+            "U+E9",
+            "U+EA",
+            "U+EB",
+            "U+EC",
+            "U+ED",
+            "U+EE",
+            "U+EF",
+            "U+F1",
+            "U+F2",
+            "U+F3",
+            "U+F4",
+            "U+F5",
+            "U+F6",
+            "U+F7",
+            "U+F8",
+            "U+F9",
+            "U+FA",
+            "U+FB",
+            "U+FC",
+            "U+FD",
+            "U+FF",
+            "U+153",
+            "U+2013",
+            "U+2018",
+            "U+2019",
+            "U+201A",
+            "U+201C",
+            "U+201D",
+            "U+201E",
+            "U+2039",
+            "U+203A",
+            "U+20AC",
+            "U+2122"
+          ],
+          "version": "Version 1.003;Fontself Maker 3.0.2",
+          "weight": 400
+        },
+        "metadataVersion": 1,
+        "source": "local"
+      }
+    ],
+    "setupComplete": true
+  },
+  "visualResources": {},
   "width": "400",
   "wordWrappingDefault": 0,
   "zoomMax": 30,

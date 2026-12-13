@@ -1,15 +1,16 @@
 ---
 tags:
-- kplex-help/how-to
-- kplex/navigation
-- kplex/keyboard
+  - kplex-help/how-to
+  - kplex/navigation
+  - kplex/keyboard
 Guide:
-- '[[Navigate and explore]]'
+  - "[[Navigate and explore]]"
 Related:
-- '[[Keyboard navigation]]'
-- '[[Keyboard shortcuts reference]]'
-- '[[Actions and shortcuts]]'
-- '[[Create a relationship]]'
+  - "[[Keyboard navigation]]"
+  - "[[Keyboard shortcuts reference]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Create a relationship]]"
+kplex-id: 308bc4df-6b91-46ad-9c0f-d899003e0d7b
 ---
 # K-Plex command palette
 

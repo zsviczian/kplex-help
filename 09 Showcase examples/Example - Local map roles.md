@@ -15,6 +15,7 @@ Related:
   - "[[Screenshot - Facets Local map roles.png]]"
 Note type: Guide
 map-role: hub
+kplex-id: 59ee7823-2be3-4c25-a0f4-5d0e61b155fc
 ---
 # See what each page contributes to a local map
 

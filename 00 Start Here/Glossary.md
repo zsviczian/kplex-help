@@ -1,18 +1,19 @@
 ---
 aliases:
-- Glossary
-- K-Plex terms
+  - Glossary
+  - K-Plex terms
 tags:
-- kplex-help/reference
-- kplex/getting-started
-- kplex/concepts
+  - kplex-help/reference
+  - kplex/getting-started
+  - kplex/concepts
 Related:
-- '[[Relationship roles]]'
-- '[[How indexing works]]'
-- '[[Choose a topic]]'
-- '[[Keyboard shortcuts reference]]'
-- '[[Date properties and daily notes]]'
-- '[[Fullscreen and Zen mode]]'
+  - "[[Relationship roles]]"
+  - "[[How indexing works]]"
+  - "[[Choose a topic]]"
+  - "[[Keyboard shortcuts reference]]"
+  - "[[Date properties and daily notes]]"
+  - "[[Fullscreen and Zen mode]]"
+kplex-id: 2477b096-39f1-4f55-9e68-c68f6c550b68
 ---
 # Glossary
 

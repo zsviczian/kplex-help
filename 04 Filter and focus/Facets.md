@@ -13,6 +13,7 @@ Watch out:
   - "[[Graph Lenses are local]]"
 Related:
   - "[[Screenshot - Facets workbench questions.png]]"
+kplex-id: 1ff4129a-a8b1-4168-8fac-c079891fd0df
 ---
 # Make your own workflow visible with Facets
 

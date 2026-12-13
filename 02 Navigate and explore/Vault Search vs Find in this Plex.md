@@ -1,17 +1,18 @@
 ---
 aliases:
-- Vault Search vs Find in this canvas
-- Vault Search vs Find in this Plex
+  - Vault Search vs Find in this canvas
+  - Vault Search vs Find in this Plex
 tags:
-- kplex-help/how-to
-- kplex/navigation
-- kplex/search
+  - kplex-help/how-to
+  - kplex/navigation
+  - kplex/search
 Related:
-- '[[Quick Filter]]'
+  - "[[Quick Filter]]"
 Previous:
-- '[[Navigating the Plex]]'
+  - "[[Navigating the Plex]]"
 Next:
-- '[[Past nodes and pins]]'
+  - "[[Past nodes and pins]]"
+kplex-id: d02015f1-c6ca-444b-9af9-9b5ecab54a7a
 ---
 # Vault Search vs Find in this canvas
 

@@ -1,15 +1,16 @@
 ---
 aliases:
-- Mobile and touch
+  - Mobile and touch
 tags:
-- kplex-help/reference
-- kplex/navigation
-- kplex/mobile
+  - kplex-help/reference
+  - kplex/navigation
+  - kplex/mobile
 Friend:
-- '[[Layout density and typography]]'
-- '[[Sidecar]]'
+  - "[[Layout density and typography]]"
+  - "[[Sidecar]]"
 Previous:
-- '[[Editor node and web pages]]'
+  - "[[Editor node and web pages]]"
+kplex-id: 9b29d1d1-384a-48b6-86d0-97d18266afb1
 ---
 # Mobile and touch
 

@@ -1,19 +1,20 @@
 ---
 Note type: Use case
 aliases:
-- Rediscover forgotten ideas with K-Plex Wander
-- Learn by exploring with K-Plex Wander
+  - Rediscover forgotten ideas with K-Plex Wander
+  - Learn by exploring with K-Plex Wander
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/research
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/research
 Parent:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Friend:
-- '[[Wander]]'
-- '[[Footprints and breadcrumbs]]'
-- '[[Research and learning]]'
-- '[[Garden your vault]]'
+  - "[[Wander]]"
+  - "[[Footprints and breadcrumbs]]"
+  - "[[Research and learning]]"
+  - "[[Garden your vault]]"
+kplex-id: 2d927609-bfa5-4ec0-8129-fa841be732d8
 ---
 # Rediscover and remember your notes
 

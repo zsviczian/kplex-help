@@ -1,27 +1,28 @@
 ---
 aliases:
-- Build and edit
+  - Build and edit
 tags:
-- kplex-help/section
-- kplex/relationships
+  - kplex-help/section
+  - kplex/relationships
 Child:
-- '[[Create a relationship]]'
-- '[[Create notes and placeholders]]'
-- '[[Drag drop and reclassify]]'
-- '[[Connection details and evidence]]'
-- '[[Unlink and delete]]'
-- '[[Excalidraw integration]]'
-- '[[Date properties and daily notes]]'
-- '[[Ontology autocomplete]]'
-- '[[Manage and clean up ontology]]'
-- "[[Remove one relationship source]]"
-- '[[Export and share a canvas]]'
-- '[[Automation and scripting]]'
+  - "[[Create a relationship]]"
+  - "[[Create notes and placeholders]]"
+  - "[[Drag drop and reclassify]]"
+  - "[[Connection details and evidence]]"
+  - "[[Unlink and delete]]"
+  - "[[Excalidraw integration]]"
+  - "[[Date properties and daily notes]]"
+  - "[[Ontology autocomplete]]"
+  - "[[Manage and clean up ontology]]"
+  - "[[Remove one relationship source]]"
+  - "[[Export and share a canvas]]"
+  - "[[Automation and scripting]]"
 Friend:
-- '[[Ontology and relationship fields]]'
+  - "[[Ontology and relationship fields]]"
 Related:
-- '[[03 Model and edit relationships]]'
-- '[[12 Connect dates and daily notes]]'
+  - "[[03 Model and edit relationships]]"
+  - "[[12 Connect dates and daily notes]]"
+kplex-id: 6d3c3baf-ab96-467b-8194-c20974ad3c24
 ---
 # Build and edit
 

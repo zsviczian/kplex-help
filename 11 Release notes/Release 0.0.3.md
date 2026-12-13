@@ -13,6 +13,7 @@ Related:
   - https://github.com/zsviczian/kplex/compare/0.0.2...0.0.3
   - https://github.com/zsviczian/kplex/releases/tag/0.0.3
 Note type: ReleaseNotes
+kplex-id: 29a57673-f7ec-4330-aa9a-caf973a19ef3
 ---
 # K-Plex 0.0.3 — release notes
 

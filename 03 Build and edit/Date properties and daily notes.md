@@ -1,18 +1,19 @@
 ---
 tags:
-- kplex-help/how-to
-- kplex/ontology
-- kplex/dates
+  - kplex-help/how-to
+  - kplex/ontology
+  - kplex/dates
 Guide:
-- '[[Build and edit]]'
+  - "[[Build and edit]]"
 Related:
-- '[[Ontology and relationship fields]]'
-- '[[Relationship sources and inference]]'
-- '[[Meeting notes and daily notes]]'
-- '[[Connection details and evidence]]'
-- https://www.youtube.com/watch?v=H57KlM7wq1w
+  - "[[Ontology and relationship fields]]"
+  - "[[Relationship sources and inference]]"
+  - "[[Meeting notes and daily notes]]"
+  - "[[Connection details and evidence]]"
+  - https://www.youtube.com/watch?v=H57KlM7wq1w
 Friend:
-- '[[Release days]]'
+  - "[[Release days]]"
+kplex-id: 163a03fa-7316-4c97-9ec5-e49b5878021c
 ---
 # Date properties and daily notes
 

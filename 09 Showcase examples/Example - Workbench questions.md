@@ -1,25 +1,26 @@
 ---
 tags:
-- "kplex-help/example"
-- "kplex/facets"
+  - kplex-help/example
+  - kplex/facets
 Guide:
-- "[[Facets demonstrations]]"
+  - "[[Facets demonstrations]]"
 Child:
-- "[[What K-Plex is]]"
-- "[[The spatial relationship model]]"
-- "[[Create a relationship]]"
-- "[[Quick Filter]]"
-- "[[Research and learning]]"
-- "[[Garden your vault]]"
-- "[[Connection details and evidence]]"
-- "[[Colors and themes]]"
+  - "[[What K-Plex is]]"
+  - "[[The spatial relationship model]]"
+  - "[[Create a relationship]]"
+  - "[[Quick Filter]]"
+  - "[[Research and learning]]"
+  - "[[Garden your vault]]"
+  - "[[Connection details and evidence]]"
+  - "[[Colors and themes]]"
 Friend:
-- "[[Facets]]"
-Note type: "Guide"
-learningMode: "practice"
-sessionSize: "short"
+  - "[[Facets]]"
+Note type: Guide
+learningMode: practice
+sessionSize: short
 Related:
-- "[[Screenshot - Facets workbench questions.png]]"
+  - "[[Screenshot - Facets workbench questions.png]]"
+kplex-id: 3b11f8a6-c18e-437e-9848-698420b6effd
 ---
 # What fits the time and attention you have?
 

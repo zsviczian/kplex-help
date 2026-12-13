@@ -1,16 +1,17 @@
 ---
 aliases:
-- Sidecar
+  - Sidecar
 tags:
-- kplex-help/how-to
-- kplex/workspace
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/workspace
+  - kplex/navigation
 Friend:
-- '[[Editor node and web pages]]'
+  - "[[Editor node and web pages]]"
 Previous:
-- '[[Images in nodes]]'
+  - "[[Images in nodes]]"
 Next:
-- '[[Note-tab synchronization]]'
+  - "[[Note-tab synchronization]]"
+kplex-id: 73b75b0a-dc75-4a43-9f8f-90dfae950270
 ---
 # Sidecar
 

@@ -1,14 +1,15 @@
 ---
 aliases:
-- Project notebook
+  - Project notebook
 tags:
-- kplex-help/example
-- kplex/markdown
-- kplex/filtering
+  - kplex-help/example
+  - kplex/markdown
+  - kplex/filtering
 Guide:
-- '[[Expand a note into sections]]'
-Workshop stage: "Shape"
+  - "[[Expand a note into sections]]"
+Workshop stage: Shape
 status: 🔵
+kplex-id: 7cc69d67-d324-4301-b5c8-b8bc709eee19
 ---
 # Example - A note with sections
 

@@ -1,25 +1,26 @@
 ---
 aliases:
-- Reduce clutter and reveal detail
+  - Reduce clutter and reveal detail
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/filtering
-- kplex/navigation
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/filtering
+  - kplex/navigation
 Explains:
-- '[[Quick Filter]]'
-- '[[Graph Lenses]]'
-- '[[Graph Lenses are local]]'
-- '[[Keep layout vs Reflow]]'
-- '[[Expand a note into sections]]'
-- '[[Expanded relationship view]]'
-- '[[Group nodes by note type]]'
-- '[[Fullscreen and Zen mode]]'
+  - "[[Quick Filter]]"
+  - "[[Graph Lenses]]"
+  - "[[Graph Lenses are local]]"
+  - "[[Keep layout vs Reflow]]"
+  - "[[Expand a note into sections]]"
+  - "[[Expanded relationship view]]"
+  - "[[Group nodes by note type]]"
+  - "[[Fullscreen and Zen mode]]"
 Related:
-- '[[02 Find and navigate knowledge]]'
-- '[[13 Present and concentrate]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[02 Find and navigate knowledge]]"
+  - "[[13 Present and concentrate]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 922ba282-deae-4c05-b85a-680f13539361
 ---
 # Reduce clutter and reveal detail
 

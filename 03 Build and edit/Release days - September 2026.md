@@ -1,13 +1,14 @@
 ---
 tags:
-- kplex-help/example
-- kplex/dates
+  - kplex-help/example
+  - kplex/dates
 Guide:
-- '[[Release days]]'
+  - "[[Release days]]"
 Child:
-- '[[2026-09-20]]'
-- '[[2026-09-22]]'
-- '[[2026-09-24]]'
+  - "[[2026-09-20]]"
+  - "[[2026-09-22]]"
+  - "[[2026-09-24]]"
+kplex-id: d5bee32c-6d91-4b84-a3c6-91af2c1efe4c
 ---
 # Release days — September 2026
 

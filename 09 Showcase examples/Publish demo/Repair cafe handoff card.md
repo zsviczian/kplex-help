@@ -18,21 +18,49 @@ Tell the next volunteer which repair you tried, what changed, and what they shou
 
 **Tried:** Tightened the handle. **Result:** The wobble improved. **Next:** Check the washer under the hinge.
 
+%%
 # Excalidraw Data
 
 ## Text Elements
+VOLUNTEER HANDOFF ^XPej0n0f
 
-VOLUNTEER HANDOFF ^handHeader01
+Tried ^HGLQlvmI
 
-Tried ^handTried001
+Result ^Fjr68hrR
 
-Result ^handResult01
-
-Next step ^handNext0001
+Next step ^YGvOb0uJ
 
 %%
 ## Drawing
-```json
-{"type":"excalidraw","version":2,"source":"https://excalidraw.com","elements":[{"id":"handPanel001","type":"rectangle","x":0,"y":0,"width":410,"height":170,"angle":0,"strokeColor":"#26334a","backgroundColor":"#e2f2e9","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1052,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"index":"a0"},{"id":"handHeader01","type":"text","x":20,"y":15,"width":239,"height":29,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1093,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":23,"fontFamily":1,"text":"VOLUNTEER HANDOFF","originalText":"VOLUNTEER HANDOFF","rawText":"VOLUNTEER HANDOFF","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a1"},{"id":"handTried001","type":"text","x":20,"y":65,"width":61,"height":25,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1060,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":20,"fontFamily":1,"text":"Tried","originalText":"Tried","rawText":"Tried","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a2"},{"id":"handResult01","type":"text","x":145,"y":65,"width":73,"height":25,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1147,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":20,"fontFamily":1,"text":"Result","originalText":"Result","rawText":"Result","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a3"},{"id":"handNext0001","type":"text","x":280,"y":65,"width":110,"height":25,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1019,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":20,"fontFamily":1,"text":"Next step","originalText":"Next step","rawText":"Next step","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a4"},{"id":"handBox00001","type":"rectangle","x":22,"y":104,"width":361,"height":39,"angle":0,"strokeColor":"#26334a","backgroundColor":"#ffffff","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":949,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"index":"a5"}],"appState":{"theme":"light","viewBackgroundColor":"#ffffff","gridSize":null},"files":{}}
+```compressed-json
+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
 ```
 %%

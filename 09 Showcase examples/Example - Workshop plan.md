@@ -1,13 +1,14 @@
 ---
 aliases:
-- Plan a short workshop
+  - Plan a short workshop
 tags:
-- kplex-help/example
-- kplex/projects
+  - kplex-help/example
+  - kplex/projects
 Guide:
-- '[[Expanded relationship view]]'
+  - "[[Expanded relationship view]]"
 Friend:
-- '[[Never start a project with a blank page]]'
+  - "[[Never start a project with a blank page]]"
+kplex-id: aaf22220-5e8f-4076-8edd-9691d298b2b5
 ---
 # Plan a short workshop
 

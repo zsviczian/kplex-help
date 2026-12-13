@@ -1,16 +1,17 @@
 ---
 aliases:
-  - "Keep layout vs Reflow"
+  - Keep layout vs Reflow
 tags:
-  - "kplex-help/concept"
-  - "kplex/filtering"
-  - "kplex/layout"
+  - kplex-help/concept
+  - kplex/filtering
+  - kplex/layout
 Friend:
   - "[[Layout density and typography]]"
 Previous:
   - "[[Graph Lenses are local]]"
 Next:
   - "[[Expand a note into sections]]"
+kplex-id: bb1eaf77-889b-4a5d-aead-abc802bd254d
 ---
 # Keep layout vs Reflow
 

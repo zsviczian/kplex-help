@@ -9,12 +9,12 @@ tags:
   - kplex/getting-started
   - kplex/navigation
 Friend:
-  - '[[Release 0.4.5]]'
+  - "[[Release 0.4.5]]"
   - "[[Choose a topic]]"
   - "[[Glossary]]"
   - "[[Use cases]]"
-  - '[[Release 0.4.4]]'
-  - '[[Release 0.4.3]]'
+  - "[[Release 0.4.4]]"
+  - "[[Release 0.4.3]]"
 Explains:
   - "[[Navigate and explore]]"
   - "[[Build and edit]]"
@@ -38,6 +38,7 @@ Related:
   - "[[Never start a project with a blank page]]"
   - "[[Garden your vault]]"
   - "[[Research and learning]]"
+kplex-id: 82248d8f-d088-457f-ab35-d0e8230f7e83
 ---
 # Find a useful improvement
 

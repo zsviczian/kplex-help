@@ -1,18 +1,19 @@
 ---
 aliases:
-- Create notes and placeholders
+  - Create notes and placeholders
 tags:
-- kplex-help/how-to
-- kplex/relationships
-- kplex/placeholders
+  - kplex-help/how-to
+  - kplex/relationships
+  - kplex/placeholders
 Friend:
-- '[[Node types]]'
+  - "[[Node types]]"
 Previous:
-- '[[Create a relationship]]'
+  - "[[Create a relationship]]"
 Next:
-- '[[Drag drop and reclassify]]'
+  - "[[Drag drop and reclassify]]"
 Related:
   - https://www.youtube.com/watch?v=O-7JHDj5d7Y
+kplex-id: 913b90ce-b890-4a48-801e-0a71e717a167
 ---
 # Create notes and placeholders
 

@@ -1,13 +1,14 @@
 ---
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/dates
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/dates
 Parent:
-- '[[Meeting notes and daily notes]]'
+  - "[[Meeting notes and daily notes]]"
 Friend:
-- '[[Date properties and daily notes]]'
-Date: '2026-10-09'
+  - "[[Date properties and daily notes]]"
+Date: 2026-10-09
+kplex-id: 9c1138c8-b8d8-41b5-be1b-3aa6a630dc85
 ---
 # Example - Date and a daily note
 

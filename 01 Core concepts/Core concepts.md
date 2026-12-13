@@ -1,9 +1,9 @@
 ---
 aliases:
-  - "Core concepts"
+  - Core concepts
 tags:
-  - "kplex-help/section"
-  - "kplex/concepts"
+  - kplex-help/section
+  - kplex/concepts
 Explains:
   - "[[Canvas views]]"
   - "[[What K-Plex is]]"
@@ -13,10 +13,11 @@ Explains:
   - "[[Relationship sources and inference]]"
   - "[[Node types]]"
 Related:
-- "[[First 5 minutes]]"
-- '[[01 First steps with K-Plex]]'
+  - "[[First 5 minutes]]"
+  - "[[01 First steps with K-Plex]]"
 Challenger:
   - "[[What K-Plex is not]]"
+kplex-id: efb502cf-11b8-4a7b-96ef-9c1144bf1209
 ---
 # Core concepts
 

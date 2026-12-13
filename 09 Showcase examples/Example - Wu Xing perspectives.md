@@ -1,21 +1,22 @@
 ---
 tags:
-- kplex-help/example
-- kplex/facets
+  - kplex-help/example
+  - kplex/facets
 Guide:
-- '[[Facets demonstrations]]'
+  - "[[Facets demonstrations]]"
 Child:
-- '[[Example - Research question]]'
-- '[[Example - A visual note]]'
-- '[[Example - Workshop materials]]'
-- '[[Example - Workshop review]]'
-- '[[Example - A note with sections]]'
+  - "[[Example - Research question]]"
+  - "[[Example - A visual note]]"
+  - "[[Example - Workshop materials]]"
+  - "[[Example - Workshop review]]"
+  - "[[Example - A note with sections]]"
 Friend:
-- '[[Facets layouts and classification]]'
+  - "[[Facets layouts and classification]]"
 Related:
-- '[[Screenshot - Facets Wu Xing.png]]'
+  - "[[Screenshot - Facets Wu Xing.png]]"
 Note type: Guide
 status: 🟢
+kplex-id: bfe52b1e-a423-4ecd-be70-f306b8544cd5
 ---
 # Read the same workshop through five phases
 

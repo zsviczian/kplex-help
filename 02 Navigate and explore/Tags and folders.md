@@ -1,13 +1,14 @@
 ---
 aliases:
-- Browse by tag or folder
+  - Browse by tag or folder
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Guide:
-- '[[Navigate and explore]]'
+  - "[[Navigate and explore]]"
 Related:
   - https://www.youtube.com/watch?v=pQbv5jSaW9Q
+kplex-id: 58e1f05b-2570-44ba-b2f4-2b848a765b63
 ---
 # Browse by tag or folder
 

@@ -1,14 +1,15 @@
 ---
 aliases:
-- Explore folders
+  - Explore folders
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Guide:
-- '[[Tags and folders]]'
+  - "[[Tags and folders]]"
 Friend:
-- '[[Drag drop and reclassify]]'
-- '[[Create notes and placeholders]]'
+  - "[[Drag drop and reclassify]]"
+  - "[[Create notes and placeholders]]"
+kplex-id: c9195a36-b40d-4489-862e-58e6f0adcb91
 ---
 # Explore folders
 

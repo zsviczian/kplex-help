@@ -1,11 +1,11 @@
 ---
 Note type: Use case
 aliases:
-  - "Build a help system like this vault"
+  - Build a help system like this vault
 tags:
-  - "kplex-help/example"
-  - "kplex/use-cases"
-  - "kplex/documentation"
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/documentation
 Related:
   - "[[How to use this help vault]]"
   - "[[Node styles from help tags]]"
@@ -13,8 +13,9 @@ Related:
 Previous:
   - "[[Sequential workflows]]"
 Friend:
-- '[[Manage and clean up ontology]]'
-- '[[Choose a topic]]'
+  - "[[Manage and clean up ontology]]"
+  - "[[Choose a topic]]"
+kplex-id: 7b5b6039-45a0-49e7-94f7-b623e3b3916a
 ---
 # Build a help system like this vault
 

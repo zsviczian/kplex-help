@@ -16,6 +16,7 @@ Related:
   - https://github.com/zsviczian/kplex/compare/0.0.3...0.0.4
   - https://github.com/zsviczian/kplex/releases/tag/0.0.4
 Note type: ReleaseNotes
+kplex-id: 230e0f68-496e-4ef6-bdb2-196462e3432c
 ---
 # K-Plex 0.0.4 — release notes
 

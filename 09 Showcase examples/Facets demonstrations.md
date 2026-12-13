@@ -1,18 +1,19 @@
 ---
 tags:
-- "kplex-help/section"
-- "kplex/facets"
+  - kplex-help/section
+  - kplex/facets
 Guide:
-- "[[Facets]]"
+  - "[[Facets]]"
 Child:
-- "[[Example - Workshop board]]"
-- "[[Example - Read by topic]]"
-- "[[Example - Choose a learning route]]"
-- "[[Example - Workbench questions]]"
-- "[[Example - Wu Xing perspectives]]"
-- "[[Example - Local map roles]]"
+  - "[[Example - Workshop board]]"
+  - "[[Example - Read by topic]]"
+  - "[[Example - Choose a learning route]]"
+  - "[[Example - Workbench questions]]"
+  - "[[Example - Wu Xing perspectives]]"
+  - "[[Example - Local map roles]]"
 Related:
-- "[[Screenshot - Facets workshop stage.png]]"
+  - "[[Screenshot - Facets workshop stage.png]]"
+kplex-id: 3977885f-3cd6-41ab-a58d-bed5547d96f5
 ---
 # Try six useful Facets workflows
 

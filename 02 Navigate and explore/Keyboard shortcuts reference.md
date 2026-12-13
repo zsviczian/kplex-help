@@ -1,16 +1,17 @@
 ---
 tags:
-- kplex-help/reference
-- kplex/navigation
-- kplex/keyboard
+  - kplex-help/reference
+  - kplex/navigation
+  - kplex/keyboard
 Guide:
-- '[[Navigate and explore]]'
+  - "[[Navigate and explore]]"
 Related:
-- "[[Screenshot - Canvas keyboard shortcuts.png]]"
-- '[[Actions and shortcuts]]'
-- '[[Keyboard navigation]]'
-- '[[K-Plex command palette]]'
+  - "[[Screenshot - Canvas keyboard shortcuts.png]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Keyboard navigation]]"
+  - "[[K-Plex command palette]]"
 map-role: reference
+kplex-id: 40b96778-bdf7-49ad-a3f1-ad3f9b69b88c
 ---
 # Keyboard shortcuts reference
 

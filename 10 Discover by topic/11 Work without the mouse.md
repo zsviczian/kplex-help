@@ -1,20 +1,21 @@
 ---
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/keyboard
-- kplex/navigation
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/keyboard
+  - kplex/navigation
 Explains:
-- '[[Keyboard navigation]]'
-- '[[Type to select visible nodes]]'
-- '[[Keyboard shortcuts reference]]'
-- '[[K-Plex command palette]]'
-- '[[Actions and shortcuts]]'
+  - "[[Keyboard navigation]]"
+  - "[[Type to select visible nodes]]"
+  - "[[Keyboard shortcuts reference]]"
+  - "[[K-Plex command palette]]"
+  - "[[Actions and shortcuts]]"
 Related:
-- '[[02 Find and navigate knowledge]]'
-- '[[13 Present and concentrate]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[02 Find and navigate knowledge]]"
+  - "[[13 Present and concentrate]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 2ba74cc3-4977-40b2-a9ca-f66ca13eb9de
 ---
 # Work without the mouse
 

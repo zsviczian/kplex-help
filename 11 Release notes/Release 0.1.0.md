@@ -42,6 +42,7 @@ Related:
   - https://github.com/zsviczian/kplex/pull/78
   - https://github.com/zsviczian/kplex/releases/tag/0.1.0
 Note type: ReleaseNotes
+kplex-id: f1f9c162-d846-4e6b-963b-ee54969a17bd
 ---
 # K-Plex 0.1.0 — release notes
 

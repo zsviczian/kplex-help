@@ -1,36 +1,37 @@
 ---
 aliases:
-- K-Plex 0.4.4 release notes
+  - K-Plex 0.4.4 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.4.3]]'
+  - "[[Release 0.4.3]]"
 Next:
-- '[[Release 0.4.5]]'
+  - "[[Release 0.4.5]]"
 Explains:
-- '[[Create notes and placeholders]]'
-- '[[Create a relationship]]'
-- '[[Node styles from help tags]]'
-- '[[Past nodes and pins]]'
-- '[[Date properties and daily notes]]'
-- '[[Connection details and evidence]]'
-- '[[The spatial relationship model]]'
-- '[[Quick Filter]]'
-- '[[Mobile and touch]]'
-- '[[Actions and shortcuts]]'
-- '[[Define a Facets workflow]]'
-- '[[How indexing works]]'
+  - "[[Create notes and placeholders]]"
+  - "[[Create a relationship]]"
+  - "[[Node styles from help tags]]"
+  - "[[Past nodes and pins]]"
+  - "[[Date properties and daily notes]]"
+  - "[[Connection details and evidence]]"
+  - "[[The spatial relationship model]]"
+  - "[[Quick Filter]]"
+  - "[[Mobile and touch]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Define a Facets workflow]]"
+  - "[[How indexing works]]"
 Related:
-- '[[Screenshot - Creation type tabs.png]]'
-- https://github.com/zsviczian/kplex/releases/tag/0.4.4
-- https://github.com/zsviczian/kplex/pull/297
-- https://github.com/zsviczian/kplex/pull/301
-- https://github.com/zsviczian/kplex/pull/302
-- https://github.com/zsviczian/kplex/pull/308
-- https://github.com/zsviczian/kplex/compare/0.4.3...0.4.4
+  - "[[Screenshot - Creation type tabs.png]]"
+  - https://github.com/zsviczian/kplex/releases/tag/0.4.4
+  - https://github.com/zsviczian/kplex/pull/297
+  - https://github.com/zsviczian/kplex/pull/301
+  - https://github.com/zsviczian/kplex/pull/302
+  - https://github.com/zsviczian/kplex/pull/308
+  - https://github.com/zsviczian/kplex/compare/0.4.3...0.4.4
+kplex-id: 4e438c34-59e5-481a-8eb3-d0ebdbf82e19
 ---
 # K-Plex 0.4.4 — Create in context and keep your place
 

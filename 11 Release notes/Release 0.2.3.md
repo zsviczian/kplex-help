@@ -21,6 +21,7 @@ Related:
   - https://github.com/zsviczian/kplex/pull/206
   - https://github.com/zsviczian/kplex/compare/0.2.2...0.2.3
 Note type: ReleaseNotes
+kplex-id: 9a074208-9774-490b-98dd-579a0dd14e82
 ---
 # K-Plex 0.2.3 — Less waiting, more exploring
 

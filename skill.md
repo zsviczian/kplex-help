@@ -1,6 +1,7 @@
 ---
 name: kplex-obsidian-cli
 description: Use K-Plex in an explicitly selected Obsidian desktop vault through Obsidian CLI to read ontology and indexed knowledge, inspect evidence and canvases, export Mind Map Markdown, complete ontology fields, audit or consolidate ontology with reviewed configuration and bounded occurrence inspection, or perform requested canvas actions. Use window.kplexApi.v1.
+kplex-id: 5e8ed9ca-5f78-47c7-91f0-82893a02be98
 ---
 # K-Plex through Obsidian CLI
 

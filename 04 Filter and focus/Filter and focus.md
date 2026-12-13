@@ -1,9 +1,9 @@
 ---
 aliases:
-  - "Filter and focus"
+  - Filter and focus
 tags:
-  - "kplex-help/section"
-  - "kplex/filtering"
+  - kplex-help/section
+  - kplex/filtering
 Child:
   - "[[Facets]]"
   - "[[Quick Filter]]"
@@ -16,7 +16,8 @@ Child:
 Friend:
   - "[[Vault Search vs Find in this Plex]]"
 Related:
-- '[[06 Reduce clutter and reveal detail]]'
+  - "[[06 Reduce clutter and reveal detail]]"
+kplex-id: ef923208-cac2-46ee-8041-59738017f3e3
 ---
 # Filter and focus
 

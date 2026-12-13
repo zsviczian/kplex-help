@@ -1,14 +1,15 @@
 ---
 tags:
-- kplex-help/how-to
-- kplex/ontology
-- kplex/relationships
+  - kplex-help/how-to
+  - kplex/ontology
+  - kplex/relationships
 Guide:
-- '[[Build and edit]]'
+  - "[[Build and edit]]"
 Related:
-- '[[Ontology and relationship fields]]'
-- '[[Create a relationship]]'
-- '[[Actions and shortcuts]]'
+  - "[[Ontology and relationship fields]]"
+  - "[[Create a relationship]]"
+  - "[[Actions and shortcuts]]"
+kplex-id: ac9bcee9-0850-41cb-a182-fa9166eda88d
 ---
 # Ontology autocomplete
 

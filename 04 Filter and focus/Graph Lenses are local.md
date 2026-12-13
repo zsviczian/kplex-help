@@ -1,16 +1,17 @@
 ---
 aliases:
-  - "Graph Lenses are local"
+  - Graph Lenses are local
 tags:
-  - "kplex-help/caution"
-  - "kplex/filtering"
-  - "kplex/limits"
+  - kplex-help/caution
+  - kplex/filtering
+  - kplex/limits
 Friend:
   - "[[What K-Plex is not]]"
 Previous:
   - "[[Graph Lenses]]"
 Next:
   - "[[Keep layout vs Reflow]]"
+kplex-id: 8ebdf5d3-553e-42b1-ad51-2520fbd9730d
 ---
 # Graph Lenses are local
 

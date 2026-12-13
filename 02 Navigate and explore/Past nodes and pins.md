@@ -1,18 +1,19 @@
 ---
 aliases:
-- Past nodes and pins
+  - Past nodes and pins
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Friend:
-- '[[K-Plex Help]]'
-- '[[Footprints and breadcrumbs]]'
+  - "[[K-Plex Help]]"
+  - "[[Footprints and breadcrumbs]]"
 Previous:
-- '[[Vault Search vs Find in this Plex]]'
+  - "[[Vault Search vs Find in this Plex]]"
 Next:
-- '[[Editor node and web pages]]'
+  - "[[Editor node and web pages]]"
 Related:
   - https://www.youtube.com/watch?v=ii15UwpsvtU
+kplex-id: bbb29dd7-4b6e-4962-8437-fbad64bc615e
 ---
 # Past nodes and pins
 

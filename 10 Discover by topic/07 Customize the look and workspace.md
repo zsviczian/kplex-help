@@ -1,27 +1,28 @@
 ---
 aliases:
-- Customize the look and workspace
+  - Customize the look and workspace
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/styling
-- kplex/workspace
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/styling
+  - kplex/workspace
 Explains:
-- '[[Node styles from help tags]]'
-- '[[Layout density and typography]]'
-- '[[Visibility and connector styling]]'
-- '[[Images in nodes]]'
-- '[[Sidecar]]'
-- '[[Mobile and touch]]'
-- '[[Fullscreen and Zen mode]]'
-- '[[Actions and shortcuts]]'
-- "[[Remove one relationship source]]"
+  - "[[Node styles from help tags]]"
+  - "[[Layout density and typography]]"
+  - "[[Visibility and connector styling]]"
+  - "[[Images in nodes]]"
+  - "[[Sidecar]]"
+  - "[[Mobile and touch]]"
+  - "[[Fullscreen and Zen mode]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Remove one relationship source]]"
 Related:
-- '[[06 Reduce clutter and reveal detail]]'
-- '[[13 Present and concentrate]]'
-- '[[11 Work without the mouse]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[06 Reduce clutter and reveal detail]]"
+  - "[[13 Present and concentrate]]"
+  - "[[11 Work without the mouse]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 993b3f5d-f155-4f33-9814-83dd86412743
 ---
 # Customize the look and workspace
 

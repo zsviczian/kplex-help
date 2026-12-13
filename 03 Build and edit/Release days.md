@@ -1,16 +1,17 @@
 ---
 tags:
-- kplex-help/example
-- kplex/dates
+  - kplex-help/example
+  - kplex/dates
 Guide:
-- '[[Date properties and daily notes]]'
+  - "[[Date properties and daily notes]]"
 Friend:
-- '[[Release notes]]'
-- '[[Meeting notes and daily notes]]'
+  - "[[Release notes]]"
+  - "[[Meeting notes and daily notes]]"
 Child:
-- '[[Release days - September 2026]]'
-- '[[Release days - October 2026]]'
-- '[[Release days - November 2026]]'
+  - "[[Release days - September 2026]]"
+  - "[[Release days - October 2026]]"
+  - "[[Release days - November 2026]]"
+kplex-id: e6ab27a2-f24f-4f55-8de7-f8ee73e6227a
 ---
 # Follow a release through the journal
 

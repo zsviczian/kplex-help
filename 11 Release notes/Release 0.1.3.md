@@ -36,6 +36,7 @@ Related:
   - https://ko-fi.com/zsolt
   - https://www.youtube.com/watch?v=ii15UwpsvtU
 Note type: ReleaseNotes
+kplex-id: 7bdc0326-e80d-4a04-98d7-a440a0ac15d3
 ---
 # K-Plex 0.1.3 — release notes
 

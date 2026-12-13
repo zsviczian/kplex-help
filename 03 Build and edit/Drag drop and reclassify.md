@@ -1,22 +1,23 @@
 ---
 aliases:
-- Drag drop and reclassify
-- Move files and assign tags from the graph
+  - Drag drop and reclassify
+  - Move files and assign tags from the graph
 tags:
-- kplex-help/how-to
-- kplex/relationships
-- kplex/interaction
+  - kplex-help/how-to
+  - kplex/relationships
+  - kplex/interaction
 Friend:
-- '[[Past nodes and pins]]'
-- '[[Build a Map of Content]]'
-- '[[Garden your vault]]'
+  - "[[Past nodes and pins]]"
+  - "[[Build a Map of Content]]"
+  - "[[Garden your vault]]"
 Previous:
-- '[[Create notes and placeholders]]'
+  - "[[Create notes and placeholders]]"
 Next:
-- '[[Connection details and evidence]]'
+  - "[[Connection details and evidence]]"
 Related:
   - https://www.youtube.com/watch?v=oRUXDwe-x3Q
   - https://www.youtube.com/watch?v=O-7JHDj5d7Y
+kplex-id: 886775b5-094c-4a2f-bde2-893a3494b7de
 ---
 # Drag drop and reclassify
 

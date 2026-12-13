@@ -1,6 +1,6 @@
 ---
 aliases:
-  - "Excalidraw integration"
+  - Excalidraw integration
 tags:
   - kplex-help/reference
   - kplex/relationships
@@ -11,6 +11,7 @@ Friend:
 Previous:
   - "[[Unlink and delete]]"
 excalidraw-plugin: parsed
+kplex-id: 99769130-78b5-455f-90c9-4f0fabaab784
 ---
 # Excalidraw integration
 

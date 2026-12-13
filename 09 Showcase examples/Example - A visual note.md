@@ -1,16 +1,17 @@
 ---
 aliases:
-- A recognizable visual note
+  - A recognizable visual note
 tags:
-- kplex-help/example
-- kplex/images
-thumbnail: '[[Icon - Compass.svg]]'
+  - kplex-help/example
+  - kplex/images
+thumbnail: "[[Icon - Compass.svg]]"
 Guide:
-- '[[Images in nodes]]'
+  - "[[Images in nodes]]"
 Friend:
-- '[[Idea Compass]]'
-Workshop stage: "Shape"
+  - "[[Idea Compass]]"
+Workshop stage: Shape
 status: 🔴
+kplex-id: 7a535c6f-726f-4a06-a0ed-9535b44cd6b3
 ---
 # Recognize an idea by its picture
 

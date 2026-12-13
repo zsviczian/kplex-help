@@ -1,20 +1,21 @@
 ---
 Note type: Use case
 aliases:
-- Projects and decisions
-- Create a visual project dashboard with K-Plex
-- Know where a project stands and what to do next
+  - Projects and decisions
+  - Create a visual project dashboard with K-Plex
+  - Know where a project stands and what to do next
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/projects
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/projects
 Friend:
-- '[[Ontology and relationship fields]]'
-- '[[Graph Lenses]]'
+  - "[[Ontology and relationship fields]]"
+  - "[[Graph Lenses]]"
 Previous:
-- '[[Research and learning]]'
+  - "[[Research and learning]]"
 Next:
-- '[[Argument maps with Challengers]]'
+  - "[[Argument maps with Challengers]]"
+kplex-id: 7c33591d-e55d-4cf8-945c-7c3cd67b8fee
 ---
 # Projects and decisions
 

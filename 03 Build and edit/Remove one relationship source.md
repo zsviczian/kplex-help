@@ -1,19 +1,20 @@
 ---
 aliases:
-- Remove one relationship source
-- Remove one evidence source
+  - Remove one relationship source
+  - Remove one evidence source
 tags:
-- kplex-help/how-to
-- kplex/relationships
-- kplex/safety
+  - kplex-help/how-to
+  - kplex/relationships
+  - kplex/safety
 Guide:
-- "[[Build and edit]]"
+  - "[[Build and edit]]"
 Related:
-- "[[Connection details and evidence]]"
-- "[[Unlink and delete]]"
-- "[[Date properties and daily notes]]"
+  - "[[Connection details and evidence]]"
+  - "[[Unlink and delete]]"
+  - "[[Date properties and daily notes]]"
 Watch out:
-- "[[Relationship sources and inference]]"
+  - "[[Relationship sources and inference]]"
+kplex-id: 75fd7308-e44c-4c6c-87ab-1f05290c1d6c
 ---
 # Remove one relationship source
 

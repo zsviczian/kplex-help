@@ -1,19 +1,20 @@
 ---
 aliases:
-- "Quick Filter"
+  - Quick Filter
 tags:
-- "kplex-help/how-to"
-- "kplex/filtering"
+  - kplex-help/how-to
+  - kplex/filtering
 Friend:
-- "[[Vault Search vs Find in this Plex]]"
-- '[[Visibility and connector styling]]'
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[Visibility and connector styling]]"
 Next:
-- "[[Graph Lenses]]"
+  - "[[Graph Lenses]]"
 Watch out:
-- '[[Graph Lenses are local]]'
-Note type: "Guide"
-learningMode: "practice"
-sessionSize: "short"
+  - "[[Graph Lenses are local]]"
+Note type: Guide
+learningMode: practice
+sessionSize: short
+kplex-id: c80ad3d7-2d36-4d8f-8258-2c34495f3f2d
 ---
 # Quick Filter
 

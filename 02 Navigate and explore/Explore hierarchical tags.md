@@ -1,14 +1,15 @@
 ---
 aliases:
-- Explore hierarchical tags
+  - Explore hierarchical tags
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Guide:
-- '[[Tags and folders]]'
+  - "[[Tags and folders]]"
 Friend:
-- '[[Garden your vault]]'
-- '[[Node styles from help tags]]'
+  - "[[Garden your vault]]"
+  - "[[Node styles from help tags]]"
+kplex-id: 74d8524f-1edb-4019-a5c8-89c136ce713b
 ---
 # Explore hierarchical tags
 

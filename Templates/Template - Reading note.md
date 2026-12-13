@@ -1,7 +1,8 @@
 ---
 tags:
-- kplex-help/example
-- kplex/research
+  - kplex-help/example
+  - kplex/research
+kplex-id: 6a750eb5-5a85-4eb4-bc7f-75b48c3fbfbd
 ---
 # Reading note
 

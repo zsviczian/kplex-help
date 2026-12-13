@@ -1,25 +1,26 @@
 ---
 aliases:
-- On demand vs Eager
-- Device-specific indexing
-- Prepare the index before opening K-Plex
+  - On demand vs Eager
+  - Device-specific indexing
+  - Prepare the index before opening K-Plex
 tags:
-- kplex-help/reference
-- kplex/indexing
-- kplex/performance
+  - kplex-help/reference
+  - kplex/indexing
+  - kplex/performance
 Guide:
-- '[[Indexing and troubleshooting]]'
+  - "[[Indexing and troubleshooting]]"
 Related:
-- '[[Screenshot - Background indexing effort.png]]'
-- '[[Large vault behavior]]'
+  - "[[Screenshot - Background indexing effort.png]]"
+  - "[[Large vault behavior]]"
 Previous:
-- '[[How indexing works]]'
+  - "[[How indexing works]]"
 Next:
-- '[[Web link indexing]]'
+  - "[[Web link indexing]]"
 Friend:
-- '[[Mobile and touch]]'
+  - "[[Mobile and touch]]"
 Watch out:
-- '[[Understanding index status]]'
+  - "[[Understanding index status]]"
+kplex-id: 6939a407-fd21-4e0a-a6ac-4ff9c73b24cd
 ---
 # On demand vs Eager
 

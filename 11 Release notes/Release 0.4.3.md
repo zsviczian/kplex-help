@@ -1,26 +1,27 @@
 ---
 aliases:
-- K-Plex 0.4.3 release notes
+  - K-Plex 0.4.3 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.4.2]]'
+  - "[[Release 0.4.2]]"
 Next:
-- '[[Release 0.4.4]]'
+  - "[[Release 0.4.4]]"
 Explains:
-- '[[Date properties and daily notes]]'
-- '[[Past nodes and pins]]'
-- '[[Create notes and placeholders]]'
-- '[[How indexing works]]'
-- '[[Understanding index status]]'
-- '[[Rebuild purge and diagnostics]]'
-- '[[Navigating the Plex]]'
+  - "[[Date properties and daily notes]]"
+  - "[[Past nodes and pins]]"
+  - "[[Create notes and placeholders]]"
+  - "[[How indexing works]]"
+  - "[[Understanding index status]]"
+  - "[[Rebuild purge and diagnostics]]"
+  - "[[Navigating the Plex]]"
 Related:
-- https://github.com/zsviczian/kplex/releases/tag/0.4.3
-- https://github.com/zsviczian/kplex/compare/0.4.2...0.4.3
+  - https://github.com/zsviczian/kplex/releases/tag/0.4.3
+  - https://github.com/zsviczian/kplex/compare/0.4.2...0.4.3
+kplex-id: 1f382396-a6c3-4eb1-9ae3-cd74da8ce523
 ---
 # K-Plex 0.4.3 — Daily notes and a steadier map
 

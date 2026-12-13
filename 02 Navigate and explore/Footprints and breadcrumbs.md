@@ -1,22 +1,23 @@
 ---
 aliases:
-- Breadcrumbs
-- Footprints
-- Session breadcrumbs
-- Complete visit trail
+  - Breadcrumbs
+  - Footprints
+  - Session breadcrumbs
+  - Complete visit trail
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Guide:
-- '[[Navigate and explore]]'
+  - "[[Navigate and explore]]"
 Friend:
-- '[[Past nodes and pins]]'
-- '[[Note-tab synchronization]]'
-- '[[Rediscover and remember your notes]]'
+  - "[[Past nodes and pins]]"
+  - "[[Note-tab synchronization]]"
+  - "[[Rediscover and remember your notes]]"
 Watch out:
-- '[[Past nodes and pins]]'
+  - "[[Past nodes and pins]]"
 Related:
   - https://www.youtube.com/watch?v=oRUXDwe-x3Q
+kplex-id: c041b3eb-c269-465c-8409-42074e97642d
 ---
 # Footprints and breadcrumbs
 

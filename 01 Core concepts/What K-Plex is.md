@@ -1,18 +1,19 @@
 ---
 aliases:
-  - "What K-Plex is"
+  - What K-Plex is
 tags:
-  - "kplex-help/concept"
-  - "kplex/concepts"
+  - kplex-help/concept
+  - kplex/concepts
 Related:
-  - "https://obsidian.md"
+  - https://obsidian.md
 Challenger:
   - "[[What K-Plex is not]]"
 Next:
   - "[[The spatial relationship model]]"
-Note type: "Concept"
-learningMode: "read"
-sessionSize: "short"
+Note type: Concept
+learningMode: read
+sessionSize: short
+kplex-id: b4a5a9cf-518d-496b-a450-6a183b00e425
 ---
 # What K-Plex is
 

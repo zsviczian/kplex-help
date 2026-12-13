@@ -1,8 +1,9 @@
 ---
 tags:
-- kplex-help/example
-- kplex/projects
+  - kplex-help/example
+  - kplex/projects
 Workshop stage: Collect
+kplex-id: d0a11cee-e857-43dd-932a-e30f055d73ab
 ---
 # Workshop plan
 

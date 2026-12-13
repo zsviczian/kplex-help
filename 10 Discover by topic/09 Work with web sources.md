@@ -1,22 +1,23 @@
 ---
 aliases:
-- Work with web sources
+  - Work with web sources
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/web
-- kplex/research
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/web
+  - kplex/research
 Explains:
-- '[[Node types]]'
-- '[[Editor node and web pages]]'
-- '[[Create a relationship]]'
-- '[[Web link indexing]]'
-- '[[Vault Search vs Find in this Plex]]'
-- '[[Understanding index status]]'
+  - "[[Node types]]"
+  - "[[Editor node and web pages]]"
+  - "[[Create a relationship]]"
+  - "[[Web link indexing]]"
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[Understanding index status]]"
 Related:
-- '[[04 Research and challenge ideas]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[04 Research and challenge ideas]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 1a0ba4f7-2711-4d07-817f-29df4a96b819
 ---
 # Work with web sources
 

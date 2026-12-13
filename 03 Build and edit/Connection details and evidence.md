@@ -1,24 +1,25 @@
 ---
 aliases:
-- Connection details and evidence
+  - Connection details and evidence
 tags:
-- kplex-help/reference
-- kplex/relationships
-- kplex/evidence
+  - kplex-help/reference
+  - kplex/relationships
+  - kplex/evidence
 Friend:
-- '[[Relationship sources and inference]]'
-- '[[Graph Lenses]]'
-- '[[Release 0.4.4]]'
-- '[[Release days]]'
+  - "[[Relationship sources and inference]]"
+  - "[[Graph Lenses]]"
+  - "[[Release 0.4.4]]"
+  - "[[Release days]]"
 Previous:
-- '[[Drag drop and reclassify]]'
+  - "[[Drag drop and reclassify]]"
 Next:
-- '[[Unlink and delete]]'
+  - "[[Unlink and delete]]"
 Related:
-- "[[Remove one relationship source]]"
+  - "[[Remove one relationship source]]"
   - https://www.youtube.com/watch?v=H57KlM7wq1w
-learningMode: "read"
-sessionSize: "short"
+learningMode: read
+sessionSize: short
+kplex-id: 2dc2dd89-8812-42e0-9c68-2044683385a8
 ---
 # Connection details and evidence
 

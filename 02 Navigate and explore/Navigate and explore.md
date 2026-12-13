@@ -1,31 +1,32 @@
 ---
 aliases:
-- Navigate and explore
+  - Navigate and explore
 tags:
-- kplex-help/section
-- kplex/navigation
+  - kplex-help/section
+  - kplex/navigation
 Child:
-- '[[Navigating the Plex]]'
-- '[[Vault Search vs Find in this Plex]]'
-- '[[Past nodes and pins]]'
-- '[[Footprints and breadcrumbs]]'
-- '[[Editor node and web pages]]'
-- '[[Mobile and touch]]'
-- '[[Keyboard navigation]]'
-- '[[Type to select visible nodes]]'
-- '[[K-Plex command palette]]'
-- '[[Keyboard shortcuts reference]]'
-- '[[Wander]]'
+  - "[[Navigating the Plex]]"
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[Past nodes and pins]]"
+  - "[[Footprints and breadcrumbs]]"
+  - "[[Editor node and web pages]]"
+  - "[[Mobile and touch]]"
+  - "[[Keyboard navigation]]"
+  - "[[Type to select visible nodes]]"
+  - "[[K-Plex command palette]]"
+  - "[[Keyboard shortcuts reference]]"
+  - "[[Wander]]"
 Friend:
-- '[[The spatial relationship model]]'
-- '[[Use cases]]'
+  - "[[The spatial relationship model]]"
+  - "[[Use cases]]"
 Related:
-- '[[02 Find and navigate knowledge]]'
-- '[[11 Work without the mouse]]'
-- '[[Build a Map of Content]]'
-- '[[Rediscover and remember your notes]]'
-- '[[Drag drop and reclassify]]'
-- '[[Note-tab synchronization]]'
+  - "[[02 Find and navigate knowledge]]"
+  - "[[11 Work without the mouse]]"
+  - "[[Build a Map of Content]]"
+  - "[[Rediscover and remember your notes]]"
+  - "[[Drag drop and reclassify]]"
+  - "[[Note-tab synchronization]]"
+kplex-id: 2e81cc79-3a16-4660-8662-2676b85df17f
 ---
 # Navigate and explore
 

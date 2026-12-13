@@ -1,18 +1,19 @@
 ---
 aliases:
-- Note-tab synchronization
+  - Note-tab synchronization
 tags:
-- kplex-help/reference
-- kplex/workspace
-- kplex/navigation
+  - kplex-help/reference
+  - kplex/workspace
+  - kplex/navigation
 Friend:
-- '[[Past nodes and pins]]'
-- '[[Footprints and breadcrumbs]]'
-- '[[Research and learning]]'
+  - "[[Past nodes and pins]]"
+  - "[[Footprints and breadcrumbs]]"
+  - "[[Research and learning]]"
 Previous:
-- '[[Sidecar]]'
+  - "[[Sidecar]]"
 Next:
-- '[[Visibility and connector styling]]'
+  - "[[Visibility and connector styling]]"
+kplex-id: e1c5db4b-20af-44f9-a9fb-89e87efb4fa7
 ---
 # Note-tab synchronization
 

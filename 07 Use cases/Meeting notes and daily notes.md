@@ -1,22 +1,23 @@
 ---
 Note type: Use case
 aliases:
-- Reconstruct what happened and why
-- Explore your knowledge through dates and daily notes
+  - Reconstruct what happened and why
+  - Explore your knowledge through dates and daily notes
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/dates
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/dates
 Guide:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Child:
-- '[[Example - Date and a daily note]]'
+  - "[[Example - Date and a daily note]]"
 Related:
-- '[[Date properties and daily notes]]'
-- '[[Sequential workflows]]'
-- '[[Projects and decisions]]'
+  - "[[Date properties and daily notes]]"
+  - "[[Sequential workflows]]"
+  - "[[Projects and decisions]]"
 Friend:
-- '[[Release days]]'
+  - "[[Release days]]"
+kplex-id: 272ce843-884f-489f-8018-7d6378ee6327
 ---
 # Meeting notes and daily notes
 

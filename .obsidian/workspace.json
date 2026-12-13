@@ -4,12 +4,12 @@
     "type": "split",
     "children": [
       {
-        "id": "6ad9b265c7d9e229",
+        "id": "9fd45dc9ae3200ed",
         "type": "tabs",
-        "dimension": 77.63347763347764,
+        "dimension": 65.03968253968254,
         "children": [
           {
-            "id": "f96c6c66434b3021",
+            "id": "05c10fd6b984dd3e",
             "type": "leaf",
             "state": {
               "type": "k-plex-react-view",
@@ -20,45 +20,19 @@
                 },
                 "plexSession": {
                   "version": 1,
-                  "ownerId": "f96c6c66434b3021",
+                  "ownerId": "05c10fd6b984dd3e",
                   "centerPath": "Start Here.md",
-                  "targetId": "f396e0b44d530569",
+                  "targetId": "68cf2af54f21ddb8",
                   "plexView": {
                     "version": 1,
                     "id": "classic",
-                    "states": {
-                      "mindmap": {
-                        "version": 1,
-                        "scope": "09 Showcase examples/Example - Wu Xing perspectives.md",
-                        "initialGenerations": 1,
-                        "expanded": [
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"04 Filter and focus/Facets layouts and classification.md\"]",
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - Workshop materials.md\",\"09 Showcase examples/Example - A visual note.md\"]",
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - Workshop materials.md\"]"
-                        ],
-                        "collapsed": [],
-                        "sides": {
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - A note with sections.md\"]": 1,
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - A visual note.md\"]": -1,
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - Research question.md\"]": 1,
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - Workshop materials.md\"]": -1,
-                          "[\"09 Showcase examples/Example - Wu Xing perspectives.md\",\"09 Showcase examples/Example - Workshop review.md\"]": 1
-                        }
-                      },
-                      "wuxing": {
-                        "version": 1,
-                        "preset": "wuxing"
-                      }
-                    },
-                    "areaHeights": {
-                      "mindmap": {
-                        "parentHeight": 261
-                      }
-                    },
-                    "roots": {
-                      "mindmap": "09 Showcase examples/Example - Wu Xing perspectives.md"
-                    },
+                    "states": {},
+                    "areaHeights": {},
+                    "roots": {},
                     "editors": null
+                  },
+                  "elastic": {
+                    "path": "K-Plex Canvases/Workshop planning map.canvas"
                   },
                   "documentSyncMode": "pinned",
                   "sidecarOpen": true,
@@ -75,19 +49,20 @@
         ]
       },
       {
-        "id": "d63174655b2e2368",
+        "id": "14db786211837831",
         "type": "tabs",
-        "dimension": 22.366522366522368,
+        "dimension": 34.960317460317455,
         "children": [
           {
-            "id": "f396e0b44d530569",
+            "id": "68cf2af54f21ddb8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
                 "file": "Start Here.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "propertiesDisplay": null
               },
               "icon": "lucide-file",
               "title": "Start Here"
@@ -155,7 +130,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 430.04296875,
+    "width": 456.8333435058594,
     "collapsed": true
   },
   "right": {
@@ -260,7 +235,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "11 Release notes/Release 0.3.1.md"
+                "file": "Start Here.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -271,7 +246,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 705.5,
+    "width": 435.833251953125,
     "collapsed": true
   },
   "left-ribbon": {
@@ -287,51 +262,56 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "f96c6c66434b3021",
+  "active": "05c10fd6b984dd3e",
   "lastOpenFiles": [
-    "11 Release notes/Release 0.4.5.md",
+    "Calendar",
+    "11 Release notes/Release 0.5.0.md",
+    "skill.md",
+    "K-Plex Canvases/demo.canvas",
+    "K-Plex Canvases/Workshop planning map.canvas",
     "Start Here.md",
-    "Assets/Screenshot - Background indexing effort.png",
-    "Assets/Pasted image 20261120085042.png",
+    "02 Navigate and explore/Exploration Canvas.md",
+    "Assets/Screenshot - Published Exploration Canvas.png",
+    "Assets/Screenshot - Exploration Canvas editing lock.png",
+    "Assets/Screenshot - Exploration Canvas research notebook.png",
+    "08 About/K-Plex Web runtime package.md",
+    "08 About/K-Plex Web.md",
+    "K-Plex Canvases/Archived test canvas.canvas",
+    "K-Plex Canvases",
+    "10 Discover by topic/09 Work with web sources.md",
+    "Excalidraw/Drawing 2026-12-06 18.10.20.md",
+    "Excalidraw/Fonts/WilliamSlash-Gjlg.otf",
+    "Excalidraw/Fonts/Google Fonts/Nova Mono/manifest.json",
+    "Excalidraw/Fonts/Google Fonts/Nova Mono/062481de36d84836d2aaf450896e7e6f443536101bdb842eca3ae8ca0ad73dd7.woff2",
+    "Excalidraw/Fonts/Google Fonts/Nova Mono/61f2fa0dfcda64463caadfa0b95f5967e5fae4c69f7f42c36b46e95d21502850.woff2",
+    "Excalidraw/Fonts/Google Fonts/Nova Mono/3bf07819f87b63a883909aca7fc368b4e6b4aa8e1202a0325977a21844a9a6d3.woff2",
+    "Excalidraw/Fonts/Google Fonts/Nova Mono",
+    "Excalidraw/Fonts/Google Fonts/catalog.json",
+    "Excalidraw/Fonts/Google Fonts/Gowun Dodum/manifest.json",
+    "Excalidraw/Fonts/Google Fonts/Gowun Dodum/7c677f41fbbb9be189e6f1081c1a8a236cb41a87fb7c48b16743d8e1d2e67562.woff2",
+    "07 Use cases/Build a Map of Content.md",
+    "00 Start Here/YouTube Playlist.md",
+    "11 Release notes/Release 0.1.3.md",
+    "README.md",
+    "Assets/Screenshot - Publish step 5 - Export publication.png",
+    "Assets/Screenshot - Publish step 4 - Set up the reader.png",
+    "Assets/Screenshot - Publish step 3 - Review publication.png",
+    "Assets/Screenshot - Publish step 2 - Choose shared content.png",
+    "Assets/Screenshot - Publish step 1 - Select notes.png",
+    "Assets/Screenshot - Publish command palette.png",
+    "Assets/Screenshot - Publish canvas menu.png",
+    "09 Showcase examples/Publish demo/Repair cafe arrival map.md",
+    "09 Showcase examples/Publish demo/Repair cafe field guide.md",
+    "test page.md",
+    "03 Build and edit/Excalidraw integration.md",
+    "09 Showcase examples/Publish demo/Repair cafe handoff card.md",
+    "09 Showcase examples/Publish demo/Repair cafe supply board.md",
+    "09 Showcase examples/Publish demo/Repair cafe safety checklist.md",
+    "03 Build and edit/Publish a collection of notes.md",
+    "09 Showcase examples/Publish demo/Repair cafe organizer notes.md",
+    "11 Release notes/Release 0.4.5.md",
     "09 Showcase examples/Example - Start from a Markdown template.md",
     "Templates/Template - Workshop plan.md",
-    "Templates/Template - Reading note.md",
-    "Templates",
-    "11 Release notes/Release 0.4.4.md",
-    "11 Release notes/Release 0.4.3.md",
-    "04 Filter and focus/Keep layout vs Reflow.md",
-    "06 Indexing and troubleshooting/Troubleshooting checklist.md",
-    "11 Release notes/Releases 0.4.md",
-    "11 Release notes/Release 0.4.2.md",
-    "11 Release notes/Release 0.4.1.md",
-    "12 Automation/Use K-Plex through Obsidian CLI.md",
-    "skill.md",
-    "11 Release notes/Release 0.3.0.md",
-    "11 Release notes/Release 0.4.0.md",
-    "11 Release notes/Release 0.3.1.md",
-    "Assets/Image - select canvas view.png",
-    "04 Filter and focus/Facets.md",
-    "Assets/Image - View Facets.png",
-    "01 Core concepts/Canvas views.md",
-    "09 Showcase examples/Example - A note with sections.md",
-    "09 Showcase examples/Example - A visual note.md",
-    "README.md",
-    "11 Release notes/Release 0.2.0.md",
-    "04 Filter and focus/Expand a note into sections.md",
-    "06 Indexing and troubleshooting/On demand vs Eager.md",
-    "Assets/Screenshot - Footprints trail.png",
-    "Assets/Screenshot - Section outline.png",
-    "Assets/Screenshot - Named themes.png",
-    "Assets/Screenshot - Device indexing.png",
-    "Assets/Screenshot - Ontology documents.png",
-    "Excalidraw",
-    "Assets",
-    "02 Navigate and explore",
-    "01 Core concepts",
-    "00 Start Here",
-    "09 Showcase examples",
-    "08 About",
-    "07 Use cases",
-    "06 Indexing and troubleshooting"
+    "Templates/Template - Reading note.md"
   ]
 }

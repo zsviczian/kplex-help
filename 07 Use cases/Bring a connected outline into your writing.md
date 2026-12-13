@@ -1,19 +1,20 @@
 ---
 Note type: Use case
 aliases:
-- Write from a connected outline
+  - Write from a connected outline
 tags:
-- kplex-help/example
-- kplex/use-cases
+  - kplex-help/example
+  - kplex/use-cases
 Parent:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Explains:
-- '[[Export and share a canvas]]'
-- '[[Automation and scripting]]'
+  - "[[Export and share a canvas]]"
+  - "[[Automation and scripting]]"
 Friend:
-- '[[Research and learning]]'
-- '[[Mind Map]]'
-- '[[Example - Workshop plan]]'
+  - "[[Research and learning]]"
+  - "[[Mind Map]]"
+  - "[[Example - Workshop plan]]"
+kplex-id: 6123a1c1-a326-4a59-99b4-54a92c8577bc
 ---
 # Bring a connected outline into your writing
 

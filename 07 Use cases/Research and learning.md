@@ -1,21 +1,22 @@
 ---
 Note type: Use case
 aliases:
-- Research and learning
-- Research and write with a Zettelkasten
-- Turn research into an article
+  - Research and learning
+  - Research and write with a Zettelkasten
+  - Turn research into an article
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/research
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/research
 Friend:
-- '[[Argument maps with Challengers]]'
-- '[[Graph Lenses]]'
-- '[[Build a Map of Content]]'
+  - "[[Argument maps with Challengers]]"
+  - "[[Graph Lenses]]"
+  - "[[Build a Map of Content]]"
 Next:
-- '[[Projects and decisions]]'
-learningMode: "read"
-sessionSize: "longer"
+  - "[[Projects and decisions]]"
+learningMode: read
+sessionSize: longer
+kplex-id: 5a7c5935-023c-43b3-8218-f6968b3a4ffe
 ---
 # Research and learning
 

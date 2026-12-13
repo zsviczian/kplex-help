@@ -1,21 +1,22 @@
 ---
 Note type: Use case
 aliases:
-- Argument maps with Challengers
-- Challenge assumptions with the Idea Compass
-- Challenge an assumption before acting
+  - Argument maps with Challengers
+  - Challenge assumptions with the Idea Compass
+  - Challenge an assumption before acting
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/argument
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/argument
 Friend:
-- '[[Relationship roles]]'
-- '[[Idea Compass]]'
-- '[[Visibility and connector styling]]'
+  - "[[Relationship roles]]"
+  - "[[Idea Compass]]"
+  - "[[Visibility and connector styling]]"
 Previous:
-- '[[Projects and decisions]]'
+  - "[[Projects and decisions]]"
 Next:
-- '[[Sequential workflows]]'
+  - "[[Sequential workflows]]"
+kplex-id: 9bad7099-f9ec-4411-a78c-e91dfb691122
 ---
 # Argument maps with Challengers
 

@@ -1,22 +1,23 @@
 ---
 tags:
-- "kplex-help/example"
-- "kplex/facets"
+  - kplex-help/example
+  - kplex/facets
 Guide:
-- "[[Facets demonstrations]]"
+  - "[[Facets demonstrations]]"
 Child:
-- "[[Example - Workshop materials]]"
-- "[[Example - Research question]]"
-- "[[Example - A visual note]]"
-- "[[Example - A note with sections]]"
-- "[[Example - Workshop review]]"
-- "[[Develop visual ideas]]"
+  - "[[Example - Workshop materials]]"
+  - "[[Example - Research question]]"
+  - "[[Example - A visual note]]"
+  - "[[Example - A note with sections]]"
+  - "[[Example - Workshop review]]"
+  - "[[Develop visual ideas]]"
 Friend:
-- "[[Facets]]"
-Note type: "Guide"
-Workshop stage: "Shape"
+  - "[[Facets]]"
+Note type: Guide
+Workshop stage: Shape
 Related:
-- "[[Screenshot - Facets workshop stage.png]]"
+  - "[[Screenshot - Facets workshop stage.png]]"
+kplex-id: 470b6cfd-196f-4cbb-95ec-1918d0509e23
 ---
 # Where does the workshop material stand?
 

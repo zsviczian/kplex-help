@@ -1,24 +1,25 @@
 ---
 aliases:
-- Research and challenge ideas
+  - Research and challenge ideas
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/research
-- kplex/use-cases
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/research
+  - kplex/use-cases
 Explains:
-- '[[Research and learning]]'
-- '[[Example - Research question]]'
-- '[[Argument maps with Challengers]]'
-- '[[Relationship sources and inference]]'
-- '[[Graph Lenses]]'
-- '[[K-Plex command palette]]'
-- "[[Remove one relationship source]]"
+  - "[[Research and learning]]"
+  - "[[Example - Research question]]"
+  - "[[Argument maps with Challengers]]"
+  - "[[Relationship sources and inference]]"
+  - "[[Graph Lenses]]"
+  - "[[K-Plex command palette]]"
+  - "[[Remove one relationship source]]"
 Related:
-- '[[03 Model and edit relationships]]'
-- '[[11 Work without the mouse]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[03 Model and edit relationships]]"
+  - "[[11 Work without the mouse]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 5dc38716-8d4c-4859-8c4f-9ee8e61cc7de
 ---
 # Research and challenge ideas
 

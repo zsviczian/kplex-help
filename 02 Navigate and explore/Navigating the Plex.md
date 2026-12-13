@@ -1,16 +1,17 @@
 ---
 aliases:
-- Navigating the canvas
-- Navigating the Plex
+  - Navigating the canvas
+  - Navigating the Plex
 tags:
-- kplex-help/how-to
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/navigation
 Friend:
-- '[[The spatial relationship model]]'
+  - "[[The spatial relationship model]]"
 Related:
-- https://www.youtube.com/watch?v=XIq8uf8OaNI
+  - https://www.youtube.com/watch?v=XIq8uf8OaNI
 Next:
-- '[[Vault Search vs Find in this Plex]]'
+  - "[[Vault Search vs Find in this Plex]]"
+kplex-id: 972d00fd-0e26-454f-8658-46f99d05a720
 ---
 # Navigating the canvas
 

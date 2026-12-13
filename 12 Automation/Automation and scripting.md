@@ -1,23 +1,24 @@
 ---
 aliases:
-- kplexAPI
-- K-Plex API
-- Scripting and AI assistants
+  - kplexAPI
+  - K-Plex API
+  - Scripting and AI assistants
 tags:
-- kplex-help/section
-- kplex/automation
+  - kplex-help/section
+  - kplex/automation
 Guide:
-- '[[Build and edit]]'
+  - "[[Build and edit]]"
 Child:
-- '[[K-Plex API examples]]'
-- '[[Use K-Plex through Obsidian CLI]]'
+  - "[[K-Plex API examples]]"
+  - "[[Use K-Plex through Obsidian CLI]]"
 Friend:
-- '[[Manage and clean up ontology]]'
-- '[[Export and share a canvas]]'
-- '[[Bring a connected outline into your writing]]'
+  - "[[Manage and clean up ontology]]"
+  - "[[Export and share a canvas]]"
+  - "[[Bring a connected outline into your writing]]"
 Related:
-- '[[skill]]'
-- https://github.com/zsviczian/kplex/blob/main/docs/PUBLIC_API.md
+  - "[[skill]]"
+  - https://github.com/zsviczian/kplex/blob/main/docs/PUBLIC_API.md
+kplex-id: b87f5b73-d1ba-488f-833a-dff04bbcaecf
 ---
 # Automation and scripting
 

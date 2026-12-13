@@ -1,21 +1,22 @@
 ---
 aliases:
-- Indexing and troubleshooting
+  - Indexing and troubleshooting
 tags:
-- kplex-help/section
-- kplex/indexing
+  - kplex-help/section
+  - kplex/indexing
 Child:
-- '[[How indexing works]]'
-- '[[On demand vs Eager]]'
-- '[[Web link indexing]]'
-- '[[Large vault behavior]]'
-- '[[Rebuild purge and diagnostics]]'
-- '[[Troubleshooting checklist]]'
-- '[[Understanding index status]]'
+  - "[[How indexing works]]"
+  - "[[On demand vs Eager]]"
+  - "[[Web link indexing]]"
+  - "[[Large vault behavior]]"
+  - "[[Rebuild purge and diagnostics]]"
+  - "[[Troubleshooting checklist]]"
+  - "[[Understanding index status]]"
 Friend:
-- '[[What K-Plex is not]]'
+  - "[[What K-Plex is not]]"
 Related:
-- '[[08 Indexing and problem solving]]'
+  - "[[08 Indexing and problem solving]]"
+kplex-id: b6b11ea3-ef3f-4690-92b5-4dcf0760c99e
 ---
 # Indexing and troubleshooting
 

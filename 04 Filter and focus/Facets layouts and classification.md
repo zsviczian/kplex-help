@@ -1,16 +1,17 @@
 ---
 tags:
-- "kplex-help/how-to"
-- "kplex/canvas"
+  - kplex-help/how-to
+  - kplex/canvas
 Guide:
-- "[[Facets]]"
+  - "[[Facets]]"
 Related:
-- "[[Screenshot - Facets read by topic.png]]"
-- "[[Screenshot - Facets learning route.png]]"
-- "[[Example - Read by topic]]"
-- "[[Example - Workbench questions]]"
-- "[[Graph Lenses]]"
+  - "[[Screenshot - Facets read by topic.png]]"
+  - "[[Screenshot - Facets learning route.png]]"
+  - "[[Example - Read by topic]]"
+  - "[[Example - Workbench questions]]"
+  - "[[Graph Lenses]]"
   - https://www.youtube.com/watch?v=oRUXDwe-x3Q
+kplex-id: 20547ed9-52c8-4cc7-8191-041207919327
 ---
 # Choose layouts and read classification
 

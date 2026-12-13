@@ -1,18 +1,19 @@
 ---
 aliases:
-- Group nodes by note type
-- Group children
-- Group related nodes
+  - Group nodes by note type
+  - Group children
+  - Group related nodes
 tags:
-- kplex-help/how-to
-- kplex/filtering
-- kplex/navigation
+  - kplex-help/how-to
+  - kplex/filtering
+  - kplex/navigation
 Guide:
-- '[[Filter and focus]]'
+  - "[[Filter and focus]]"
 Friend:
-- '[[Expanded relationship view]]'
-- '[[Quick Filter]]'
-- '[[Node styles from help tags]]'
+  - "[[Expanded relationship view]]"
+  - "[[Quick Filter]]"
+  - "[[Node styles from help tags]]"
+kplex-id: c94a86e2-6165-4c82-964f-41f48e0a33c8
 ---
 # Group nodes by note type
 

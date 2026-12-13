@@ -1,15 +1,16 @@
 ---
 aliases:
-  - "Expanded relationship view"
+  - Expanded relationship view
 tags:
-  - "kplex-help/reference"
-  - "kplex/filtering"
-  - "kplex/navigation"
+  - kplex-help/reference
+  - kplex/filtering
+  - kplex/navigation
 Friend:
   - "[[Navigating the Plex]]"
-  - '[[Group nodes by note type]]'
+  - "[[Group nodes by note type]]"
 Previous:
   - "[[Expand a note into sections]]"
+kplex-id: 4ee8138a-7da5-46f1-a89b-be3fe7674416
 ---
 # Expanded relationship view
 

@@ -1,20 +1,21 @@
 ---
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/workspace
-- kplex/navigation
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/workspace
+  - kplex/navigation
 Explains:
-- '[[Fullscreen and Zen mode]]'
-- '[[Layout density and typography]]'
-- '[[Sidecar]]'
-- '[[Keyboard navigation]]'
-- '[[Actions and shortcuts]]'
+  - "[[Fullscreen and Zen mode]]"
+  - "[[Layout density and typography]]"
+  - "[[Sidecar]]"
+  - "[[Keyboard navigation]]"
+  - "[[Actions and shortcuts]]"
 Related:
-- '[[07 Customize the look and workspace]]'
-- '[[11 Work without the mouse]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[07 Customize the look and workspace]]"
+  - "[[11 Work without the mouse]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: 65390c51-7271-472c-9a92-a0b65bd6551e
 ---
 # Present and concentrate
 

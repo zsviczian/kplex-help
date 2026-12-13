@@ -1,14 +1,15 @@
 ---
 aliases:
-  - "What K-Plex is not"
+  - What K-Plex is not
 tags:
-  - "kplex-help/caution"
-  - "kplex/concepts"
-  - "kplex/limits"
+  - kplex-help/caution
+  - kplex/concepts
+  - kplex/limits
 Friend:
   - "[[What K-Plex is]]"
   - "[[Graph Lenses are local]]"
   - "[[How indexing works]]"
+kplex-id: 8cb2451f-3304-48e9-ad19-72aa9bbe7a87
 ---
 # What K-Plex is not
 

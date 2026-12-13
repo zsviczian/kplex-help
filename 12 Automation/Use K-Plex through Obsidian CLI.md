@@ -1,18 +1,19 @@
 ---
 aliases:
-- K-Plex CLI
-- Codex and Claude access
+  - K-Plex CLI
+  - Codex and Claude access
 tags:
-- kplex-help/how-to
-- kplex/automation
+  - kplex-help/how-to
+  - kplex/automation
 Guide:
-- '[[Automation and scripting]]'
+  - "[[Automation and scripting]]"
 Friend:
-- '[[K-Plex API examples]]'
+  - "[[K-Plex API examples]]"
 Related:
-- https://github.com/zsviczian/kplex/blob/main/skills/kplex-obsidian-cli/SKILL.md
-- https://help.obsidian.md/cli
-- https://github.com/zsviczian/kplex/blob/main/docs/CLI.md
+  - https://github.com/zsviczian/kplex/blob/main/skills/kplex-obsidian-cli/SKILL.md
+  - https://help.obsidian.md/cli
+  - https://github.com/zsviczian/kplex/blob/main/docs/CLI.md
+kplex-id: 72f95f87-25d3-4b2b-98d8-7e5ac441e067
 ---
 # Use K-Plex through Obsidian CLI
 

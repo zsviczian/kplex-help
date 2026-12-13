@@ -1,18 +1,19 @@
 ---
 aliases:
-  - "Community GitHub and contributing"
+  - Community GitHub and contributing
 tags:
-  - "kplex-help/about"
-  - "kplex/about"
-  - "kplex/community"
+  - kplex-help/about
+  - kplex/about
+  - kplex/community
 Related:
-  - "https://github.com/zsviczian/kplex"
-  - "https://github.com/zsviczian/kplex/issues"
-  - "https://community.sketch-your-mind.com"
-  - "https://ko-fi.com/zsolt"
+  - https://github.com/zsviczian/kplex
+  - https://github.com/zsviczian/kplex/issues
+  - https://community.sketch-your-mind.com
+  - https://ko-fi.com/zsolt
   - "[[Sketch Your Mind book]]"
 Previous:
   - "[[Support K-Plex]]"
+kplex-id: ee72fcdc-b4e6-49f2-848b-c3ead38ed3e6
 ---
 # Community GitHub and contributing
 

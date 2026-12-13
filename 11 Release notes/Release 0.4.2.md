@@ -1,30 +1,31 @@
 ---
 aliases:
-- K-Plex 0.4.2 release notes
+  - K-Plex 0.4.2 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.4.1]]'
+  - "[[Release 0.4.1]]"
 Explains:
-- '[[Create notes and placeholders]]'
-- '[[Drag drop and reclassify]]'
-- '[[Connection details and evidence]]'
-- '[[Past nodes and pins]]'
-- '[[Define a Facets workflow]]'
-- '[[The spatial relationship model]]'
-- '[[Manage and clean up ontology]]'
-- '[[K-Plex API examples]]'
-- '[[Navigating the Plex]]'
-- '[[Sidecar]]'
-- '[[How indexing works]]'
+  - "[[Create notes and placeholders]]"
+  - "[[Drag drop and reclassify]]"
+  - "[[Connection details and evidence]]"
+  - "[[Past nodes and pins]]"
+  - "[[Define a Facets workflow]]"
+  - "[[The spatial relationship model]]"
+  - "[[Manage and clean up ontology]]"
+  - "[[K-Plex API examples]]"
+  - "[[Navigating the Plex]]"
+  - "[[Sidecar]]"
+  - "[[How indexing works]]"
 Related:
-- https://github.com/zsviczian/kplex/releases/tag/0.4.2
-- https://github.com/zsviczian/kplex/compare/0.4.1...0.4.2
+  - https://github.com/zsviczian/kplex/releases/tag/0.4.2
+  - https://github.com/zsviczian/kplex/compare/0.4.1...0.4.2
 Next:
-- '[[Release 0.4.3]]'
+  - "[[Release 0.4.3]]"
+kplex-id: 9c46a679-e699-4f17-8d3e-91268ff06359
 ---
 # K-Plex 0.4.2 — Create, organize and return to your work
 

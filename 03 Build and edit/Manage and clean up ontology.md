@@ -1,22 +1,23 @@
 ---
 aliases:
-- Manage ontology
-- Find documents using a relationship field
-- Clean up misspelled ontology
+  - Manage ontology
+  - Find documents using a relationship field
+  - Clean up misspelled ontology
 tags:
-- kplex-help/how-to
-- kplex/ontology
-- kplex/relationships
+  - kplex-help/how-to
+  - kplex/ontology
+  - kplex/relationships
 Guide:
-- '[[Build and edit]]'
+  - "[[Build and edit]]"
 Related:
-- '[[Ontology and relationship fields]]'
-- '[[Connection details and evidence]]'
-- '[[Garden your vault]]'
+  - "[[Ontology and relationship fields]]"
+  - "[[Connection details and evidence]]"
+  - "[[Garden your vault]]"
 Friend:
-- '[[Garden your vault]]'
+  - "[[Garden your vault]]"
 Watch out:
-- '[[Remove one relationship source]]'
+  - "[[Remove one relationship source]]"
+kplex-id: c06d9664-3c54-4b94-8552-bae79fee73d5
 ---
 # Manage and clean up ontology
 

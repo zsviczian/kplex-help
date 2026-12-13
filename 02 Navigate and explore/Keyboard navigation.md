@@ -1,18 +1,19 @@
 ---
 tags:
-- kplex-help/how-to
-- kplex/navigation
-- kplex/keyboard
+  - kplex-help/how-to
+  - kplex/navigation
+  - kplex/keyboard
 Guide:
-- '[[Navigate and explore]]'
+  - "[[Navigate and explore]]"
 Explains:
-- '[[Type to select visible nodes]]'
-- '[[Keyboard shortcuts reference]]'
+  - "[[Type to select visible nodes]]"
+  - "[[Keyboard shortcuts reference]]"
 Related:
-- "[[Screenshot - Canvas keyboard shortcuts.png]]"
-- '[[K-Plex command palette]]'
-- '[[Actions and shortcuts]]'
-- '[[Past nodes and pins]]'
+  - "[[Screenshot - Canvas keyboard shortcuts.png]]"
+  - "[[K-Plex command palette]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Past nodes and pins]]"
+kplex-id: a991ff79-4b56-4a1d-a369-535be1ccb268
 ---
 # Keyboard navigation
 

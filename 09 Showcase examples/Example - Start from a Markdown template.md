@@ -1,13 +1,14 @@
 ---
 tags:
-- kplex-help/example
-- kplex/projects
+  - kplex-help/example
+  - kplex/projects
 Guide:
-- '[[Create notes and placeholders]]'
+  - "[[Create notes and placeholders]]"
 Friend:
-- '[[Never start a project with a blank page]]'
-- '[[Template - Workshop plan]]'
-- '[[Template - Reading note]]'
+  - "[[Never start a project with a blank page]]"
+  - "[[Template - Workshop plan]]"
+  - "[[Template - Reading note]]"
+kplex-id: 71d9dda4-a1e5-4650-b8ab-7df75b4b3045
 ---
 # Start with a useful page, then connect it
 

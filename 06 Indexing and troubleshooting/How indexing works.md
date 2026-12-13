@@ -1,15 +1,16 @@
 ---
 aliases:
-- How indexing works
+  - How indexing works
 tags:
-- kplex-help/concept
-- kplex/indexing
-- kplex/performance
+  - kplex-help/concept
+  - kplex/indexing
+  - kplex/performance
 Friend:
-- '[[Relationship sources and inference]]'
-- '[[Rebuild purge and diagnostics]]'
+  - "[[Relationship sources and inference]]"
+  - "[[Rebuild purge and diagnostics]]"
 Next:
-- '[[On demand vs Eager]]'
+  - "[[On demand vs Eager]]"
+kplex-id: bfa503c6-22f0-4d11-be43-2ffe239352b4
 ---
 # How indexing works
 

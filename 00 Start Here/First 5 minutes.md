@@ -1,15 +1,16 @@
 ---
 aliases:
-- First 5 minutes
+  - First 5 minutes
 tags:
-- kplex-help/how-to
-- kplex/getting-started
+  - kplex-help/how-to
+  - kplex/getting-started
 Related:
-- '[[Navigating the Plex]]'
-- '[[Create a relationship]]'
-- https://www.youtube.com/watch?v=O-7JHDj5d7Y
+  - "[[Navigating the Plex]]"
+  - "[[Create a relationship]]"
+  - https://www.youtube.com/watch?v=O-7JHDj5d7Y
 Next:
-- '[[How to use this help vault]]'
+  - "[[How to use this help vault]]"
+kplex-id: 9c76e178-6ae8-4a80-ba89-852c5306b0f5
 ---
 # First 5 minutes
 

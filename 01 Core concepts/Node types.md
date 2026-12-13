@@ -1,17 +1,18 @@
 ---
 aliases:
-- "Node types"
+  - Node types
 tags:
-- "kplex-help/reference"
-- "kplex/concepts"
-- "kplex/nodes"
+  - kplex-help/reference
+  - kplex/concepts
+  - kplex/nodes
 Friend:
-- "[[Visibility and connector styling]]"
-- "[[Create notes and placeholders]]"
-- "[[Editor node and web pages]]"
-- '[[Tags and folders]]'
+  - "[[Visibility and connector styling]]"
+  - "[[Create notes and placeholders]]"
+  - "[[Editor node and web pages]]"
+  - "[[Tags and folders]]"
 Previous:
-- "[[Relationship sources and inference]]"
+  - "[[Relationship sources and inference]]"
+kplex-id: 0018117a-476e-459b-ba01-f5bb91fa3321
 ---
 # Node types
 

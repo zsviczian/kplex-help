@@ -16,6 +16,7 @@ Related:
   - https://github.com/zsviczian/kplex/pull/199
   - https://github.com/zsviczian/kplex/pull/200
 Note type: ReleaseNotes
+kplex-id: c851cd07-abf0-475c-8cf5-525bd5bed2c5
 ---
 # K-Plex 0.2.2 — A clearer map, easier styling
 

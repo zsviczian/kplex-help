@@ -1,19 +1,20 @@
 ---
 Note type: Use case
 aliases:
-- Sequential workflows
-- Follow project milestones and sequences
-- Follow a procedure without losing its context
+  - Sequential workflows
+  - Follow project milestones and sequences
+  - Follow a procedure without losing its context
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/sequences
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/sequences
 Friend:
-- '[[The spatial relationship model]]'
+  - "[[The spatial relationship model]]"
 Previous:
-- '[[Argument maps with Challengers]]'
+  - "[[Argument maps with Challengers]]"
 Next:
-- '[[Build a help system like this vault]]'
+  - "[[Build a help system like this vault]]"
+kplex-id: da31eb9b-563e-48e7-b6f7-641d3a6cafc2
 ---
 # Sequential workflows
 

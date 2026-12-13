@@ -1,16 +1,17 @@
 ---
 aliases:
-- Troubleshooting checklist
+  - Troubleshooting checklist
 tags:
-- kplex-help/caution
-- kplex/indexing
-- kplex/troubleshooting
+  - kplex-help/caution
+  - kplex/indexing
+  - kplex/troubleshooting
 Related:
-- '[[Connection details and evidence]]'
-- '[[Layout density and typography]]'
-- '[[Community GitHub and contributing]]'
+  - "[[Connection details and evidence]]"
+  - "[[Layout density and typography]]"
+  - "[[Community GitHub and contributing]]"
 Previous:
-- '[[Rebuild purge and diagnostics]]'
+  - "[[Rebuild purge and diagnostics]]"
+kplex-id: 01f5afc5-f42e-4d7b-bbbe-90c3ed4d4ab4
 ---
 # Troubleshooting checklist
 

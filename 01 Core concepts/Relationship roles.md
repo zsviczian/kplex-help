@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "Relationship roles"
+  - Relationship roles
 tags:
-  - "kplex-help/reference"
-  - "kplex/ontology"
-  - "kplex/concepts"
+  - kplex-help/reference
+  - kplex/ontology
+  - kplex/concepts
 Related:
   - "[[Relationship sources and inference]]"
   - "[[Connection details and evidence]]"
@@ -13,6 +13,7 @@ Previous:
   - "[[The spatial relationship model]]"
 Next:
   - "[[Ontology and relationship fields]]"
+kplex-id: be4d58d9-a4a5-4a3e-97e5-54a7084958eb
 ---
 # Relationship roles
 

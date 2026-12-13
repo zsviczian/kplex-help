@@ -1,24 +1,25 @@
 ---
 aliases:
-- Never Start a Project with a Blank Page
-- Start a project with the knowledge you already have
-- Reuse your notes when starting a project
+  - Never Start a Project with a Blank Page
+  - Start a project with the knowledge you already have
+  - Reuse your notes when starting a project
 Note type: Use case
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/projects
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/projects
 Parent:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Friend:
-- '[[Build a Map of Content]]'
-- '[[Projects and decisions]]'
+  - "[[Build a Map of Content]]"
+  - "[[Projects and decisions]]"
 Explains:
-- '[[Past nodes and pins]]'
-- '[[Wander]]'
-- '[[Create a relationship]]'
-- '[[Drag drop and reclassify]]'
-- '[[Note-tab synchronization]]'
+  - "[[Past nodes and pins]]"
+  - "[[Wander]]"
+  - "[[Create a relationship]]"
+  - "[[Drag drop and reclassify]]"
+  - "[[Note-tab synchronization]]"
+kplex-id: 8f59f0da-7ff0-4f10-8e86-e63f6611dd3f
 ---
 # Never start a project with a blank page
 

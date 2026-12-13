@@ -1,16 +1,17 @@
 ---
 aliases:
-  - "Unlink and delete"
+  - Unlink and delete
 tags:
-  - "kplex-help/caution"
-  - "kplex/relationships"
-  - "kplex/delete"
+  - kplex-help/caution
+  - kplex/relationships
+  - kplex/delete
 Friend:
   - "[[Troubleshooting checklist]]"
 Previous:
   - "[[Connection details and evidence]]"
 Next:
   - "[[Excalidraw integration]]"
+kplex-id: de5c6c3e-2806-43f6-ba87-9a26aeadcbf1
 ---
 # Unlink and delete
 

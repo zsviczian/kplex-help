@@ -1,10 +1,10 @@
 ---
 aliases:
-  - "Graph Lenses"
+  - Graph Lenses
 tags:
-  - "kplex-help/concept"
-  - "kplex/filtering"
-  - "kplex/lenses"
+  - kplex-help/concept
+  - kplex/filtering
+  - kplex/lenses
 Friend:
   - "[[Connection details and evidence]]"
 Watch out:
@@ -15,6 +15,7 @@ Next:
   - "[[Graph Lenses are local]]"
 Related:
   - https://www.youtube.com/watch?v=XIq8uf8OaNI
+kplex-id: a0f72cbd-c178-4165-8b4d-1f3eec146d16
 ---
 # Graph Lenses
 

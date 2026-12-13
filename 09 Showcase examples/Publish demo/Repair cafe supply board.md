@@ -20,17 +20,36 @@ Check spare screws, electrical tape, and cleaning cloths before the workshop sta
 - Electrical tape
 - Cleaning cloths
 
+%%
 # Excalidraw Data
 
 ## Text Elements
+SUPPLY BOARD ^BcWY2JX4
 
-SUPPLY BOARD ^stockTitle01
+Screws / Tape / Cloths ^oGaOg4ya
 
-Screws / Tape / Cloths ^stockList001
-
-%%
 ## Drawing
-```json
-{"type":"excalidraw","version":2,"source":"https://excalidraw.com","elements":[{"id":"stockFrame01","type":"rectangle","x":0,"y":0,"width":390,"height":145,"angle":0,"strokeColor":"#26334a","backgroundColor":"#fff2cc","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1136,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"index":"a0"},{"id":"stockTitle01","type":"text","x":22,"y":16,"width":168,"height":29,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1159,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":23,"fontFamily":1,"text":"SUPPLY BOARD","originalText":"SUPPLY BOARD","rawText":"SUPPLY BOARD","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a1"},{"id":"stockList001","type":"text","x":22,"y":66,"width":282,"height":26,"angle":0,"strokeColor":"#26334a","backgroundColor":"transparent","fillStyle":"solid","strokeWidth":2,"strokeStyle":"solid","roughness":1,"opacity":100,"groupIds":[],"frameId":null,"roundness":null,"seed":1105,"version":1,"versionNonce":0,"isDeleted":false,"boundElements":null,"updated":1,"link":null,"locked":false,"fontSize":21,"fontFamily":1,"text":"Screws / Tape / Cloths","originalText":"Screws / Tape / Cloths","rawText":"Screws / Tape / Cloths","textAlign":"left","verticalAlign":"top","containerId":null,"autoResize":true,"lineHeight":1.25,"index":"a2"}],"appState":{"theme":"light","viewBackgroundColor":"#ffffff","gridSize":null},"files":{}}
+```compressed-json
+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
 ```
 %%

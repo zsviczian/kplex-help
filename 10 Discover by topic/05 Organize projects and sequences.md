@@ -1,24 +1,25 @@
 ---
 aliases:
-- Organize projects and sequences
+  - Organize projects and sequences
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/projects
-- kplex/use-cases
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/projects
+  - kplex/use-cases
 Explains:
-- '[[Projects and decisions]]'
-- '[[Sequential workflows]]'
-- '[[The spatial relationship model]]'
-- '[[Create a relationship]]'
-- '[[Past nodes and pins]]'
-- '[[Meeting notes and daily notes]]'
-- '[[Date properties and daily notes]]'
+  - "[[Projects and decisions]]"
+  - "[[Sequential workflows]]"
+  - "[[The spatial relationship model]]"
+  - "[[Create a relationship]]"
+  - "[[Past nodes and pins]]"
+  - "[[Meeting notes and daily notes]]"
+  - "[[Date properties and daily notes]]"
 Related:
-- '[[07 Customize the look and workspace]]'
-- '[[12 Connect dates and daily notes]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[07 Customize the look and workspace]]"
+  - "[[12 Connect dates and daily notes]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: b9b8e284-f394-493f-bcca-fcd73346eff9
 ---
 # Organize projects and sequences
 

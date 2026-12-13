@@ -1,16 +1,17 @@
 ---
 aliases:
-- Layout density and typography
+  - Layout density and typography
 tags:
-- kplex/workspace
-- kplex-help/how-to
-- kplex/styling
-- kplex/layout
+  - kplex/workspace
+  - kplex-help/how-to
+  - kplex/styling
+  - kplex/layout
 Friend:
-- '[[Mobile and touch]]'
-- '[[Keep layout vs Reflow]]'
+  - "[[Mobile and touch]]"
+  - "[[Keep layout vs Reflow]]"
 Next:
-- '[[Node styles from help tags]]'
+  - "[[Node styles from help tags]]"
+kplex-id: 19b50f73-85cd-48f8-9f6b-76541328d27e
 ---
 # Layout density and typography
 

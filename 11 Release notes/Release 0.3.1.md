@@ -20,6 +20,7 @@ Related:
   - https://github.com/zsviczian/kplex/pull/234
   - https://github.com/zsviczian/kplex-help
 Note type: ReleaseNotes
+kplex-id: e37d4f9b-f333-4912-acc7-7fb9ed7462d6
 ---
 Create the relationship fields you need without leaving the connection you are working on. This update also keeps folder browsing and visible relationships more responsive during indexing, and lets you continue editing as you move through a Mind Map.
 
@@ -54,6 +55,6 @@ See [[Mind Map|Mind Map]] and [[Editor node and web pages|reading and writing in
 
 ## Learn more
 
-Explore the [K-Plex Help vault](https://github.com/zsviczian/kplex-help) for guides, screenshots and working examples.
+Explore the [K-Plex Help vault on GitHub](https://github.com/zsviczian/kplex-help) for guides, screenshots and working examples.
 
 Changes: [ontology creation](https://github.com/zsviczian/kplex/pull/228), [indexing and folder recovery](https://github.com/zsviczian/kplex/pull/230), and [index status and Mind Map editing](https://github.com/zsviczian/kplex/pull/234).

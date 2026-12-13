@@ -1,17 +1,18 @@
 ---
 tags:
-- kplex-help/section
+  - kplex-help/section
 Guide:
-- '[[K-Plex Help]]'
+  - "[[K-Plex Help]]"
 Child:
-- '[[First 5 minutes]]'
-- '[[How to use this help vault]]'
-- '[[Glossary]]'
-- '[[README]]'
+  - "[[First 5 minutes]]"
+  - "[[How to use this help vault]]"
+  - "[[Glossary]]"
+  - "[[README]]"
 Related:
-- '[[Use cases]]'
-- '[[Choose a topic]]'
-- https://www.youtube.com/watch?v=pQbv5jSaW9Q
+  - "[[Use cases]]"
+  - "[[Choose a topic]]"
+  - https://www.youtube.com/watch?v=pQbv5jSaW9Q
+kplex-id: e5ecf675-4c8c-4c07-a35d-22d041d03ba3
 ---
 # Get started
 

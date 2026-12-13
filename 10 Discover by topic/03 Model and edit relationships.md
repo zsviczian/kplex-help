@@ -1,27 +1,28 @@
 ---
 aliases:
-- Model and edit relationships
+  - Model and edit relationships
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/ontology
-- kplex/relationships
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/ontology
+  - kplex/relationships
 Explains:
-- '[[Ontology and relationship fields]]'
-- '[[Create a relationship]]'
-- '[[Create notes and placeholders]]'
-- '[[Drag drop and reclassify]]'
-- '[[Connection details and evidence]]'
-- '[[Unlink and delete]]'
-- '[[Date properties and daily notes]]'
-- '[[Ontology autocomplete]]'
-- '[[K-Plex command palette]]'
-- "[[Remove one relationship source]]"
+  - "[[Ontology and relationship fields]]"
+  - "[[Create a relationship]]"
+  - "[[Create notes and placeholders]]"
+  - "[[Drag drop and reclassify]]"
+  - "[[Connection details and evidence]]"
+  - "[[Unlink and delete]]"
+  - "[[Date properties and daily notes]]"
+  - "[[Ontology autocomplete]]"
+  - "[[K-Plex command palette]]"
+  - "[[Remove one relationship source]]"
 Related:
-- '[[04 Research and challenge ideas]]'
-- '[[12 Connect dates and daily notes]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[04 Research and challenge ideas]]"
+  - "[[12 Connect dates and daily notes]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: b92e50cd-382c-4df5-9ac4-be0bb99e5b7c
 ---
 # Model and edit relationships
 

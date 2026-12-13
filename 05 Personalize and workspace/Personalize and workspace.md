@@ -1,30 +1,31 @@
 ---
 aliases:
-- Personalize and workspace
+  - Personalize and workspace
 tags:
-- kplex-help/section
-- kplex/styling
-- kplex/workspace
+  - kplex-help/section
+  - kplex/styling
+  - kplex/workspace
 Child:
-- '[[Layout density and typography]]'
-- '[[Node styles from help tags]]'
-- '[[Images in nodes]]'
-- '[[Sidecar]]'
-- '[[Note-tab synchronization]]'
-- '[[Visibility and connector styling]]'
-- '[[Fullscreen and Zen mode]]'
-- '[[Actions and shortcuts]]'
-- '[[Colors and themes]]'
+  - "[[Layout density and typography]]"
+  - "[[Node styles from help tags]]"
+  - "[[Images in nodes]]"
+  - "[[Sidecar]]"
+  - "[[Note-tab synchronization]]"
+  - "[[Visibility and connector styling]]"
+  - "[[Fullscreen and Zen mode]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Colors and themes]]"
 Friend:
-- '[[Filter and focus]]'
-- '[[Recently added features]]'
+  - "[[Filter and focus]]"
+  - "[[Recently added features]]"
 Related:
-- "[[Canvas views]]"
-- '[[Projects and decisions]]'
-- '[[Develop visual ideas]]'
-- '[[07 Customize the look and workspace]]'
-- '[[13 Present and concentrate]]'
-- '[[11 Work without the mouse]]'
+  - "[[Canvas views]]"
+  - "[[Projects and decisions]]"
+  - "[[Develop visual ideas]]"
+  - "[[07 Customize the look and workspace]]"
+  - "[[13 Present and concentrate]]"
+  - "[[11 Work without the mouse]]"
+kplex-id: 2b4e5d95-5061-47e9-953c-3576cc38496a
 ---
 # Personalize and workspace
 

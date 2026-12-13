@@ -1,20 +1,21 @@
 ---
 aliases:
-- Ontology and relationship fields
+  - Ontology and relationship fields
 tags:
-- kplex-help/concept
-- kplex/ontology
-- kplex/relationships
+  - kplex-help/concept
+  - kplex/ontology
+  - kplex/relationships
 Friend:
-- '[[Create a relationship]]'
-- '[[Manage and clean up ontology]]'
+  - "[[Create a relationship]]"
+  - "[[Manage and clean up ontology]]"
 Previous:
-- '[[Relationship roles]]'
+  - "[[Relationship roles]]"
 Next:
-- '[[Relationship sources and inference]]'
+  - "[[Relationship sources and inference]]"
 Related:
   - https://www.youtube.com/watch?v=XIq8uf8OaNI
   - https://www.youtube.com/watch?v=pQbv5jSaW9Q
+kplex-id: 87c84b13-9bb3-4c63-b1a7-e79eb32cdb54
 ---
 # Ontology and relationship fields
 

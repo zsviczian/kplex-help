@@ -1,19 +1,20 @@
 ---
 Note type: Use case
 aliases:
-- Build Idea Integration Boards with K-Plex
-- Create a visual knowledge system with Excalidraw and K-Plex
+  - Build Idea Integration Boards with K-Plex
+  - Create a visual knowledge system with Excalidraw and K-Plex
 tags:
-- kplex-help/example
-- kplex/use-cases
+  - kplex-help/example
+  - kplex/use-cases
 Parent:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Friend:
-- '[[Idea Compass]]'
-- '[[Excalidraw integration]]'
-- '[[Images in nodes]]'
-- '[[Fullscreen and Zen mode]]'
-Workshop stage: "Share"
+  - "[[Idea Compass]]"
+  - "[[Excalidraw integration]]"
+  - "[[Images in nodes]]"
+  - "[[Fullscreen and Zen mode]]"
+Workshop stage: Share
+kplex-id: 5a63aea1-b8cd-4457-ba87-121c95b7216d
 ---
 # Develop visual ideas
 

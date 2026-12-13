@@ -4,6 +4,7 @@ tags:
   - excalidraw
 aliases:
   - Idea Compass
+kplex-id: 694bc2ef-09ff-43ed-b830-3f0334d8c7a5
 ---
 Want a prompt when you are unsure what to connect next? Use the Idea Compass to ask where an idea comes from, where it leads, what supports it and what challenges it.
 

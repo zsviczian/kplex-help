@@ -1,14 +1,15 @@
 ---
 tags:
-- kplex-help/section
+  - kplex-help/section
 Guide:
-- '[[Choose a topic]]'
+  - "[[Choose a topic]]"
 Child:
-- '[[06 Reduce clutter and reveal detail]]'
-- '[[07 Customize the look and workspace]]'
-- '[[08 Indexing and problem solving]]'
-- '[[10 ExcaliBrain origins and community]]'
-- '[[13 Present and concentrate]]'
+  - "[[06 Reduce clutter and reveal detail]]"
+  - "[[07 Customize the look and workspace]]"
+  - "[[08 Indexing and problem solving]]"
+  - "[[10 ExcaliBrain origins and community]]"
+  - "[[13 Present and concentrate]]"
+kplex-id: b41105e3-14b8-4c4b-9c7c-85fe7aaf9a64
 ---
 # Make the workspace work for you
 

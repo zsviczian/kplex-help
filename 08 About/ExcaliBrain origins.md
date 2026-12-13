@@ -1,14 +1,15 @@
 ---
 aliases:
-  - "ExcaliBrain origins"
+  - ExcaliBrain origins
 tags:
-  - "kplex-help/about"
-  - "kplex/about"
-  - "kplex/excalibrain"
+  - kplex-help/about
+  - kplex/about
+  - kplex/excalibrain
 Friend:
   - "[[Relationship roles]]"
 Next:
   - "[[From ExcaliBrain to K-Plex]]"
+kplex-id: 1827e727-4a59-4176-af01-3be8e03b7bd7
 ---
 # ExcaliBrain origins
 

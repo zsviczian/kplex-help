@@ -1,27 +1,28 @@
 ---
 aliases:
-- K-Plex 0.4.0 release notes
+  - K-Plex 0.4.0 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.3.1]]'
+  - "[[Release 0.3.1]]"
 Next:
-- '[[Release 0.4.1]]'
+  - "[[Release 0.4.1]]"
 Explains:
-- '[[Export and share a canvas]]'
-- '[[Automation and scripting]]'
-- '[[Manage and clean up ontology]]'
-- '[[Navigating the Plex]]'
-- '[[Editor node and web pages]]'
-- '[[Create notes and placeholders]]'
-- '[[Canvas views]]'
-- '[[Bring a connected outline into your writing]]'
+  - "[[Export and share a canvas]]"
+  - "[[Automation and scripting]]"
+  - "[[Manage and clean up ontology]]"
+  - "[[Navigating the Plex]]"
+  - "[[Editor node and web pages]]"
+  - "[[Create notes and placeholders]]"
+  - "[[Canvas views]]"
+  - "[[Bring a connected outline into your writing]]"
 Related:
-- '[[Vault Search vs Find in this Plex]]'
-- '[[Note-tab synchronization]]'
+  - "[[Vault Search vs Find in this Plex]]"
+  - "[[Note-tab synchronization]]"
+kplex-id: 8e4fcce0-7859-4379-9a0f-a744895a608d
 ---
 # K-Plex 0.4.0 — Put your map to work
 

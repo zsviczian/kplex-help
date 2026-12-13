@@ -15,6 +15,7 @@ Related:
   - "[[Canvas views]]"
   - "[[Facets demonstrations]]"
   - "[[Release notes]]"
+kplex-id: dad16cc7-aed8-4149-8eab-d9298048eb06
 ---
 # Try K-Plex with a ready-made vault
 

@@ -1,13 +1,14 @@
 ---
 tags:
-- kplex-help/section
+  - kplex-help/section
 Guide:
-- '[[Choose a topic]]'
+  - "[[Choose a topic]]"
 Child:
-- '[[01 First steps with K-Plex]]'
-- '[[02 Find and navigate knowledge]]'
-- '[[09 Work with web sources]]'
-- '[[11 Work without the mouse]]'
+  - "[[01 First steps with K-Plex]]"
+  - "[[02 Find and navigate knowledge]]"
+  - "[[09 Work with web sources]]"
+  - "[[11 Work without the mouse]]"
+kplex-id: 28694dfb-8b9d-44c0-a1e3-a0b0dc75adf3
 ---
 # Find and revisit knowledge
 

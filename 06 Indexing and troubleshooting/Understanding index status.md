@@ -1,15 +1,16 @@
 ---
 tags:
-- kplex-help/reference
-- kplex/indexing
-- kplex/troubleshooting
+  - kplex-help/reference
+  - kplex/indexing
+  - kplex/troubleshooting
 Guide:
-- '[[Indexing and troubleshooting]]'
+  - "[[Indexing and troubleshooting]]"
 Related:
-- '[[How indexing works]]'
-- '[[On demand vs Eager]]'
-- '[[Web link indexing]]'
-- '[[Troubleshooting checklist]]'
+  - "[[How indexing works]]"
+  - "[[On demand vs Eager]]"
+  - "[[Web link indexing]]"
+  - "[[Troubleshooting checklist]]"
+kplex-id: 6f7bec4c-5c0d-4da7-8a79-3d2f722ecdfa
 ---
 # Understanding index status
 

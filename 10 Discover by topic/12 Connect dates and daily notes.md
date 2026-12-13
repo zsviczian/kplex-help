@@ -1,20 +1,21 @@
 ---
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/dates
-- kplex/ontology
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/dates
+  - kplex/ontology
 Explains:
-- '[[Date properties and daily notes]]'
-- '[[Ontology and relationship fields]]'
-- '[[Meeting notes and daily notes]]'
-- '[[Example - Date and a daily note]]'
-- '[[Connection details and evidence]]'
+  - "[[Date properties and daily notes]]"
+  - "[[Ontology and relationship fields]]"
+  - "[[Meeting notes and daily notes]]"
+  - "[[Example - Date and a daily note]]"
+  - "[[Connection details and evidence]]"
 Related:
-- '[[03 Model and edit relationships]]'
-- '[[05 Organize projects and sequences]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
+  - "[[03 Model and edit relationships]]"
+  - "[[05 Organize projects and sequences]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+kplex-id: c85d7077-0e43-41b1-8a66-4ab30f789a3c
 ---
 # Connect dates and daily notes
 

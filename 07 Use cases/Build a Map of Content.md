@@ -1,20 +1,21 @@
 ---
 Note type: Use case
 aliases:
-- Build a Map of Content with K-Plex
-- Turn scattered notes into a useful topic map
+  - Build a Map of Content with K-Plex
+  - Turn scattered notes into a useful topic map
 tags:
-- kplex-help/example
-- kplex/use-cases
-- kplex/research
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/research
 Parent:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Friend:
-- '[[Past nodes and pins]]'
-- '[[Create a relationship]]'
-- '[[Research and learning]]'
+  - "[[Past nodes and pins]]"
+  - "[[Create a relationship]]"
+  - "[[Research and learning]]"
 Related:
-- https://www.youtube.com/watch?v=ii15UwpsvtU
+  - https://www.youtube.com/watch?v=ii15UwpsvtU
+kplex-id: ac31f9b5-2fc6-4317-a5d6-0f3738381264
 ---
 # Build a Map of Content
 

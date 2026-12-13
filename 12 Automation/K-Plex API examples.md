@@ -1,19 +1,20 @@
 ---
 aliases:
-- kplexAPI examples
-- window.kplexApi
-- Query relationships with JavaScript
+  - kplexAPI examples
+  - window.kplexApi
+  - Query relationships with JavaScript
 tags:
-- kplex-help/reference
-- kplex/automation
+  - kplex-help/reference
+  - kplex/automation
 Guide:
-- '[[Automation and scripting]]'
+  - "[[Automation and scripting]]"
 Friend:
-- '[[Use K-Plex through Obsidian CLI]]'
-- '[[Connection details and evidence]]'
+  - "[[Use K-Plex through Obsidian CLI]]"
+  - "[[Connection details and evidence]]"
 Related:
-- '[[skill]]'
-- https://github.com/zsviczian/kplex/blob/main/docs/PUBLIC_API.md
+  - "[[skill]]"
+  - https://github.com/zsviczian/kplex/blob/main/docs/PUBLIC_API.md
+kplex-id: be274b50-a84e-46c7-8d04-40ac4f440baf
 ---
 # K-Plex API examples
 

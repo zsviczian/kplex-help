@@ -1,18 +1,18 @@
 ---
 tags:
-- kplex-help/section
-- kplex-help/release-notes
+  - kplex-help/section
+  - kplex-help/release-notes
 Guide:
-- '[[Release notes]]'
-
+  - "[[Release notes]]"
 Child:
-- '[[Release 0.4.6]]'
-- '[[Release 0.4.5]]'
-- '[[Release 0.4.4]]'
-- '[[Release 0.4.3]]'
-- '[[Release 0.4.2]]'
-- '[[Release 0.4.1]]'
-- '[[Release 0.4.0]]'
+  - "[[Release 0.4.6]]"
+  - "[[Release 0.4.5]]"
+  - "[[Release 0.4.4]]"
+  - "[[Release 0.4.3]]"
+  - "[[Release 0.4.2]]"
+  - "[[Release 0.4.1]]"
+  - "[[Release 0.4.0]]"
+kplex-id: b633fde9-ffe6-4d5f-84b2-a085ba90e9bd
 ---
 # K-Plex 0.4 releases
 

@@ -1,0 +1,684 @@
+{
+	"nodes": [
+		{
+			"id": "a85e771fda990001",
+			"type": "file",
+			"file": "09 Showcase examples/Example - Workshop plan.md",
+			"x": -190,
+			"y": -295,
+			"width": 380,
+			"height": 284
+		},
+		{
+			"id": "a85e771fda990003",
+			"type": "file",
+			"file": "09 Showcase examples/Example - Workshop review.md",
+			"x": 515,
+			"y": -1,
+			"width": 380,
+			"height": 284
+		},
+		{
+			"id": "a85e771fda990004",
+			"type": "text",
+			"text": "## Workshop sketch\n\n- Pick one exercise everyone can complete in 20 minutes.\n- Leave five minutes to trade feedback.\n- Afterward, capture one change for next time.\n![](https://youtu.be/JOmQeCgdV_8?si=7jmOTBwwvAKcO4R0)\n\n![[Image - Search.png]]",
+			"x": -223,
+			"y": 386,
+			"width": 451,
+			"height": 339,
+			"color": "4"
+		},
+		{
+			"id": "a85e771fda990002",
+			"type": "file",
+			"file": "09 Showcase examples/Example - Workshop materials.md",
+			"x": -914,
+			"y": -7,
+			"width": 380,
+			"height": 284
+		}
+	],
+	"edges": [
+		{
+			"id": "a85e771fda990011",
+			"fromNode": "a85e771fda990001",
+			"fromSide": "left",
+			"toNode": "a85e771fda990002",
+			"toSide": "top",
+			"label": "Prepare"
+		},
+		{
+			"id": "a85e771fda990012",
+			"fromNode": "a85e771fda990001",
+			"fromSide": "right",
+			"toNode": "a85e771fda990003",
+			"toSide": "top",
+			"label": "Review"
+		},
+		{
+			"id": "a85e771fda990013",
+			"fromNode": "a85e771fda990001",
+			"fromSide": "bottom",
+			"toNode": "a85e771fda990004",
+			"toSide": "top",
+			"label": "Working notes"
+		},
+		{
+			"id": "kplex-7026aabdf4c6dbe2",
+			"kplex": {
+				"kind": "projected",
+				"from": "a85e771fda990003",
+				"to": "a85e771fda990001",
+				"role": "parent",
+				"ontology": "parent"
+			},
+			"fromNode": "a85e771fda990003",
+			"fromSide": "left",
+			"toNode": "a85e771fda990001",
+			"toSide": "right",
+			"fromEnd": "arrow",
+			"toEnd": "none",
+			"label": "parent"
+		},
+		{
+			"id": "kplex-20fb9658bdbacd2b",
+			"kplex": {
+				"kind": "projected",
+				"from": "a85e771fda990003",
+				"to": "a85e771fda990002",
+				"role": "previous",
+				"ontology": "next"
+			},
+			"fromNode": "a85e771fda990003",
+			"fromSide": "left",
+			"toNode": "a85e771fda990002",
+			"toSide": "right",
+			"label": "next"
+		},
+		{
+			"id": "kplex-18b541023a91b6c7",
+			"kplex": {
+				"kind": "projected",
+				"from": "a85e771fda990001",
+				"to": "a85e771fda990002",
+				"role": "child",
+				"ontology": "parent"
+			},
+			"fromNode": "a85e771fda990001",
+			"fromSide": "left",
+			"toNode": "a85e771fda990002",
+			"toSide": "right",
+			"label": "parent"
+		}
+	],
+	"kplex": {
+		"view": "elastic",
+		"version": 1,
+		"id": "a8dc00d0-909d-4c87-95e3-ad58b35a9c01",
+		"scale": 2,
+		"hiddenCards": [
+			{
+				"id": "45615999-599e-4c13-be95-d22047336920",
+				"x": 1297,
+				"y": -24,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "K-Plex Canvases/Workshop planning map.canvas",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+				"x": 825,
+				"y": -528,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Example - Wu Xing perspectives.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "08f95877-3108-4dcf-8c89-ba9129cbe29b",
+				"x": 1333,
+				"y": -332,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Example - Workshop board.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "a060ad5d-0335-4599-a2ce-654dc9e05aee",
+				"x": 1528,
+				"y": 259,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "07 Use cases/Projects and decisions.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "ace00204-8610-4077-97e8-239c701e6b36",
+				"x": 505,
+				"y": -414,
+				"width": 260,
+				"height": 100,
+				"type": "text",
+				"text": "Tag: \"#kplex-help\"",
+				"kplex": {
+					"parent": "a85e771fda990003",
+					"reference": {
+						"kind": "tag",
+						"path": "tag:kplex-help",
+						"label": "Tag: \"#kplex-help\""
+					}
+				}
+			},
+			{
+				"id": "ed033ee2-7621-4648-9fd0-b1d1089068e6",
+				"x": 1379,
+				"y": -102,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Publish demo/Repair cafe arrival map.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+				"x": 1379,
+				"y": 146,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Publish demo/Repair cafe field guide.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "2662b833-b273-49e9-aacb-e52b52a44b88",
+				"x": 907,
+				"y": 394,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Publish demo/Repair cafe handoff card.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "3227cf51-1796-4fc5-93b9-795137583cd1",
+				"x": 1379,
+				"y": 394,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Publish demo/Repair cafe supply board.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "5e7a8c41-e59f-40a0-a17f-87fd89234ae2",
+				"x": 1379,
+				"y": -350,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Publish demo/Repair cafe safety checklist.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "71f92d18-0ee8-41d6-8ccb-8a498b3ddd2d",
+				"x": 1851,
+				"y": -350,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Publish demo/Repair cafe organizer notes.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "15423b0e-7e5f-4158-96d7-08b2c117fb9e",
+				"x": 1851,
+				"y": -102,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "Templates/Template - Workshop plan.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "853758d5-1317-492c-90a1-4864c9cec2f1",
+				"x": 1851,
+				"y": 146,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "Templates/Template - Reading note.md",
+				"kplex": {
+					"parent": "a85e771fda990003"
+				}
+			},
+			{
+				"id": "5515bcb1-9ee3-4ed0-a8c0-d0fb0de0d8a4",
+				"x": -1410,
+				"y": 165,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Example - Research question.md",
+				"kplex": {
+					"parent": "a85e771fda990002"
+				}
+			},
+			{
+				"id": "e8b72aea-c1f8-4f74-9f9f-58072c925459",
+				"x": -1882,
+				"y": -83,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "09 Showcase examples/Example - A visual note.md",
+				"kplex": {
+					"parent": "a85e771fda990002"
+				}
+			},
+			{
+				"id": "12347e6b-d68f-42d7-934d-d50965a3628f",
+				"x": -938,
+				"y": -83,
+				"width": 400,
+				"height": 300,
+				"type": "file",
+				"file": "Assets/Screenshot - Expanded neighbors.png",
+				"kplex": {
+					"parent": "a85e771fda990002"
+				}
+			}
+		],
+		"hiddenEdges": [
+			{
+				"id": "kplex-fd77d5d38657dd86",
+				"fromNode": "a85e771fda990003",
+				"toNode": "45615999-599e-4c13-be95-d22047336920",
+				"fromSide": "top",
+				"toSide": "bottom",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990003",
+					"to": "45615999-599e-4c13-be95-d22047336920",
+					"role": "parent"
+				}
+			},
+			{
+				"id": "kplex-0da54b2d72b1b194",
+				"fromNode": "a85e771fda990003",
+				"toNode": "f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+				"fromSide": "top",
+				"toSide": "bottom",
+				"label": "child",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990003",
+					"to": "f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+					"role": "parent",
+					"ontology": "child"
+				}
+			},
+			{
+				"id": "kplex-a9f9a3d164eaeeb4",
+				"fromNode": "a85e771fda990003",
+				"toNode": "08f95877-3108-4dcf-8c89-ba9129cbe29b",
+				"fromSide": "top",
+				"toSide": "bottom",
+				"label": "child",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990003",
+					"to": "08f95877-3108-4dcf-8c89-ba9129cbe29b",
+					"role": "parent",
+					"ontology": "child"
+				}
+			},
+			{
+				"id": "kplex-445e72583e3db8e9",
+				"fromNode": "a85e771fda990003",
+				"toNode": "a060ad5d-0335-4599-a2ce-654dc9e05aee",
+				"fromSide": "left",
+				"toSide": "right",
+				"label": "friend",
+				"fromEnd": "arrow",
+				"toEnd": "none",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990003",
+					"to": "a060ad5d-0335-4599-a2ce-654dc9e05aee",
+					"role": "left",
+					"ontology": "friend"
+				}
+			},
+			{
+				"id": "kplex-b766a18922b2877c",
+				"fromNode": "a85e771fda990001",
+				"toNode": "45615999-599e-4c13-be95-d22047336920",
+				"fromSide": "right",
+				"toSide": "left",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990001",
+					"to": "45615999-599e-4c13-be95-d22047336920",
+					"role": "parent"
+				}
+			},
+			{
+				"id": "kplex-b867c5489ac738ab",
+				"fromNode": "a85e771fda990002",
+				"toNode": "45615999-599e-4c13-be95-d22047336920",
+				"fromSide": "right",
+				"toSide": "left",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990002",
+					"to": "45615999-599e-4c13-be95-d22047336920",
+					"role": "parent"
+				}
+			},
+			{
+				"id": "kplex-6c8aa352dd082bd9",
+				"fromNode": "a85e771fda990002",
+				"toNode": "f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+				"fromSide": "right",
+				"toSide": "left",
+				"label": "child",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990002",
+					"to": "f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+					"role": "parent",
+					"ontology": "child"
+				}
+			},
+			{
+				"id": "kplex-d96825442cc75445",
+				"fromNode": "a85e771fda990002",
+				"toNode": "08f95877-3108-4dcf-8c89-ba9129cbe29b",
+				"fromSide": "right",
+				"toSide": "left",
+				"label": "child",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "a85e771fda990002",
+					"to": "08f95877-3108-4dcf-8c89-ba9129cbe29b",
+					"role": "parent",
+					"ontology": "child"
+				}
+			},
+			{
+				"id": "kplex-8149062572b7e65c",
+				"fromNode": "ed033ee2-7621-4648-9fd0-b1d1089068e6",
+				"toNode": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+				"fromSide": "bottom",
+				"toSide": "top",
+				"label": "guide, child",
+				"fromEnd": "arrow",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "ed033ee2-7621-4648-9fd0-b1d1089068e6",
+					"to": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+					"role": "parent",
+					"ontology": "guide, child"
+				}
+			},
+			{
+				"id": "kplex-c2aee4a3cdb91af4",
+				"fromNode": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+				"toNode": "2662b833-b273-49e9-aacb-e52b52a44b88",
+				"fromSide": "left",
+				"toSide": "right",
+				"label": "guide, child",
+				"fromEnd": "arrow",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+					"to": "2662b833-b273-49e9-aacb-e52b52a44b88",
+					"role": "child",
+					"ontology": "guide, child"
+				}
+			},
+			{
+				"id": "kplex-b536665471a96e6d",
+				"fromNode": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+				"toNode": "3227cf51-1796-4fc5-93b9-795137583cd1",
+				"fromSide": "bottom",
+				"toSide": "top",
+				"label": "guide, child",
+				"fromEnd": "arrow",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+					"to": "3227cf51-1796-4fc5-93b9-795137583cd1",
+					"role": "child",
+					"ontology": "guide, child"
+				}
+			},
+			{
+				"id": "kplex-fa0d8c23c6a782fe",
+				"fromNode": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+				"toNode": "5e7a8c41-e59f-40a0-a17f-87fd89234ae2",
+				"fromSide": "top",
+				"toSide": "bottom",
+				"label": "guide, child",
+				"fromEnd": "arrow",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+					"to": "5e7a8c41-e59f-40a0-a17f-87fd89234ae2",
+					"role": "child",
+					"ontology": "guide, child"
+				}
+			},
+			{
+				"id": "kplex-e8b03a829e5670f5",
+				"fromNode": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+				"toNode": "71f92d18-0ee8-41d6-8ccb-8a498b3ddd2d",
+				"fromSide": "top",
+				"toSide": "bottom",
+				"label": "friend",
+				"fromEnd": "none",
+				"toEnd": "arrow",
+				"kplex": {
+					"kind": "projected",
+					"from": "3ebf4613-1849-49b0-8bc0-ad060c66b44d",
+					"to": "71f92d18-0ee8-41d6-8ccb-8a498b3ddd2d",
+					"role": "left",
+					"ontology": "friend"
+				}
+			}
+		],
+		"projectedEdges": [
+			{
+				"id": "kplex-7026aabdf4c6dbe2",
+				"from": "a85e771fda990003",
+				"to": "a85e771fda990001"
+			},
+			{
+				"id": "kplex-20fb9658bdbacd2b",
+				"from": "a85e771fda990003",
+				"to": "a85e771fda990002"
+			},
+			{
+				"id": "kplex-18b541023a91b6c7",
+				"from": "a85e771fda990001",
+				"to": "a85e771fda990002"
+			}
+		],
+		"seeds": [
+			"a85e771fda990001",
+			"a85e771fda990002",
+			"a85e771fda990003",
+			"a85e771fda990004"
+		],
+		"frontiers": [
+			{
+				"id": "a85e771fda990003",
+				"active": false,
+				"roles": [
+					{
+						"role": "parent",
+						"children": [
+							"45615999-599e-4c13-be95-d22047336920",
+							"f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+							"a85e771fda990001",
+							"08f95877-3108-4dcf-8c89-ba9129cbe29b"
+						],
+						"cursor": 7,
+						"complete": true
+					},
+					{
+						"role": "child",
+						"children": [],
+						"cursor": 0,
+						"complete": true
+					},
+					{
+						"role": "left",
+						"children": [
+							"a060ad5d-0335-4599-a2ce-654dc9e05aee"
+						],
+						"cursor": 1,
+						"complete": true
+					},
+					{
+						"role": "right",
+						"children": [],
+						"cursor": 0,
+						"complete": true
+					},
+					{
+						"role": "previous",
+						"children": [
+							"a85e771fda990002"
+						],
+						"cursor": 1,
+						"complete": true
+					},
+					{
+						"role": "next",
+						"children": [],
+						"cursor": 0,
+						"complete": true
+					}
+				]
+			},
+			{
+				"id": "a85e771fda990002",
+				"active": false,
+				"roles": [
+					{
+						"role": "parent",
+						"children": [
+							"45615999-599e-4c13-be95-d22047336920",
+							"f87d221a-1542-4e5f-a876-4d0e3100c8b1",
+							"a85e771fda990001",
+							"08f95877-3108-4dcf-8c89-ba9129cbe29b"
+						],
+						"cursor": 7,
+						"complete": true
+					},
+					{
+						"role": "child",
+						"children": [
+							"5515bcb1-9ee3-4ed0-a8c0-d0fb0de0d8a4",
+							"e8b72aea-c1f8-4f74-9f9f-58072c925459",
+							"12347e6b-d68f-42d7-934d-d50965a3628f"
+						],
+						"cursor": 3,
+						"complete": true
+					},
+					{
+						"role": "left",
+						"children": [],
+						"cursor": 0,
+						"complete": true
+					},
+					{
+						"role": "right",
+						"children": [],
+						"cursor": 0,
+						"complete": true
+					},
+					{
+						"role": "previous",
+						"children": [],
+						"cursor": 0,
+						"complete": true
+					},
+					{
+						"role": "next",
+						"children": [
+							"a85e771fda990003"
+						],
+						"cursor": 1,
+						"complete": true
+					}
+				]
+			}
+		],
+		"suppressed": [
+			{
+				"kind": "folder",
+				"path": "09 Showcase examples",
+				"label": "Folder: \"09 Showcase examples\""
+			},
+			{
+				"kind": "tag",
+				"path": "tag:kplex-help/example",
+				"label": "Tag: \"#kplex-help/example\""
+			},
+			{
+				"kind": "tag",
+				"path": "tag:kplex/projects",
+				"label": "Tag: \"#kplex/projects\""
+			}
+		],
+		"suppressedEdges": [],
+		"attention": "a85e771fda990001"
+	}
+}

@@ -1,15 +1,16 @@
 ---
 tags:
-- "kplex-help/how-to"
-- "kplex/canvas"
+  - kplex-help/how-to
+  - kplex/canvas
 Guide:
-- "[[Facets]]"
+  - "[[Facets]]"
 Friend:
-- "[[Graph Lenses]]"
+  - "[[Graph Lenses]]"
 Related:
-- "[[Screenshot - Preset import collision review.png]]"
-- "[[Screenshot - Preset export.png]]"
-- "[[Define a Facets workflow]]"
+  - "[[Screenshot - Preset import collision review.png]]"
+  - "[[Screenshot - Preset export.png]]"
+  - "[[Define a Facets workflow]]"
+kplex-id: e4515a47-9792-4f3b-9efc-eb03e4734958
 ---
 # Reuse a preset or lens in another vault
 

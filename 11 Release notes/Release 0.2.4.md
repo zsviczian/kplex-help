@@ -21,6 +21,7 @@ Related:
   - https://github.com/zsviczian/kplex/pull/214
   - https://github.com/zsviczian/kplex/compare/0.2.3...0.2.4
 Note type: ReleaseNotes
+kplex-id: 1a10523d-62d4-4cdd-9031-30b987e75b91
 ---
 # K-Plex 0.2.4 — More room for your work
 

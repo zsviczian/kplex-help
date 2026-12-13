@@ -1,19 +1,20 @@
 ---
 aliases:
-- Colors and appearance
-- Reset colors without losing semantic styles
+  - Colors and appearance
+  - Reset colors without losing semantic styles
 tags:
-- kplex/workspace
-- kplex-help/how-to
-- kplex/styling
+  - kplex/workspace
+  - kplex-help/how-to
+  - kplex/styling
 Parent:
-- '[[Personalize and workspace]]'
+  - "[[Personalize and workspace]]"
 Friend:
-- '[[Node styles from help tags]]'
-- '[[Visibility and connector styling]]'
-- '[[Graph Lenses]]'
-learningMode: "practice"
-sessionSize: "longer"
+  - "[[Node styles from help tags]]"
+  - "[[Visibility and connector styling]]"
+  - "[[Graph Lenses]]"
+learningMode: practice
+sessionSize: longer
+kplex-id: 6adc0103-aa1d-412e-9759-562f9c7cdc10
 ---
 # Colors and themes
 

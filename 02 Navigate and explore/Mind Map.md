@@ -1,17 +1,18 @@
 ---
 tags:
-- "kplex-help/how-to"
-- "kplex/canvas"
+  - kplex-help/how-to
+  - kplex/canvas
 Guide:
-- "[[Canvas views]]"
+  - "[[Canvas views]]"
 Related:
-- "[[Screenshot - Mind Map workshop.png]]"
-- "[[Example - Workshop plan]]"
-- "[[Compass]]"
-- "[[Facets]]"
-- https://www.youtube.com/watch?v=oRUXDwe-x3Q
+  - "[[Screenshot - Mind Map workshop.png]]"
+  - "[[Example - Workshop plan]]"
+  - "[[Compass]]"
+  - "[[Facets]]"
+  - https://www.youtube.com/watch?v=oRUXDwe-x3Q
 Friend:
-- "[[Expand a note into sections]]"
+  - "[[Expand a note into sections]]"
+kplex-id: e82dc26d-af5c-4c74-8d0e-ad78509753b8
 ---
 # Develop a hierarchy with Mind Map
 

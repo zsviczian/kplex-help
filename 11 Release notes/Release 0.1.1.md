@@ -36,6 +36,7 @@ Related:
   - https://github.com/zsviczian/kplex/releases/tag/0.1.1
   - https://ko-fi.com/zsolt
 Note type: ReleaseNotes
+kplex-id: 7021b5e3-7882-4343-b985-cbd518b21fd1
 ---
 # K-Plex 0.1.1 — release notes
 

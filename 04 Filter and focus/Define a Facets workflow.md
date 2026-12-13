@@ -1,16 +1,17 @@
 ---
 tags:
-- "kplex-help/how-to"
-- "kplex/canvas"
+  - kplex-help/how-to
+  - kplex/canvas
 Guide:
-- "[[Facets]]"
+  - "[[Facets]]"
 Friend:
-- "[[Facets layouts and classification]]"
-- "[[Share presets and lenses]]"
+  - "[[Facets layouts and classification]]"
+  - "[[Share presets and lenses]]"
 Related:
-- "[[Screenshot - Facets preset help.png]]"
-- "[[Screenshot - Facets preset configuration.png]]"
-- "[[Example - Workshop board]]"
+  - "[[Screenshot - Facets preset help.png]]"
+  - "[[Screenshot - Facets preset configuration.png]]"
+  - "[[Example - Workshop board]]"
+kplex-id: 52b9b4e4-7e8f-4f22-87ee-bc4350eb5839
 ---
 # Define a Facets workflow
 

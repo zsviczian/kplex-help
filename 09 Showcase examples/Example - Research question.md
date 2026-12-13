@@ -1,18 +1,19 @@
 ---
 aliases:
-  - "Example - Research question"
+  - Example - Research question
 tags:
-  - "kplex-help/example"
-  - "kplex/use-cases"
-  - "kplex/research"
+  - kplex-help/example
+  - kplex/use-cases
+  - kplex/research
 Parent:
   - "[[Research and learning]]"
 Related:
   - "[[The spatial relationship model]]"
 Watch out:
-- '[[What K-Plex is not]]'
-Workshop stage: "Collect"
+  - "[[What K-Plex is not]]"
+Workshop stage: Collect
 status: 🟢
+kplex-id: ef2ab5d7-70ef-4670-b659-0d97fcb5ad00
 ---
 # Explore a research question
 

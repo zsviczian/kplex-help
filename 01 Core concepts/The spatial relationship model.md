@@ -1,24 +1,25 @@
 ---
 aliases:
-- "The spatial relationship model"
+  - The spatial relationship model
 tags:
-- "kplex-help/concept"
-- "kplex/concepts"
-- "kplex/navigation"
+  - kplex-help/concept
+  - kplex/concepts
+  - kplex/navigation
 Friend:
-- "[[Navigating the Plex]]"
-- '[[Idea Compass]]'
-- '[[Relationship roles]]'
+  - "[[Navigating the Plex]]"
+  - "[[Idea Compass]]"
+  - "[[Relationship roles]]"
 Previous:
-- "[[What K-Plex is]]"
+  - "[[What K-Plex is]]"
 Next:
-- "[[Relationship roles]]"
+  - "[[Relationship roles]]"
 Watch out:
-- '[[Layout density and typography]]'
-Note type: "Concept"
-learningMode: "read"
-sessionSize: "longer"
+  - "[[Layout density and typography]]"
+Note type: Concept
+learningMode: read
+sessionSize: longer
 map-role: concept
+kplex-id: 50a3bf04-42f6-4e6a-9e5d-3cff5dbd2d01
 ---
 # The spatial relationship model
 

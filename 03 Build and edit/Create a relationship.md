@@ -1,23 +1,24 @@
 ---
 aliases:
-- Create a relationship
+  - Create a relationship
 tags:
-- kplex-help/how-to
-- kplex/relationships
+  - kplex-help/how-to
+  - kplex/relationships
 Related:
-- '[[Ontology and relationship fields]]'
-- '[[Relationship roles]]'
+  - "[[Ontology and relationship fields]]"
+  - "[[Relationship roles]]"
   - https://www.youtube.com/watch?v=ii15UwpsvtU
 Next:
-- '[[Create notes and placeholders]]'
+  - "[[Create notes and placeholders]]"
 Friend:
-- '[[Drag drop and reclassify]]'
-- '[[Never start a project with a blank page]]'
+  - "[[Drag drop and reclassify]]"
+  - "[[Never start a project with a blank page]]"
 Watch out:
-- '[[Connection details and evidence]]'
-Note type: "Guide"
-learningMode: "practice"
-sessionSize: "short"
+  - "[[Connection details and evidence]]"
+Note type: Guide
+learningMode: practice
+sessionSize: short
+kplex-id: fd27c7f4-8f9b-49c2-92d5-90c0d15a7e65
 ---
 # Create a relationship
 

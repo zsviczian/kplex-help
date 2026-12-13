@@ -1,36 +1,37 @@
 ---
 aliases:
-- K-Plex 0.4.6 release notes
+  - K-Plex 0.4.6 release notes
 tags:
-- kplex-help/release-notes
+  - kplex-help/release-notes
 Note type: ReleaseNotes
 Guide:
-- '[[Releases 0.4]]'
+  - "[[Releases 0.4]]"
 Previous:
-- '[[Release 0.4.5]]'
+  - "[[Release 0.4.5]]"
 Next:
-- '[[Release 0.5.0]]'
+  - "[[Release 0.5.0]]"
 Explains:
-- '[[Create a relationship]]'
-- '[[Create notes and placeholders]]'
-- '[[Connection details and evidence]]'
-- '[[Unlink and delete]]'
-- '[[Drag drop and reclassify]]'
-- '[[Images in nodes]]'
-- '[[How indexing works]]'
-- '[[Mobile and touch]]'
-- '[[Use K-Plex through Obsidian CLI]]'
+  - "[[Create a relationship]]"
+  - "[[Create notes and placeholders]]"
+  - "[[Connection details and evidence]]"
+  - "[[Unlink and delete]]"
+  - "[[Drag drop and reclassify]]"
+  - "[[Images in nodes]]"
+  - "[[How indexing works]]"
+  - "[[Mobile and touch]]"
+  - "[[Use K-Plex through Obsidian CLI]]"
 Related:
-- '[[Screenshot - Relationship creation properties.png]]'
-- '[[Screenshot - Local video thumbnail.png]]'
-- https://github.com/zsviczian/kplex/releases
-- https://github.com/zsviczian/kplex/pull/323
-- https://github.com/zsviczian/kplex/pull/324
-- https://github.com/zsviczian/kplex/pull/325
-- https://github.com/zsviczian/kplex/pull/326
-- https://github.com/zsviczian/kplex/pull/327
-- https://github.com/zsviczian/kplex/pull/328
-- https://github.com/zsviczian/kplex/pull/332
+  - "[[Screenshot - Relationship creation properties.png]]"
+  - "[[Screenshot - Local video thumbnail.png]]"
+  - https://github.com/zsviczian/kplex/releases
+  - https://github.com/zsviczian/kplex/pull/323
+  - https://github.com/zsviczian/kplex/pull/324
+  - https://github.com/zsviczian/kplex/pull/325
+  - https://github.com/zsviczian/kplex/pull/326
+  - https://github.com/zsviczian/kplex/pull/327
+  - https://github.com/zsviczian/kplex/pull/328
+  - https://github.com/zsviczian/kplex/pull/332
+kplex-id: a6c9b978-ec0c-4cde-845e-54fa66442ff0
 ---
 # K-Plex 0.4.6 — Shape notes and connections as you work
 

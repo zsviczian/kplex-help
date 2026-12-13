@@ -1,15 +1,16 @@
 ---
 aliases:
-- Keep a lesson from the workshop
+  - Keep a lesson from the workshop
 tags:
-- kplex-help/example
-- kplex/projects
+  - kplex-help/example
+  - kplex/projects
 Parent:
-- '[[Example - Workshop plan]]'
+  - "[[Example - Workshop plan]]"
 Friend:
-- '[[Projects and decisions]]'
-Workshop stage: "Share"
+  - "[[Projects and decisions]]"
+Workshop stage: Share
 status: 🟡
+kplex-id: ac9bea66-42c1-47ac-9421-62495311d744
 ---
 # Keep a lesson from the workshop
 

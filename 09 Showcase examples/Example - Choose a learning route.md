@@ -1,21 +1,22 @@
 ---
 tags:
-- "kplex-help/example"
-- "kplex/facets"
+  - kplex-help/example
+  - kplex/facets
 Guide:
-- "[[Facets demonstrations]]"
+  - "[[Facets demonstrations]]"
 Child:
-- "[[What K-Plex is]]"
-- "[[The spatial relationship model]]"
-- "[[Create a relationship]]"
-- "[[Quick Filter]]"
-- "[[Research and learning]]"
-- "[[Garden your vault]]"
+  - "[[What K-Plex is]]"
+  - "[[The spatial relationship model]]"
+  - "[[Create a relationship]]"
+  - "[[Quick Filter]]"
+  - "[[Research and learning]]"
+  - "[[Garden your vault]]"
 Friend:
-- "[[Facets]]"
-Note type: "Guide"
+  - "[[Facets]]"
+Note type: Guide
 Related:
-- "[[Screenshot - Facets learning route.png]]"
+  - "[[Screenshot - Facets learning route.png]]"
+kplex-id: b80ce93d-9b3c-46a7-b909-77552a57cdeb
 ---
 # Choose a useful learning route
 

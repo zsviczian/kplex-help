@@ -51,6 +51,7 @@ Related:
   - https://github.com/zsviczian/kplex/pull/194
   - https://github.com/zsviczian/kplex/pull/195
 Note type: ReleaseNotes
+kplex-id: ac42cfe1-6a62-430a-92dc-6d4c4f673923
 ---
 # K-Plex 0.2.0 — Your knowledge, your workspace
 

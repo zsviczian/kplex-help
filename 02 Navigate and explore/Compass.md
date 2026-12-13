@@ -1,16 +1,17 @@
 ---
 tags:
-- "kplex-help/how-to"
-- "kplex/canvas"
+  - kplex-help/how-to
+  - kplex/canvas
 Guide:
-- "[[Canvas views]]"
+  - "[[Canvas views]]"
 Related:
-- "[[Screenshot - Compass workshop.png]]"
-- "[[Example - Research question]]"
-- "[[The spatial relationship model]]"
-- "[[Group nodes by note type]]"
-- "[[Expanded relationship view]]"
-- "[[Sidecar]]"
+  - "[[Screenshot - Compass workshop.png]]"
+  - "[[Example - Research question]]"
+  - "[[The spatial relationship model]]"
+  - "[[Group nodes by note type]]"
+  - "[[Expanded relationship view]]"
+  - "[[Sidecar]]"
+kplex-id: f6d5d123-2aab-49de-ba42-c7b6d4ea0bc7
 ---
 # Read relationships with Compass
 

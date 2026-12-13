@@ -1,17 +1,18 @@
 ---
 aliases:
-- Images in nodes
+  - Images in nodes
 tags:
-- kplex-help/reference
-- kplex/styling
-- kplex/images
+  - kplex-help/reference
+  - kplex/styling
+  - kplex/images
 Friend:
-- '[[Node types]]'
-- '[[Develop visual ideas]]'
+  - "[[Node types]]"
+  - "[[Develop visual ideas]]"
 Previous:
-- '[[Node styles from help tags]]'
+  - "[[Node styles from help tags]]"
 Next:
-- '[[Sidecar]]'
+  - "[[Sidecar]]"
+kplex-id: ba03dc84-6aa5-4891-be8b-a338e04cb6df
 ---
 # Images in nodes
 

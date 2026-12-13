@@ -1,9 +1,9 @@
 ---
 aliases:
-  - "About K-Plex"
+  - About K-Plex
 tags:
-  - "kplex-help/about"
-  - "kplex/about"
+  - kplex-help/about
+  - kplex/about
 Child:
   - "[[ExcaliBrain origins]]"
   - "[[From ExcaliBrain to K-Plex]]"
@@ -11,11 +11,14 @@ Child:
   - "[[Community GitHub and contributing]]"
   - "[[Sketch Your Mind book]]"
 Friend:
-  - "https://github.com/zsviczian/kplex"
-  - "https://github.com/zsviczian/obsidian-excalidraw-plugin"
-  - "https://community.sketch-your-mind.com/"
-  - "https://ko-fi.com/zsolt"
-  - "https://community.sketch-your-mind.com/sym"
+  - https://github.com/zsviczian/kplex
+  - https://github.com/zsviczian/obsidian-excalidraw-plugin
+  - https://community.sketch-your-mind.com/
+  - https://ko-fi.com/zsolt
+  - https://community.sketch-your-mind.com/sym
+kplex-id: 499601e8-0a96-41bd-b551-f390fa64b6ea
+Next:
+  - https://github.com/zsviczian/kplex-help
 ---
 # About K-Plex
 

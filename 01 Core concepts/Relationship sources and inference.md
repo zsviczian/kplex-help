@@ -1,16 +1,17 @@
 ---
 aliases:
-- Relationship sources and inference
+  - Relationship sources and inference
 tags:
-- kplex-help/concept
-- kplex/relationships
-- kplex/evidence
+  - kplex-help/concept
+  - kplex/relationships
+  - kplex/evidence
 Friend:
-- '[[Connection details and evidence]]'
+  - "[[Connection details and evidence]]"
 Previous:
-- '[[Ontology and relationship fields]]'
+  - "[[Ontology and relationship fields]]"
 Next:
-- '[[Node types]]'
+  - "[[Node types]]"
+kplex-id: c992d15a-5b38-40c7-bc43-9cd1255d4570
 ---
 # Relationship sources and inference
 

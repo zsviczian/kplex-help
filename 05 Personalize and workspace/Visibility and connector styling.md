@@ -1,16 +1,17 @@
 ---
 aliases:
-- Visibility and connector styling
+  - Visibility and connector styling
 tags:
-- kplex-help/reference
-- kplex/styling
-- kplex/nodes
+  - kplex-help/reference
+  - kplex/styling
+  - kplex/nodes
 Friend:
-- '[[Node types]]'
-- '[[Graph Lenses]]'
-- '[[Colors and themes]]'
+  - "[[Node types]]"
+  - "[[Graph Lenses]]"
+  - "[[Colors and themes]]"
 Previous:
-- '[[Note-tab synchronization]]'
+  - "[[Note-tab synchronization]]"
+kplex-id: 8d247851-d00c-481a-aa39-60872addeceb
 ---
 # Visibility and connector styling
 

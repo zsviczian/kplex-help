@@ -24,19 +24,20 @@ Related:
   - "[[Recently added features]]"
   - "[[README]]"
 Friend:
-- '[[Release 0.5.0]]'
-- '[[Release 0.4.5]]'
-- '[[Release 0.4.4]]'
-- '[[Release 0.4.3]]'
-- '[[Release days]]'
+  - "[[Release 0.5.0]]"
+  - "[[Release 0.4.5]]"
+  - "[[Release 0.4.4]]"
+  - "[[Release 0.4.3]]"
+  - "[[Release days]]"
+kplex-id: 2feae86a-8fee-4f7f-ab55-dc3daf9a107c
 ---
 # K-Plex release notes
 
 Wondering whether an update helps your workflow? Browse what changed, then follow a feature link to learn how to use it.
 
-## Upcoming draft
+## K-Plex 0.5.0 — Save and share a map people can explore
 
-[[Release 0.5.0]] covers sharing an explorable collection of notes through K-Plex Publish.
+[[Release 0.5.0]] adds Exploration Canvas, saves maps as Obsidian Canvas files, and lets you share selected maps and notes through K-Plex Web.
 
 ## K-Plex 0.4.5 — Keep working while your map catches up
 
@@ -48,6 +49,7 @@ Wondering whether an update helps your workflow? Browse what changed, then follo
 
 ## Release archive
 
+- [[Release 0.5.0|K-Plex 0.5.0]] — save an exploration and share a browser-ready map.
 - [[Release 0.4.5|K-Plex 0.4.5]] — keep working while your map catches up.
 - [[Release 0.4.4|K-Plex 0.4.4]] — create in context and keep your place.
 - [[Release 0.4.3|K-Plex 0.4.3]] — November 9, 2026: Daily Notes calendar, journal gap links and indexing improvements.

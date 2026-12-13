@@ -1,16 +1,17 @@
 ---
 aliases:
-- Rebuild purge and diagnostics
+  - Rebuild purge and diagnostics
 tags:
-- kplex-help/how-to
-- kplex/indexing
-- kplex/troubleshooting
+  - kplex-help/how-to
+  - kplex/indexing
+  - kplex/troubleshooting
 Friend:
-- '[[Community GitHub and contributing]]'
+  - "[[Community GitHub and contributing]]"
 Previous:
-- '[[Large vault behavior]]'
+  - "[[Large vault behavior]]"
 Next:
-- '[[Troubleshooting checklist]]'
+  - "[[Troubleshooting checklist]]"
+kplex-id: cd3626a4-264b-431b-a6f5-a961cb10f7c5
 ---
 # Rebuild purge and diagnostics
 

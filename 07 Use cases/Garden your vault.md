@@ -1,24 +1,25 @@
 ---
 aliases:
-- Garden your vault with K-Plex
-- Make your vault better one note at a time
-- Improve neglected notes without reorganizing everything
+  - Garden your vault with K-Plex
+  - Make your vault better one note at a time
+  - Improve neglected notes without reorganizing everything
 Note type: Use case
 tags:
-- kplex-help/example
-- kplex/use-cases
+  - kplex-help/example
+  - kplex/use-cases
 Parent:
-- '[[Use cases]]'
+  - "[[Use cases]]"
 Explains:
-- '[[Drag drop and reclassify]]'
-- '[[Note-tab synchronization]]'
-- '[[Graph Lenses]]'
-- '[[Node styles from help tags]]'
+  - "[[Drag drop and reclassify]]"
+  - "[[Note-tab synchronization]]"
+  - "[[Graph Lenses]]"
+  - "[[Node styles from help tags]]"
 Friend:
-- '[[Connection details and evidence]]'
-- '[[Build a Map of Content]]'
-learningMode: "practice"
-sessionSize: "longer"
+  - "[[Connection details and evidence]]"
+  - "[[Build a Map of Content]]"
+learningMode: practice
+sessionSize: longer
+kplex-id: 2e8e358c-c824-4596-8293-315bce7438e3
 ---
 # Garden your vault — one note at a time
 

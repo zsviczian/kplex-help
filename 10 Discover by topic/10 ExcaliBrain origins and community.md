@@ -1,27 +1,28 @@
 ---
 aliases:
-- ExcaliBrain origins and community
+  - ExcaliBrain origins and community
 tags:
-- kplex-help/path
-- kplex/discovery
-- kplex/about
-- kplex/migration
+  - kplex-help/path
+  - kplex/discovery
+  - kplex/about
+  - kplex/migration
 Explains:
-- '[[ExcaliBrain origins]]'
-- '[[From ExcaliBrain to K-Plex]]'
-- '[[Excalidraw integration]]'
-- '[[Community GitHub and contributing]]'
-- '[[Support K-Plex]]'
-- '[[Actions and shortcuts]]'
-- "[[Sketch Your Mind book]]"
+  - "[[ExcaliBrain origins]]"
+  - "[[From ExcaliBrain to K-Plex]]"
+  - "[[Excalidraw integration]]"
+  - "[[Community GitHub and contributing]]"
+  - "[[Support K-Plex]]"
+  - "[[Actions and shortcuts]]"
+  - "[[Sketch Your Mind book]]"
 Related:
-- '[[01 First steps with K-Plex]]'
-- '[[K-Plex Help]]'
-- '[[Choose a topic]]'
-- 'https://community.sketch-your-mind.com/'
-- 'https://github.com/zsviczian/kplex'
-- 'https://github.com/zsviczian/obsidian-excalidraw-plugin'
-- 'https://ko-fi.com/zsolt'
+  - "[[01 First steps with K-Plex]]"
+  - "[[K-Plex Help]]"
+  - "[[Choose a topic]]"
+  - https://community.sketch-your-mind.com/
+  - https://github.com/zsviczian/kplex
+  - https://github.com/zsviczian/obsidian-excalidraw-plugin
+  - https://ko-fi.com/zsolt
+kplex-id: e87eff84-b10a-4da7-841a-6db519f8aaa9
 ---
 # ExcaliBrain origins and community
 

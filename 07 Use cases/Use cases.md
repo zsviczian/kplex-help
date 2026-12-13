@@ -1,31 +1,32 @@
 ---
 aliases:
-- Use cases
-- What You Can Do with K-Plex
-- Everyday K-Plex workflows
+  - Use cases
+  - What You Can Do with K-Plex
+  - Everyday K-Plex workflows
 tags:
-- kplex-help/section
-- kplex/use-cases
+  - kplex-help/section
+  - kplex/use-cases
 Child:
-- '[[Never start a project with a blank page]]'
-- '[[Build a Map of Content]]'
-- '[[Projects and decisions]]'
-- '[[Research and learning]]'
-- '[[Argument maps with Challengers]]'
-- '[[Meeting notes and daily notes]]'
-- '[[Sequential workflows]]'
-- '[[Garden your vault]]'
-- '[[Rediscover and remember your notes]]'
-- '[[Develop visual ideas]]'
-- '[[Build a help system like this vault]]'
-- '[[Bring a connected outline into your writing]]'
+  - "[[Never start a project with a blank page]]"
+  - "[[Build a Map of Content]]"
+  - "[[Projects and decisions]]"
+  - "[[Research and learning]]"
+  - "[[Argument maps with Challengers]]"
+  - "[[Meeting notes and daily notes]]"
+  - "[[Sequential workflows]]"
+  - "[[Garden your vault]]"
+  - "[[Rediscover and remember your notes]]"
+  - "[[Develop visual ideas]]"
+  - "[[Build a help system like this vault]]"
+  - "[[Bring a connected outline into your writing]]"
 Friend:
-- '[[Relationship roles]]'
-- '[[Recently added features]]'
+  - "[[Relationship roles]]"
+  - "[[Recently added features]]"
 Related:
-- '[[Choose a topic]]'
-- '[[04 Research and challenge ideas]]'
-- '[[05 Organize projects and sequences]]'
+  - "[[Choose a topic]]"
+  - "[[04 Research and challenge ideas]]"
+  - "[[05 Organize projects and sequences]]"
+kplex-id: 5caa0a6f-e7f0-4d26-8433-52fdd488f7ce
 ---
 # What You Can Do with K-Plex
 
