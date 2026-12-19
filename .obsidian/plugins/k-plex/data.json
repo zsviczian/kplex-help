@@ -624,12 +624,12 @@
     },
     {
       "kind": "node",
-      "path": "11 Release notes/Release 0.5.0.md",
+      "path": "Start Here.md",
       "view": "classic"
     },
     {
       "kind": "node",
-      "path": "Start Here.md",
+      "path": "11 Release notes/Release 0.5.0.md",
       "view": "classic"
     }
   ],
@@ -682,7 +682,7 @@
   ],
   "kplexInitialized": true,
   "startInPopout": false,
-  "lastActivePath": "Start Here.md",
+  "lastActivePath": "11 Release notes/Release 0.5.0.md",
   "pinnedNodes": [
     "Start Here.md",
     "00 Start Here/K-Plex Help.md",
