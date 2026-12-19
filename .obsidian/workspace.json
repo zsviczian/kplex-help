@@ -21,7 +21,7 @@
                 "plexSession": {
                   "version": 1,
                   "ownerId": "05c10fd6b984dd3e",
-                  "centerPath": "Start Here.md",
+                  "centerPath": "11 Release notes/Release 0.5.0.md",
                   "targetId": "68cf2af54f21ddb8",
                   "plexView": {
                     "version": 1,
@@ -37,13 +37,13 @@
                   "documentSyncMode": "pinned",
                   "sidecarOpen": true,
                   "sidecarPosition": "right",
-                  "sidecarLastFilePath": "Start Here.md",
+                  "sidecarLastFilePath": "11 Release notes/Release 0.5.0.md",
                   "sidecarLastUrl": "",
                   "sidecarMarkdownMode": "source"
                 }
               },
               "icon": "brain-circuit",
-              "title": "Start Here"
+              "title": "Release 0.5.0"
             }
           }
         ]
@@ -59,13 +59,13 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Start Here.md",
+                "file": "11 Release notes/Release 0.5.0.md",
                 "mode": "source",
                 "source": false,
                 "propertiesDisplay": null
               },
               "icon": "lucide-file",
-              "title": "Start Here"
+              "title": "Release 0.5.0"
             }
           }
         ]
@@ -130,8 +130,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 456.8333435058594,
-    "collapsed": true
+    "width": 456.8333435058594
   },
   "right": {
     "id": "377738ba3b233f55",
@@ -235,7 +234,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "Start Here.md"
+                "file": "11 Release notes/Release 0.5.0.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -262,14 +261,14 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "05c10fd6b984dd3e",
+  "active": "68cf2af54f21ddb8",
   "lastOpenFiles": [
+    "Start Here.md",
     "Calendar",
     "11 Release notes/Release 0.5.0.md",
     "skill.md",
     "K-Plex Canvases/demo.canvas",
     "K-Plex Canvases/Workshop planning map.canvas",
-    "Start Here.md",
     "02 Navigate and explore/Exploration Canvas.md",
     "Assets/Screenshot - Published Exploration Canvas.png",
     "Assets/Screenshot - Exploration Canvas editing lock.png",
@@ -288,7 +287,6 @@
     "Excalidraw/Fonts/Google Fonts/Nova Mono",
     "Excalidraw/Fonts/Google Fonts/catalog.json",
     "Excalidraw/Fonts/Google Fonts/Gowun Dodum/manifest.json",
-    "Excalidraw/Fonts/Google Fonts/Gowun Dodum/7c677f41fbbb9be189e6f1081c1a8a236cb41a87fb7c48b16743d8e1d2e67562.woff2",
     "07 Use cases/Build a Map of Content.md",
     "00 Start Here/YouTube Playlist.md",
     "11 Release notes/Release 0.1.3.md",
